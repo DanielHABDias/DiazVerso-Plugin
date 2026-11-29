@@ -73,6 +73,10 @@ Por delegação, enviar objetivo, entradas e caminhos relevantes, restrições, 
 - **Diazverso, proposta para uma rodada futura do [Content Lab](#etapa-6-content-lab-nox-e-operação):** oferecer um fluxo visual com uma prévia por cena ou beat, para Daniel navegar, julgar e apontar exatamente o que quer mudar. Reaproveitar as prévias das cenas intactas; renderizar só a cena ajustada até o aceite. Reservar o render completo para a entrega ou para um pedido explícito. Não implementar nesta rodada.
 - **Reuso entre plugins:** mapear skills existentes de contexto e validação enxuta antes de criar outra. Planejar uma regra curta reaproveitável no Diazverso e no Underturn/Roblox: aplicar o teste mínimo ao trecho alterado e deixar a revisão de aparência com Daniel quando possível. No Roblox, preferir uma checagem focada da cena ou interação modificada a repetir o jogo inteiro. Não alterar o plugin do estúdio agora.
 
+### Retorno curto por padrão
+
+Começar pelo resultado. Usar tópicos quando ajudarem: **resultado**, **o que foi verificado** e **pendências relevantes**. Não repetir o plano nem o progresso que Daniel já consegue acompanhar durante a execução. Ampliar só se ele pedir ou se faltar um detalhe essencial para decidir, usar ou agir. Isso reduz tokens de saída; não garante redução no processamento, nas ferramentas ou na cota.
+
 ### Piloto e propagação
 
 Comparar o fluxo atual com o novo em três tarefas reais no Diazverso: um ajuste de cena, uma pesquisa que permita divisão e uma retomada. Usar os mesmos materiais, critérios de aceite e modelo coordenador; somar entradas e saídas de todos os agentes, se houver telemetria, e comparar também chamadas, tempo e retrabalho. Se a métrica de tokens não estiver disponível, registrar os indicadores como aproximações, sem alegar percentual de economia. Só sincronizar o núcleo com Underturn e Engineering Kit depois de preservar a qualidade e comprovar ganho ou redução de trabalho repetido. Manter os controles próprios de cada projeto.
