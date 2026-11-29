@@ -151,6 +151,14 @@ Começar por montagem, composição, movimento e iluminação na mesma cena. Os 
 
 **Aceite:** canal original preservado; resultados lidos em janelas equivalentes e sem atribuir causalidade ao canal quando pauta, formato e produção também tenham mudado.
 
+## Refatoração e versionamento dos plugins
+
+Durante a execução futura, pode refatorar o Diazverso, o Underturn e o Engineering Kit conforme necessário para aplicar as melhorias do plano. Em cada plugin alterado, atualizar a versão conforme a convenção do próprio projeto e verificar o resultado antes de dar a etapa por concluída.
+
+Manter uma única versão ativa dos arquivos. Não criar `.old`, cópias de backup nem versões antigas paralelas no repositório, no Google Drive ou em outro local. Se for preciso voltar atrás, usar o histórico Git, por exemplo com `git revert`. Esta regra orienta mudanças futuras nos plugins; não pede uma limpeza de arquivos já existentes agora.
+
 ## Encerramento
 
-Ao concluir o plano, registrar as regras duradouras nas skills ou documentos canônicos, conferir que as referências ainda funcionam e **apagar este `README_temp.md`**. Não apagar enquanto for o único registro de uma decisão ou pendência.
+**Não apagar este `README_temp.md` ao encerrar o piloto no Diazverso.** Manter o plano até concluir e validar o trabalho aplicável aos **três plugins: Diazverso, Underturn e Engineering Kit**. Isso inclui o piloto no Diazverso, os testes previstos e a aplicação e validação do padrão nos outros dois plugins. Se ainda houver trabalho pendente em qualquer um dos três, o arquivo fica.
+
+Quando as três frentes estiverem concluídas, registrar as decisões duradouras nas skills ou documentos canônicos, conferir as referências e só então **apagar este `README_temp.md`**.
