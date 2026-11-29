@@ -16,6 +16,7 @@ Registro para retomar com a próxima IA. Comece pela [skill de entrada](skills/d
 - **Criação e edição de imagens de personagens:** pesquisar uma skill para gerar artes novas e fazer edições pontuais em imagens existentes para o pack visual do Diazverso. Caso de teste: criar uma imagem do Homem-Aranha segurando o Mjolnir; numa arte existente, editar só o elemento pedido e preservar o restante.
 - **Metadados de vídeo e alcance no YouTube:** investigar a hipótese de que remover marcadores de IA de um vídeo feito com IA, ou substituí-los por sinais de edição manual (por exemplo, um campo que indique CapCut mesmo sem uso desse editor), alteraria a identificação do vídeo ou o alcance na plataforma. Verificar se há evidência de que o YouTube leia esses campos ou favoreça vídeos editados manualmente e distinguir metadados técnicos das declarações de conteúdo sintético exigidas pela plataforma. Hipótese não verificada; não implementar nesta etapa.
 - **Humanização do roteiro:** identificar ou aprimorar uma skill que reescreva o texto para a voz do Daniel, com leitura em voz alta, frases que ele diria, exemplos concretos e variedade de ritmo. Conferir se a reescrita preserva a tese, os fatos e as fontes. Avaliar pelo que soa bem na gravação e pela clareza, não por nota de detector de IA.
+- **Diagnóstico de edição:** mapear já na etapa 1 os módulos candidatos da [matriz de edição](#3-edição-uma-referência-curta-por-assunto) e marcar cada um como coberto, parcial ou ausente. Priorizar montagem, composição, movimento e iluminação. Revisar duas versões da mesma cena na prévia, com a mesma fala, e decidir qual guia melhor o olhar, deixa a ideia mais clara e entrega a revelação na hora certa. Fazer o teste por cena, sem render completo para cada ajuste.
 
 ## 2. Roteiro, voz e retenção
 
@@ -26,17 +27,20 @@ Registro para retomar com a próxima IA. Comece pela [skill de entrada](skills/d
 
 ## 3. Edição: uma referência curta por assunto
 
-Partir de [motion](skills/diazverso-motion/SKILL.md), [decupagem](skills/diazverso-decupagem/SKILL.md) e do [guia de som](skills/diazverso-motion/references/som.md). Organizar em skills ou módulos pequenos, apontados por um índice: cada tópico precisa de exemplos, teste de preview e critérios para dizer que ficou pronto.
+Boa edição faz o público entender o que mudou, saber onde olhar e sentir a intenção da cena. Agilidade é tirar o que atrasa a ideia; fluidez é ligar os planos sem perder o olhar nem o fio da fala. Nem uma paleta moderna, nem cortes rápidos ou formatos da moda são critérios isolados de qualidade.
 
-| Tópico | O que testar |
+Partir de [motion](skills/diazverso-motion/SKILL.md), [decupagem](skills/diazverso-decupagem/SKILL.md), [guia de som](skills/diazverso-motion/references/som.md) e das skills de música/SFX e análise de desempenho já disponíveis, quando aplicáveis. Usar [Remotion Markup](https://github.com/remotion-dev/remotion/blob/main/packages/skills/skills/remotion-markup/SKILL.md) como referência técnica de implementação, não como regra editorial. Os nomes abaixo são candidatos: criar skill separada só quando o tópico tiver responsabilidade própria; se já houver um ponto de entrada adequado, ampliar com uma referência curta.
+
+| Módulo candidato | O que faz e como conferir |
 | --- | --- |
-| Movimento e animação | Aplicar timing, spacing, antecipação, arcos, continuidade e encenação dos princípios de animação popularizados pela Disney. Usar movimento para explicar ou direcionar o olhar, sem copiar identidade visual. |
-| Iluminação | Separar personagem, prova visual e fundo; ajustar direção da luz, contraste de leitura e coerência entre planos. |
-| Cor e contraste | Definir hierarquia por luminância e cor, respeitar a identidade do Diazverso e conferir a leitura no celular. |
-| Atenção | Escolher um foco por beat; reservar zoom, Nox, texto e efeitos para quando ajudam a perceber algo, sem concorrer com a prova. |
-| Imagens e vídeos | Escolher mídias que comprovem o que é narrado, conferir obra e continuidade, origem e direitos. Distinguir apoio visual de cena com som original. |
-| Fluidez | Testar ritmo de corte, duração para leitura e transições de ideia. Sincronizar pela transcrição real da narração. |
-| Som | Revisitar os SFX antigos que funcionavam e manter os novos que agregam. Comparar os dois repertórios no mesmo trecho, conferir licença e manter a fala acima dos efeitos. |
+| **Montagem e ritmo** | Cortar, segurar ou pausar conforme a ideia, emoção e tempo de leitura; alinhar pela fala real e testar continuidade de olhar e som. Usar a [Regra dos Seis de Walter Murch](https://cpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/e/14833/files/2017/03/MurchWalter_intheblinkofaneye-2jqoid5.pdf) para priorizar emoção, história e ritmo quando um corte tecnicamente limpo não é o melhor corte. |
+| **Composição e atenção** | Definir um foco por beat; dirigir o olhar por enquadramento, escala, posição, luminosidade e movimento. Ver em tela pequena se a prova e o texto continuam legíveis e se o Nox ou o efeito não competem com o assunto. |
+| **Movimento e animação** | Aplicar encenação, antecipação, timing, spacing, arcos, aceleração/desaceleração e continuidade para dar peso e intenção. Usar parallax ou câmera só quando esclarecem posição, profundidade ou revelação. [Lasseter, SIGGRAPH 1987](https://users.cs.northwestern.edu/~animation/Lasseter_1987.pdf) documenta a adaptação dos princípios clássicos de animação ao meio digital. |
+| **Iluminação** | Escolher a direção e a dureza da luz pela intenção; separar personagem, evidência visual e fundo; comparar dois frames equivalentes para conferir leitura e continuidade entre planos. |
+| **Cor e contraste** | Corrigir exposição e consistência primeiro, aplicar a paleta depois. Usar luminância e saturação para hierarquia e checar tons, texto e detalhes em tamanho de celular. |
+| **Seleção de imagens e vídeos** | Classificar cada inserção: provar, explicar ou criar clima. Conferir pertinência, obra e continuidade, origem e direitos. Distinguir imagem de apoio de cena da obra com som original. |
+| **Som e continuidade** | Variar efeitos antigos e novos com licença conferida, sem encobrir a fala. Testar pontes sonoras, pausas, entrada e saída da trilha; preservar o áudio da obra quando ele for parte da evidência. |
+| **Retenção aplicada à edição** | Usar análise de desempenho para investigar onde o público sai, volta ou pula e formular hipóteses de corte, clareza ou promessa. Não trocar ritmo por estímulo constante nem atribuir uma queda só à edição sem olhar origem do tráfego e contexto. |
 
 ## 4. Segundo canal: experimento, sem apagar o atual
 
