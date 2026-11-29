@@ -45,18 +45,39 @@ Partir de [motion](skills/diazverso-motion/SKILL.md), [decupagem](skills/diazver
 - A estreia precisa passar pelo processo rigoroso da seção 1 antes de roteirizar. Doom e Vingadores: Doutor Destino são candidatos, não pauta fechada. Comparar história do personagem, adaptação e leitura de uma HQ com outras teses e janelas de interesse. Aprovar a escolha pelo sinal de demanda, recorte próprio, prova que funciona em vídeo e disponibilidade de mídia.
 - Definir antes o que justificará continuar o teste. Acompanhar os primeiros longos em janelas comparáveis (por exemplo, 7 e 28 dias), sem declarar vitória ou fracasso por um upload. Começar com a frequência que preserve pesquisa, narração e edição; dois longos por semana é uma hipótese de capacidade, não compromisso. Se a estreia funcionar, repetir o método de seleção, não só o tema.
 
-## 5. Orquestração econômica para Codex e Claude Code
+## 5. Eficiência de contexto e orquestração
 
-- Pesquisar uma skill compatível ou preparar uma própria, portátil, com adaptadores pequenos para cada cliente. Usar os papéis como padrão; nomes/modelos são candidatos e precisam de verificação no ambiente: **coordenação intermediária** (Sol ou Sonnet), **conselho forte quando necessário** (Astra ou Opus) e **execução econômica** (Haiku no Claude Code; equivalente a confirmar no Codex). Se o host não permitir escolher por agente, preservar o método e registrar a limitação.
-- O coordenador define saída e aceite, abre o ramo mínimo do grafo e resolve sozinho o que for simples. Consultar o modelo mais forte apenas quando houver alta complexidade, decisões com impacto grande ou evidências conflitantes. Mandar a ele a questão e as opções, não a conversa inteira.
-- Dividir só tarefas independentes ou com fronteiras claras. Para cada executor: objetivo, caminhos/fontes, trechos indispensáveis, restrições e formato de retorno. Paralelizar se reduzir tempo sem duplicar leituras ou gerar conflitos; agrupar tarefas pequenas quando coordená-las custar mais do que fazer.
-- Usar o grafo do plugin como índice, com referências pequenas e checkpoints de decisões. Evitar repassar o histórico inteiro ou deixar vários agentes editando os mesmos arquivos. O coordenador consolida, resolve divergências e verifica critérios e fontes. Medir custo/contexto quando o host expuser os dados, além de tempo, retrabalho e qualidade.
+O objetivo é usar a rota de menor custo total que preserve a qualidade. Validar a proposta no Diazverso antes de levá-la ao Underturn e ao Engineering Kit. Esta etapa documenta a proposta, sem alterar as skills agora.
+
+### Contexto e roteamento
+
+- Reutilizar o protocolo de contexto do Underturn como base e incorporar a busca dirigida por caminho, símbolo ou diff do Engineering Kit. Identificar a entrega e abrir uma skill principal por etapa. Se a rota for evidente, ir direto; se houver dúvida, consultar o grafo pelos metadados e abrir só os candidatos e referências necessários.
+- Filtrar logs e saídas no ponto de origem. Não reler o que ainda está válido. Quando mudar de etapa ou o histórico crescer, substituir o checkpoint pelo estado atual: objetivo, decisões, arquivos ou artefatos, evidência, bloqueios e próximo passo. O grafo orienta a leitura; não compacta automaticamente o histórico.
+- Manter um núcleo curto versionado, com regras específicas em cada plugin. Testar reduzir o carregamento inicial do Diazverso sem perder as regras obrigatórias. Não criar um quarto plugin antes de avaliar o piloto.
+
+### Decisão de delegação antes de cada bloco
+
+Avaliar a rota antes de executar e reavaliar se uma ação direta virar investigação. Usar custo de abrir, explicar e revisar a tarefa, não um número fixo de comandos.
+
+| Situação observável | Rota |
+| --- | --- |
+| Ainda não começou; pedido simples, escopo claro e saída fácil de conferir | Começar no executor leve, quando disponível, sem abrir um coordenador mais caro só para repassar. |
+| A sessão já está aberta, o comando e os caminhos são conhecidos e falta uma única ação direta | Executar no contexto atual, se abrir um agente acrescentaria mais instrução e revisão do que trabalho útil. |
+| Falta localizar arquivos, ler fontes ou executar uma sequência independente com entrada e aceite claros | Delegar o bloco inteiro ao executor leve. Não deixar de delegar só porque o coordenador também consegue fazer. |
+| Há várias frentes que não disputam a mesma fonte/arquivo e conseguem avançar separadamente | Dividir pelos resultados esperados e paralelizar só as frentes independentes. Manter a integração e a conferência com o coordenador. |
+| Uma decisão difícil bloqueia o trabalho, envolve risco ou evidências conflitantes | Pedir parecer pontual a um especialista, mandando a pergunta e a evidência mínima; devolver a execução ao nível mais econômico que consiga entregar. |
+
+Por delegação, enviar objetivo, entradas e caminhos relevantes, restrições, critério de aceite e formato curto de retorno. Não repassar o histórico inteiro, dividir cada comando em um agente ou duplicar trabalho já feito. Se o ambiente não oferecer seleção de modelo ou delegação, aplicar as demais regras sem simular esse recurso.
 
 ### Validação enxuta e revisão visual
 
 - **Orçamento padrão:** fazer uma checagem de sintaxe ou configuração do que mudou e, se necessário, uma verificação funcional focada no comportamento alterado. Parar quando houver evidência suficiente para o aceite. Não repetir checagens que já passaram nem rodar baterias extensas, vários ciclos de revisão ou renders completos por rotina. Ampliar só quando Daniel pedir, houver requisito do projeto ou uma falha concreta não puder ser isolada com a checagem mínima. No fim, dizer o que foi verificado e o que ficou para revisão visual.
 - **Diazverso, proposta para uma rodada futura do Content Lab:** oferecer um fluxo visual com uma prévia por cena ou beat, para Daniel navegar, julgar e apontar exatamente o que quer mudar. Reaproveitar as prévias das cenas intactas; renderizar só a cena ajustada até o aceite. Reservar o render completo para a entrega ou para um pedido explícito. Não implementar nesta rodada.
 - **Reuso entre plugins:** mapear skills existentes de contexto e validação enxuta antes de criar outra. Planejar uma regra curta reaproveitável no Diazverso e no Underturn/Roblox: aplicar o teste mínimo ao trecho alterado e deixar a revisão de aparência com Daniel quando possível. No Roblox, preferir uma checagem focada da cena ou interação modificada a repetir o jogo inteiro. Não alterar o plugin do estúdio agora.
+
+### Piloto e propagação
+
+Comparar o fluxo atual com o novo em três tarefas reais no Diazverso: um ajuste de cena, uma pesquisa que permita divisão e uma retomada. Usar os mesmos materiais, critérios de aceite e modelo coordenador; somar entradas e saídas de todos os agentes, se houver telemetria, e comparar também chamadas, tempo e retrabalho. Se a métrica de tokens não estiver disponível, registrar os indicadores como aproximações, sem alegar percentual de economia. Só sincronizar o núcleo com Underturn e Engineering Kit depois de preservar a qualidade e comprovar ganho ou redução de trabalho repetido. Manter os controles próprios de cada projeto.
 
 ## Encerramento
 
