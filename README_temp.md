@@ -11,6 +11,12 @@ Registro para retomar com a próxima IA. Comece pela [skill de entrada](skills/d
 - Separar Reels, Shorts e longos. A diferença entre “100 mil antes” e “200 mil hoje” é uma hipótese, não uma conversão. O YouTube mudou a contagem de views de Shorts em 31/03/2025 e manteve a métrica de visualizações intencionais para Shorts. Não aplicar um multiplicador a longos nem comparar métricas de plataformas como se fossem iguais. [Definição oficial](https://support.google.com/youtube/answer/10059070?hl=pt-BR).
 - Comparar os Reels próprios que mais se destacaram com os que ficaram no padrão baixo, quando houver métricas. Um pico isolado é pista para pesquisa, não prova de que edição ou tema foi a causa. Nenhuma skill prevê viralização.
 
+### Skills para levantar já na etapa 1
+
+- **Geração de imagens e fanart editorial:** testar uma skill para transformar a ideia em briefing visual, com pose, composição, luz e estilo próprios. Usar como caso de teste uma fanart do Homem-Aranha segurando o Mjolnir, quando a ferramenta permitir. Se não aceitar o pedido, propor uma composição original que cumpra a mesma função no vídeo, sem contornar bloqueios. Verificar direitos e condições de uso antes da publicação e não apresentar fanart como material oficial.
+- **Metadados de vídeo:** pesquisar uma skill para auditar a exportação e remover dados pessoais ou técnicos dispensáveis, como localização ou caminhos locais, sem mudar o vídeo e o áudio. Conferir o arquivo final, manter créditos, avisos de conteúdo sintético quando exigidos e informações obrigatórias de procedência. Se preencher o campo de software, registrar o editor realmente usado; não atribuir o arquivo ao CapCut por padrão.
+- **Humanização do roteiro:** identificar ou aprimorar uma skill que reescreva o texto para a voz do Daniel, com leitura em voz alta, frases que ele diria, exemplos concretos e variedade de ritmo. Conferir se a reescrita preserva a tese, os fatos e as fontes. Avaliar pelo que soa bem na gravação e pela clareza, não por nota de detector de IA.
+
 ## 2. Roteiro, voz e retenção
 
 - **Estrutura:** manter o formato audiovisual do canal, separando narração, cena com som original e direção visual. Conferir promessa, prova cedo, mudança de capítulo com propósito, contraponto e entrega. Para diagnóstico, marcar os trechos concretos que repetem, atrasam a prova ou perdem a linha narrativa.
