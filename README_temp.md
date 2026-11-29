@@ -52,6 +52,12 @@ Partir de [motion](skills/diazverso-motion/SKILL.md), [decupagem](skills/diazver
 - Dividir só tarefas independentes ou com fronteiras claras. Para cada executor: objetivo, caminhos/fontes, trechos indispensáveis, restrições e formato de retorno. Paralelizar se reduzir tempo sem duplicar leituras ou gerar conflitos; agrupar tarefas pequenas quando coordená-las custar mais do que fazer.
 - Usar o grafo do plugin como índice, com referências pequenas e checkpoints de decisões. Evitar repassar o histórico inteiro ou deixar vários agentes editando os mesmos arquivos. O coordenador consolida, resolve divergências e verifica critérios e fontes. Medir custo/contexto quando o host expuser os dados, além de tempo, retrabalho e qualidade.
 
+### Validação enxuta e revisão visual
+
+- **Orçamento padrão:** fazer uma checagem de sintaxe ou configuração do que mudou e, se necessário, uma verificação funcional focada no comportamento alterado. Parar quando houver evidência suficiente para o aceite. Não repetir checagens que já passaram nem rodar baterias extensas, vários ciclos de revisão ou renders completos por rotina. Ampliar só quando Daniel pedir, houver requisito do projeto ou uma falha concreta não puder ser isolada com a checagem mínima. No fim, dizer o que foi verificado e o que ficou para revisão visual.
+- **Diazverso, proposta para uma rodada futura do Content Lab:** oferecer um fluxo visual com uma prévia por cena ou beat, para Daniel navegar, julgar e apontar exatamente o que quer mudar. Reaproveitar as prévias das cenas intactas; renderizar só a cena ajustada até o aceite. Reservar o render completo para a entrega ou para um pedido explícito. Não implementar nesta rodada.
+- **Reuso entre plugins:** mapear skills existentes de contexto e validação enxuta antes de criar outra. Planejar uma regra curta reaproveitável no Diazverso e no Underturn/Roblox: aplicar o teste mínimo ao trecho alterado e deixar a revisão de aparência com Daniel quando possível. No Roblox, preferir uma checagem focada da cena ou interação modificada a repetir o jogo inteiro. Não alterar o plugin do estúdio agora.
+
 ## Encerramento
 
 Executar em rodadas: inventário e lacunas; pesquisa comparável de pautas; testes de roteiro, voz e edição; validação da orquestração; e, se Daniel aprovar, experimento do segundo canal. Ao concluir tudo e transferir as decisões permanentes para as skills ou docs canônicos, **apagar este `README_temp.md`**.
