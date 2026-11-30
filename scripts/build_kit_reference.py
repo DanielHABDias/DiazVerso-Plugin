@@ -32,13 +32,13 @@ ORIGEM_PROCEDURAL = 'Original (procedural)'
 
 # Cenas por função. Cada cena do catálogo deve aparecer aqui uma única vez.
 GRUPOS = [
-    ('Gancho e título', 'Palavras gigantes em cortes secos e viradas de tese.', [
-        'titulo', 'tituloMutante', 'palavraRecortada']),
+    ('Gancho e título', 'Palavras gigantes (corte, empilhar, letras em queda) e viradas de tese.', [
+        'titulo']),
     ('Evidência da obra', 'Cena da obra (`media:<id>`) como base visual; a fala decide o recorte e o tempo.', [
-        'evidencia', 'paginaDeitada', 'lupaEvidencia', 'detalheContexto', 'anotacaoCena']),
+        'evidencia', 'paginaDeitada', 'lupaEvidencia', 'anotacaoCena', 'capaQuadrinho', 'mesaPolaroid']),
     ('Personagem (PNG livre e Nox)', 'Personagem do projeto (`character_import`) em poses, ou PNG livre de personagem citado. Sem o pacote importado, não use as cenas de personagem nem `aparte`.', [
         'personagem', 'aparte', 'personagemClose', 'pensamentoVivo', 'personagemPrimeiroPlano',
-        'personagemReacao', 'personagemAlternado', 'personagemDestaque', 'elencoProfundo',
+        'personagemReacao', 'personagemAlternado', 'personagemDestaque',
         'elencoCinema', 'apresentacaoPersonagem', 'cta']),
     ('Conceitos narrativos', 'Relações, causas, hipóteses e percursos sobre a obra. Orientação editorial de quando usar: [cenas narrativas](cenas-narrativas.md).', [
         'dossie', 'cronologiaRamos', 'revelacaoCamadas', 'contradicao', 'efeitoDomino', 'constelacao',
@@ -50,7 +50,7 @@ GRUPOS = [
     ('Profundidade 3D', 'Câmera virtual sobre painéis e quadros. Exige WebGL no render; é destaque (no máximo 1 a cada ~30 s).', [
         'paineis3d', 'carrossel3d', 'tunelQuadros', 'palavraProfunda']),
     ('Motion design', 'Número, frase, símbolos e giros sobre fundos do kit.', [
-        'frase', 'numero', 'cuboRevelacao', 'gradeCrescente']),
+        'frase', 'numero', 'cuboRevelacao']),
     ('Transições entre mídias', 'Passagem orgânica de uma mídia para outra. Não encadear duas transições orgânicas seguidas.', [
         'transicaoLiquida', 'transicaoOnda']),
 ]
@@ -60,6 +60,8 @@ FUNDOS_USO = {
     'estrelas': 'Fundo padrão de `titulo`; também uma das opções de `frase`, sem disputar a palavra gigante.',
     'espiral': 'Padrão de `personagem`: giro hipnótico nas cores de destaque, para reação, humor e opinião.',
     'meio-tom': 'Pontilhado de HQ em grade regular; alterna com `halftone` e `estrelas` para não repetir a mesma base.',
+    'gradiente': 'Degradê vertical de cinema (vermelho → preto por padrão; `tom` muda a cor do alto): abertura em cartaz, títulos de capítulo e letras em queda.',
+    'grade-neon': 'Piso em perspectiva com linhas neon (estilo Tron; `tom` muda a cor): título de capítulo ou tema de jogo/tecnologia, com moderação.',
     'solido': 'Cor sólida; `tom` escolhe a cor (preto por padrão em `frase`). Em `titulo`, `tom` branco deixa as letras vermelhas.',
     'papel': 'Papel amassado de facetas, para quando o suporte de papel faz parte do assunto. Não é a base estética do canal.',
     'papel-dobras': 'Papel com vincos mais realistas; mesma regra de `papel`, quando o vinco serve à ideia.',
@@ -221,7 +223,9 @@ def gerar(catalog_path: Path, brand_path: Path) -> str:
     out.append('- **`transicao`**: `fluida` (padrão) faz o beat anterior se dissolver por baixo do novo e o fundo se transformar sem cortar; `corte` é troca seca, com `flash` opcional. Use `corte` só para golpe proposital (virada, susto).')
     out.append('- **`flash`** (padrão `true`): clarão que acompanha a troca seca; o canal o usa junto de `transicao: corte`.')
     out.append('- **`legenda`** (opcional): ' + ' '.join(brand['captions']) + ' Nos demais beats, `legenda: false`.')
-    out.append(f'- **`extras`** (até 6, por cima da cena; tempos relativos ao beat): `tipo: "caixinha"` com `preset` ({BEAT_PRESETS_CAIXINHA}), `texto`, `canto` ({BEAT_CANTOS}), `at`, `duracao`; ou `tipo: "recorte"` com `midia: "media:<id>"` (PNG transparente), `lado`, `tamanho`, `at`, `duracao`, `giro`.')
+    out.append(f'- **`extras`** (até 6, por cima da cena; tempos relativos ao beat): `tipo: "caixinha"` com `preset` ({BEAT_PRESETS_CAIXINHA}), `texto`, `canto` ({BEAT_CANTOS}), `at`, `duracao`; ou `tipo: "recorte"` com `midia: "media:<id>"` (PNG transparente), `lado`, `tamanho`, `at`, `duracao`, `giro`; ou `tipo: "falaFlutuante"` com ' + ', '.join(f'`{k}`' for k in kit['extras'].get('falaFlutuante', {}).get('props', {})) + f' ({kit["extras"].get("falaFlutuante", {}).get("regra", "")}).')
+    out.append('- **`faixas`** (opcional): `cinema` (letterbox preto que entra em 0,25 s) ou `ornamento` (faixas finas decoradas, trechos de filme) durante o beat inteiro.')
+    out.append('- **`variantes`** (campo de cena no catálogo): outros modos da mesma cena com exemplo próprio, mostrados na Documentação como `cena:variante`.')
     out.append(f'- **`tela: "forte"`** na cena `evidencia`: {cenas["evidencia"]["props"]["tela"]}.')
     out.append('- **`previa`** (campo de cena no catálogo, `previa.segundos`): duração da prévia de referência. ' +
                ('Hoje: ' + ', '.join(f'`{n}` ({c["previa"]["segundos"]} s)' for n, c in cenas.items() if c.get('previa')) + '.'

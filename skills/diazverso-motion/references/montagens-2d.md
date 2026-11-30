@@ -8,10 +8,10 @@ Consultar `motion_kit` para o contrato vigente, exemplos e SFX. O Content Lab us
 | --- | --- |
 | `montagemEncaixe` | Reunir situações concretas antes de aprofundar a última; não sugerir simultaneidade se a obra não a estabelece. |
 | `enquadramentoAlternado` | Comparar adaptações, momentos ou representações; alinhar os rostos com foco/zoom e identificar as obras. |
-| `detalheContexto` | Sair de uma expressão ou elemento pequeno para seu contexto; não ampliar além da resolução disponível. |
+| `evidencia` com `camera` | Sair de um rosto ou detalhe para o contexto (`zoomRosto`, com `marca: true` para manter o círculo de referência) ou fechar no rosto no fim do beat (`fecharRosto`); funciona com imagem e vídeo. Não ampliar além da resolução disponível. |
 | `faixasSequenciais` | Acompanhar até três ações; escolher trechos em que o recorte preserve a ação e o rosto. |
 | `anotacaoCena` | Apontar algo de fato visível na obra; conferir a marca no frame congelado, sem inventar detalhes. |
-| `palavraRecortada` | Destacar um conceito por trás do personagem da obra; recorte deve ter transparência verdadeira e direitos conferidos. |
+| `palavraProfunda` | Destacar um conceito por trás do personagem da obra (palavra entre a obra e o recorte; `girar: false` sem órbita); recorte deve ter transparência verdadeira e direitos conferidos. |
 | `personagemPrimeiroPlano` | Nox comenta enquanto a evidência continua visível; importar o pacote e alternar poses por sentido. |
 | `personagemReacao` | Nox reage depois de um acontecimento; entrada e saída por corte, sem animar o corpo ou os membros. |
 | `personagemAlternado` | Nox apresenta uma observação, a obra demonstra, Nox conclui em outra pose; reservar cada corte à fala correspondente. |
@@ -26,16 +26,12 @@ Cada fonte é um objeto `{ midia: "media:<id>", inicio, titulo?, fonte?, foco?, 
 
 **`enquadramentoAlternado` — Mesmo enquadramento, outra versão.** Cortes secos alternam imagens ou vídeos alinhados, com rótulo e foco configurável por fonte. `cenas`: 2–4 itens { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `ordem`: até 8 índices de cenas; padrão 0,1,...; intervalos iguais. Ajustar foco e zoom de cada fonte para alinhar..
 
-**`detalheContexto` — Detalhe e contexto.** Começa ampliado em um ponto da imagem e abre até mostrar a imagem inteira; círculo preserva a referência. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `detalhe`: { x, y, w?, h? }: frações 0–1 da imagem fonte, sem corte; padrão centro. Usar imagem com dimensões conhecidas.; `zoom`: ampliação inicial, padrão 2,3; foco escolhido deve ter resolução suficiente.
-
 
 **`faixasSequenciais` — Sequência em faixas.** Até três fontes dividem a tela; a faixa ativa expande e toca, enquanto as outras congelam e escurecem. `cenas`: 2–3 itens { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; a duração é dividida igualmente entre as fontes.
 
 
 **`anotacaoCena` — Cena com anotação pontual.** Vídeo pausa em um frame escolhido, recebe marca localizada e retoma do mesmo frame. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `em`: fração do beat, padrão 0,32; `pausa`: fração do beat, padrão 0,35; não é segundo; `ponto`: { x, y, w?, h? } em frações 0–1 do quadro já recortado, conferido no frame da pausa; `marca`: circulo (padrão) | seta | sublinhado; `texto`: observação curta opcional.
 
-
-**`palavraRecortada` — Palavra atrás do personagem.** Palavra grande entra entre a obra de fundo e um recorte PNG transparente, sem modificar a figura. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `recorte`: media:<id> de PNG realmente transparente, fornecido pelo projeto; `palavra`: palavra curta; evitar frases longas.
 
 **`personagemPrimeiroPlano` — Nox em primeiro plano.** PNG grande de um lado e obra do outro, separados por divisória inclinada; troca de poses a cada 0,8 s. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `poses`: nomes do pacote importado, alternados a cada 0,8 s; `humor`: humor para seleção de pose se poses não for informado; `texto`: frase curta opcional; exige character_import.
 
@@ -53,10 +49,9 @@ Cada fonte é um objeto `{ midia: "media:<id>", inicio, titulo?, fonte?, foco?, 
 
 - `montagemEncaixe`: entradas em 0%, 16%, 32% e 48%, conforme a quantidade; último amplia entre 78% e 99%. Para continuar o último, usar seu `inicio` + tempo desde a entrada dele, sem reiniciar a fonte.
 - `enquadramentoAlternado`: a ordem divide o beat em intervalos iguais. Cada corte começa no `inicio` da fonte correspondente. Comparação alinhada depende da escolha e do ajuste das imagens, não de reconhecimento automático de rosto.
-- `detalheContexto`: a abertura do contexto acontece entre 15% e 78%. `detalhe` usa coordenadas da imagem inteira, exibida com contain; a marca acompanha o mesmo ponto. Usar fontes com dimensões conhecidas. Não misturar essas coordenadas com as de `anotacaoCena`.
+- `evidencia.camera`: `rosto` em frações do quadro da mídia; `zoomRosto` segura o rosto ~0,35 s e abre em 1,2–2 s com ease-out; `fecharRosto` acelera até o rosto nos últimos 1,2–2 s. Com `fala`, a âncora das palavras segue a câmera.
 - `faixasSequenciais`: cada faixa tem um intervalo igual. Antes de ativar, exibe o frame inicial; depois do seu intervalo, fica congelada no último frame exibido. As faixas mudam de largura no horizontal e de altura no vertical.
 - `anotacaoCena`: `em` e `pausa` são frações do beat. A fonte congela no instante `em`, a marca aparece e, ao terminar a pausa, a reprodução retoma desse mesmo frame. `ponto` usa o quadro já recortado: conferir posição antes de editar o resto.
-- `palavraRecortada`: palavra e recorte entram entre 6% e 23%. Escolher palavra curta que não repita o que o público acabou de ler; conferir se o recorte deixa parte suficiente das letras visível.
 - `personagemPrimeiroPlano`: Nox troca PNG a cada 0,8 s, sem mover partes do desenho. A cena da obra segue ao lado; os olhos e a ação devem continuar legíveis.
 - `personagemReacao`: Nox aparece em `em` (padrão 28%), troca para o segundo PNG no meio do intervalo e sai em `ate` (padrão 83%). Sem tween de entrada, saída ou corpo. Duas poses precisam representar a reação da fala.
 - `personagemAlternado`: Nox entre 0% e 25%, evidência entre 25% e 62%, Nox novamente entre 62% e 100%. Durante a evidência a fonte começa em seu `inicio`; nos intervalos do Nox os PNGs trocam a cada 0,8 s. Ajustar duração do beat para as falas coincidirem com os cortes.
