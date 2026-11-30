@@ -10,6 +10,11 @@ Este é o mapa de trabalho para quem retomar o Diazverso. O documento registra i
 
 4. Priorizar chats normais durante a execução para poupar a cota semanal do Work. Reservar o Work para etapas que de fato dependam de execução local, integração ou validação não disponível no chat normal.
 
+### Escopo desta rodada e diário
+
+- Começar só após o sinal do Daniel, no chat normal **Inventário de Skills**, sem abrir Work ou Codex nesta rodada. Seguir o plano em ordem e avançar no que for possível **dentro do repositório do plugin Diazverso**. Consultar o código do Content Lab no GitHub como referência quando necessário, sem alterar esse repositório nesta rodada. Trabalho em outros plugins, mudanças no aplicativo e ações em canais ficam fora do escopo por enquanto; não usar uma etapa futura do plano como autorização para executá-las agora.
+- Ao concluir ou bloquear um bloco, atualizar o [README_progresso_temp.md](README_progresso_temp.md). Identificar quem executou (**Chat**, **Claude** ou **Codex**), resumir o passo a passo real, a decisão, os arquivos/commits, a evidência e a próxima ação. Outro assistente pode concordar ou discordar em uma nova entrada curta, com justificativa e sem apagar o histórico. Se uma limitação travar só parte da etapa, registrar e seguir com o restante. Só pedir uma decisão ao Daniel quando a dúvida for importante e realmente impedir avanço seguro.
+
 ### Ordem e navegação
 
 | Ordem | Etapa | Resultado esperado |
@@ -221,6 +226,9 @@ Aplicar os aprendizados a **cenas existentes** do Content Lab, não copiar os v�
 
 ## Refatoração e versionamento dos plugins
 
+- No Diazverso, pode atualizar ou substituir uma skill inteira, acrescentar uma skill quando houver responsabilidade própria e remover conteúdo duplicado ou conflitante das demais. Antes de retirar algo, conferir o que precisa ser preservado e atualizar roteamento, links, referências e verificações afetadas. Registrar a mudança no diário.
+- O **Master Context** é um mapa enxuto e mantido junto com o plugin, não uma fonte absoluta. Atualizá-lo sempre que uma mudança afetar contexto, rota ou dependência; conferir a skill específica e os arquivos atuais ao encontrar divergências, harmonizar as referências e registrar a decisão, sem fazer o Master Context sobrescrever regras específicas válidas.
+
 Durante a execução futura, pode refatorar o Diazverso, o Underturn e o Engineering Kit conforme necessário para aplicar as melhorias do plano. Em cada plugin alterado, atualizar a versão conforme a convenção do próprio projeto e verificar o resultado antes de dar a etapa por concluída.
 
 Manter uma única versão ativa dos arquivos. Não criar `.old`, cópias de backup nem versões antigas paralelas no repositório, no Google Drive ou em outro local. Se for preciso voltar atrás, usar o histórico Git, por exemplo com `git revert`. Esta regra orienta mudanças futuras nos plugins; não pede uma limpeza de arquivos já existentes agora.
@@ -229,4 +237,4 @@ Manter uma única versão ativa dos arquivos. Não criar `.old`, cópias de back
 
 **Não apagar este `README_temp.md` ao encerrar o piloto no Diazverso.** Manter o plano até concluir e validar o trabalho aplicável aos **três plugins: Diazverso, Underturn e Engineering Kit**. Isso inclui o piloto no Diazverso, os testes previstos e a aplicação e validação do padrão nos outros dois plugins. Se ainda houver trabalho pendente em qualquer um dos três, o arquivo fica.
 
-Quando as três frentes estiverem concluídas, registrar as decisões duradouras nas skills ou documentos canônicos, conferir as referências e só então **apagar este `README_temp.md`**.
+Quando as três frentes estiverem concluídas, registrar as decisões duradouras nas skills ou documentos canônicos, conferir as referências e só então **apagar este `README_temp.md` e o `README_progresso_temp.md`**.
