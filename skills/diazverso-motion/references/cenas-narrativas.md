@@ -10,7 +10,6 @@ Ler `motion_kit` para nomes, props, exemplos e eventos de som vigentes. O Conten
 | `contradicao` | Mostrar a distância entre o que alguém diz e o que faz | Uma prova que realmente contradiz; Nox desconfiado ou julgando em aparte pertinente |
 | `efeitoDomino` | Acompanhar o custo de uma decisão nas próximas ações | Relação causal demonstrável, não só eventos consecutivos |
 | `constelacao` | Reunir limite, custo, escolha e legado numa tese | Conexões simultâneas; não repetir o percurso de BrainstormHQ |
-| `quadrosProfundidade` | Ler contexto, ação e detalhe em planos sobrepostos | Travelling lateral; o voo por casos continua sendo `paineis3d` |
 | `lupaEvidencia` | Apontar um gesto, inscrição ou detalhe de um painel | Usar a mesma imagem; conferir coordenadas e resolução; não inventar detalhe por ampliação |
 | `bifurcacao` | Explicar uma decisão e sua alternativa | Contrafactual deve ser rotulado como hipótese |
 | `limiar` | Tornar visível o limite de um poder ou de uma pressão | Fonte ou rótulo simulação; não converter opinião em dado |
@@ -35,7 +34,6 @@ Ler `motion_kit` para nomes, props, exemplos e eventos de som vigentes. O Conten
 | `elencoProfundo` | Diálogo, rivalidade ou grupo: 2–4 PNGs em profundidade, quem fala (`falando` ou `ordem` por corte) à frente e iluminado | Alinhar `ordem` com quem a fala cita em cada trecho; não inventar falas canônicas; no máximo 4 personagens |
 | `transicaoLiquida` | Passar de uma obra/cena para outra com uma bolha líquida que se espalha (`cena` → `proxima`, `cor`, `origem`) | As duas mídias devem ser reais (`media:`); usar em viradas leves ou de humor, não em todo corte |
 | `transicaoOnda` | Passagem de lugar, tempo ou maré de acontecimentos: borda em onda com espuma varre a tela | Duração de 0,8–1,5 s; não encadear com outra transição orgânica |
-| `transicaoFumaca` | Mistério, passagem de tempo ou virada sombria: fumaça cobre a cena e se desfaz na próxima | A troca acontece no meio do beat; alinhar esse ponto com a palavra da virada; fumaça colorida, nunca preta chapada |
 
 As montagens por recorte, enquadramentos, faixas, anotações, retornos, cenas do Nox e transições de texto/cor estão no [guia de montagens e transições 2D](montagens-2d.md), com os nomes exatos das cenas e seus tempos.
 

@@ -367,33 +367,14 @@ Mediana dos 6 controles = 104932.5; candidato = 166374; razão = 1.59×. Idades 
 - **Cenas parecidas (candidatas a corte, nada apagado):** memoria × retornoImagem; lupaEvidencia × detalheContexto; montagemEncaixe × fotogramasMudanca; bifurcacao × divisaoResolvida; duplaVida × comparacao × vinculo; convergencia × cronologiaRamos; dossie × efeitoDomino; quadrosProfundidade (coberta por carrossel3d e tunelQuadros); personagemClose × aparte × pensamentoVivo; enquadramentoAlternado × faixasSequenciais.
 - **Pendência:** Daniel decide os cortes (apagar cena exige migrar projetos que a usam); ver as cenas novas com mídia real.
 
-### 2026-11-30 | Pedidos de Daniel para retomar (quando a cota voltar) | Claude
-
-- **Já feito agora:** `tituloMutante` só muda a COR do fundo (um único estilo, `fundo`), sem caixa preta; `titulo` e `gradeCrescente` sem fundo preto atrás das palavras (fica só em `frase`, com a bordinha colorida); `palavraProfunda` com a palavra clara em camada própria (antes saía escura); título em amarelo sobre fundo amarelo vira branco.
-- **A fazer, em ordem:**
-  1. **Princípios da animação (Disney) em todas as cenas:** antecipação (recuo antes do movimento), aceleração e desaceleração, passar um pouco do ponto e voltar (overshoot), impacto em cada entrada, para gerar dopamina. Criar helper de easing/overshoot no kit e aplicar nas cenas existentes e nas novas.
-  2. **2.5D e parallax em todas as cenas**, como na Trilha Viva (Daniel gostou): planos com velocidades diferentes, luz direcional e profundidade. Regra para toda cena nova.
-  3. **`paginaDeitada`:** refazer sem o 3D forte: a página/imagem só levemente inclinada, a câmera acompanha por ela e no fim aparece a palavra escrita.
-  4. **`gradeCrescente`:** mostrar a grade bem mais cedo e trocar o estilo (Daniel não gostou).
-  5. **Fundo `explosao` → espiral:** criar o fundo de espiral e trocar todas as referências (kit, catálogo, contrato, testes, plugin, skills); sem preocupação com compatibilidade.
-  6. **Cenas antigas:** Daniel vai apagar os projetos antigos; pode remover cenas e compatibilidade sem migrar. Cortes sugeridos: `quadrosProfundidade`, `retornoImagem`, `fotogramasMudanca` (e os outros grupos parecidos listados na entrada anterior, a confirmar).
-  7. Escutar os sons novos; testar cenas com mídia real; `tela: "forte"` em filme real.
-
-### 2026-11-30 | Plano: transições orgânicas e formas redondas + início dos princípios de animação | Claude
-
-- **Pedido de Daniel (entra no plano):** os vídeos são "muito quadrados": faltam círculos e formas diferentes. Analisar e aplicar transições orgânicas: onda (wave), líquido ou fumaça que preenche a tela e, por dentro dela, a imagem muda para a próxima; cortinas circulares e máscaras de forma livre (blob). Fazer primeiro uma análise (frames de referência de vídeos que usam isso e o que o kit já tem: só a cortina circular do `tituloMutante`) e depois um conjunto de transições do kit, com som próprio (`whoosh-longo-sintetico`, `swipe`) e prévia na Documentação. Formas redondas também nos painéis e cartões das cenas (cantos arredondados, recortes circulares, bolhas), sem perder o traço de HQ.
-- **Começou agora:** `pop`, `slide` e o novo `anticipate` em `fx.tsx` (antecipação, estouro, recuo e acomodação) valem para todas as cenas que já usam `pop` e `slide`. Teste em `scenes.test.jsx`.
-- **Próximo:** aplicar `anticipate` nos saltos e entradas principais (titulo, evidencia, aparte, cenas 3D), com overshoot no movimento de câmera; depois 2.5D/parallax por cena, na ordem do plano anterior.
-
-### 2026-11-30 | Plano: cenas com PNG de personagens livres (ex.: Capitão América) | Claude
-
-- **Pedido de Daniel:** cenas para falar de um personagem (ou de vários) usando PNGs livres que ele fornece, no lugar do Nox: o personagem em destaque, fundo desfocado, bastante iluminação (luz de recorte, contraluz, sombra projetada, brilho nas bordas), 2.5D com parallax. Sem título obrigatório: a cena funciona só com o(s) PNG(s) e, opcionalmente, uma palavra ou rótulo.
-- **Desenho:** uma cena de um personagem (entrada com antecipação, respiração leve, luz de recorte na cor do personagem, fundo desfocado da obra ou fundo de cor) e uma de 2–4 personagens (grupo em profundidade, o falado à frente e os outros escurecidos, troca de foco por corte seco ou deslize). Props: `personagens: [{ midia, rotulo?, foco? }]`, `fundo`/`midia` de fundo, `luz` (cor), `falando` (índice). Reusar `palavraRecortada` e `personagemPrimeiroPlano` onde servir e evitar duplicar.
-- **Feito agora:** `anticipate` aplicado ao giro do `cuboRevelacao`, ao zoom do `carrossel3d` e à etiqueta da `evidencia`. Próximo: demais entradas (titulo, aparte, cenas narrativas) e depois estas cenas de PNG.
-
 ### 2026-11-30 | Princípios de animação, 2.5D, espiral, cenas de PNG e transições aplicados | Claude
 
 - **Estado:** implementado; `npm run check` com 458 testes e build; plugin VALID; nenhuma cena nova foi vista renderizada em vídeo (só prévias isoladas das anteriores).
 - **Feito (ContentLab):** `pop`/`slide` com estouro e `anticipate` no kit; câmera de todas as cenas com overshoot; as 16 cenas narrativas e as 13 editoriais com antecipação, 2.5D/parallax (`drift`, `Foreground`, `virar`, `estouro` em `narrative/shared.tsx`) e sem caixa preta atrás de título/carimbo; fundo `explosao` substituído por `espiral` (kit, catálogo, UI, testes, plugin); `paginaDeitada` plana com câmera descendo e palavra no fim; `gradeCrescente` em círculos que se multiplicam logo; cenas `personagemDestaque` e `elencoProfundo` (PNG livre de personagem) e transições `transicaoLiquida`, `transicaoOnda`, `transicaoFumaca`.
 - **A conferir em prévia:** `clip-path` das transições líquida e onda (o jsdom não verifica); espiral; cenas de PNG com PNG real.
 - **Pendência:** cortes de cenas parecidas (Daniel confirma); sons e `tela: "forte"` com mídia real; aplicar o modelo de 2.5D nas cenas de `scenes.tsx` (`titulo`, `aparte`, `pagina`, `lista`…), que só receberam `pop`/`slide` novos e a câmera.
+
+### 2026-11-30 | Plano de motion concluído | Claude
+
+- **Estado:** os planos de motion criados nesta sessão (princípios de animação, 2.5D, espiral, páginas e grades, cenas de PNG, transições orgânicas, cortes de cenas repetidas) foram executados e removidos do diário; os planos originais do README_temp seguem intactos.
+- **Ainda aberto:** escutar os sons novos; ver as cenas novas e as transições (`clip-path`) em prévia com mídia real; `tela: "forte"` em filme real; aplicar 2.5D mais forte (plano de primeiro plano) nas cenas de `scenes.tsx` além do parallax do fundo, já universal.

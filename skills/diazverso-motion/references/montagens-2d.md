@@ -10,9 +10,7 @@ Consultar `motion_kit` para o contrato vigente, exemplos e SFX. O Content Lab us
 | `enquadramentoAlternado` | Comparar adaptações, momentos ou representações; alinhar os rostos com foco/zoom e identificar as obras. |
 | `detalheContexto` | Sair de uma expressão ou elemento pequeno para seu contexto; não ampliar além da resolução disponível. |
 | `faixasSequenciais` | Acompanhar até três ações; escolher trechos em que o recorte preserve a ação e o rosto. |
-| `fotogramasMudanca` | Mostrar transformação visual por imagens verificadas; ordenar as fontes pela cronologia real. |
 | `anotacaoCena` | Apontar algo de fato visível na obra; conferir a marca no frame congelado, sem inventar detalhes. |
-| `retornoImagem` | Retomar uma imagem já apresentada; contextualizar a lembrança e voltar ao argumento atual. |
 | `palavraRecortada` | Destacar um conceito por trás do personagem da obra; recorte deve ter transparência verdadeira e direitos conferidos. |
 | `personagemPrimeiroPlano` | Nox comenta enquanto a evidência continua visível; importar o pacote e alternar poses por sentido. |
 | `personagemReacao` | Nox reage depois de um acontecimento; entrada e saída por corte, sem animar o corpo ou os membros. |
@@ -33,11 +31,9 @@ Cada fonte é um objeto `{ midia: "media:<id>", inicio, titulo?, fonte?, foco?, 
 
 **`faixasSequenciais` — Sequência em faixas.** Até três fontes dividem a tela; a faixa ativa expande e toca, enquanto as outras congelam e escurecem. `cenas`: 2–3 itens { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; a duração é dividida igualmente entre as fontes.
 
-**`fotogramasMudanca` — Fotogramas de uma mudança.** Três imagens congeladas entram sobrepostas e deslocadas; a última preenche o quadro. `cenas`: 2–3 itens { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; usa primeiro frame de cada inicio, mesmo se for vídeo.
 
 **`anotacaoCena` — Cena com anotação pontual.** Vídeo pausa em um frame escolhido, recebe marca localizada e retoma do mesmo frame. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `em`: fração do beat, padrão 0,32; `pausa`: fração do beat, padrão 0,35; não é segundo; `ponto`: { x, y, w?, h? } em frações 0–1 do quadro já recortado, conferido no frame da pausa; `marca`: circulo (padrão) | seta | sublinhado; `texto`: observação curta opcional.
 
-**`retornoImagem` — Retorno de uma imagem.** Intercala uma lembrança breve em tela cheia; a fonte atual pausa durante o retorno e continua depois. `atual`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `lembranca`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `em`: fração do beat, padrão 0,35; `duracao`: fração do beat reservada à lembrança, padrão 0,2.
 
 **`palavraRecortada` — Palavra atrás do personagem.** Palavra grande entra entre a obra de fundo e um recorte PNG transparente, sem modificar a figura. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `recorte`: media:<id> de PNG realmente transparente, fornecido pelo projeto; `palavra`: palavra curta; evitar frases longas.
 
@@ -59,9 +55,7 @@ Cada fonte é um objeto `{ midia: "media:<id>", inicio, titulo?, fonte?, foco?, 
 - `enquadramentoAlternado`: a ordem divide o beat em intervalos iguais. Cada corte começa no `inicio` da fonte correspondente. Comparação alinhada depende da escolha e do ajuste das imagens, não de reconhecimento automático de rosto.
 - `detalheContexto`: a abertura do contexto acontece entre 15% e 78%. `detalhe` usa coordenadas da imagem inteira, exibida com contain; a marca acompanha o mesmo ponto. Usar fontes com dimensões conhecidas. Não misturar essas coordenadas com as de `anotacaoCena`.
 - `faixasSequenciais`: cada faixa tem um intervalo igual. Antes de ativar, exibe o frame inicial; depois do seu intervalo, fica congelada no último frame exibido. As faixas mudam de largura no horizontal e de altura no vertical.
-- `fotogramasMudanca`: imagens entram em 0%, 20% e 40%; o último cresce entre 79% e 99%. Cada fonte fica no primeiro frame do seu `inicio`.
 - `anotacaoCena`: `em` e `pausa` são frações do beat. A fonte congela no instante `em`, a marca aparece e, ao terminar a pausa, a reprodução retoma desse mesmo frame. `ponto` usa o quadro já recortado: conferir posição antes de editar o resto.
-- `retornoImagem`: a fonte atual pausa durante a lembrança e retoma do mesmo ponto, sem saltar conteúdo. Ao continuar no beat seguinte, descontar da fonte atual a duração da lembrança.
 - `palavraRecortada`: palavra e recorte entram entre 6% e 23%. Escolher palavra curta que não repita o que o público acabou de ler; conferir se o recorte deixa parte suficiente das letras visível.
 - `personagemPrimeiroPlano`: Nox troca PNG a cada 0,8 s, sem mover partes do desenho. A cena da obra segue ao lado; os olhos e a ação devem continuar legíveis.
 - `personagemReacao`: Nox aparece em `em` (padrão 28%), troca para o segundo PNG no meio do intervalo e sai em `ate` (padrão 83%). Sem tween de entrada, saída ou corpo. Duas poses precisam representar a reação da fala.
