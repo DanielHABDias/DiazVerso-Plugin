@@ -20,6 +20,7 @@ Abrir quando a montagem, foco, movimento, iluminação ou transição precisar d
 
 - [Lemo-Opuscar — direção](https://github.com/lemomo-ai/lemo-opuscar/blob/main/DIRECTOR.md): estudar a justificativa de enquadramento, movimento e duração e o mapa de eventos sonoros; adaptar a cena existente, não importar pipeline ou estilo.
 - [cartoon-3d-short](https://github.com/mromidev/claude-animated-shorts): estudar recortes planos em camadas, luz de cena e foco, enquadramento e comparação de frames; não adotar regras próprias de inglês, ausência de legendas, ritmo/volume ou assets. Recursos não documentados no kit são hipóteses para o Content Lab, não props existentes.
+- Os padrões já observados nos dois Reels do plano estão em [estilos de referência](estilos-reels.md).
 - As referências do canal e Reels servem para aprender princípios de continuidade e transformação, não copiar composição, trilha ou identidade. Descobrir novas referências pertinentes quando necessário. Não afirmar playback de material não assistido. Ver [montagens 2D](montagens-2d.md) para cenas existentes e [som](som.md) para ataques, silêncio e pontes.
 
 ## Ensaio e revisão por cena
