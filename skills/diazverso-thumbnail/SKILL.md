@@ -25,8 +25,9 @@ Short (SH_): criar e revisar somente a variante A, vertical 9:16. Não criar B n
 4. Escolher artes de quadrinhos/desenhos com emoção clara; filme/live-action somente a pedido explícito do criador, conforme o [modelo](references/modelo-palavra.md). Texto **curto e forte**: uma palavra ou uma frase de até quatro palavras que zomba, provoca ou instiga ("FRAUDE", "VIROU PILHA"), grande na imagem. Não repete o título; cria contraste ou completa a promessa, e o vídeo cumpre o que ela diz. Usar Anton de `assets/brand/fonts/anton/` (SIL OFL) ou outra fonte licenciada.
 5. Usar o Nox canônico de `assets/brand/nox/Nox.png` e suas poses, quando acrescentar identidade ou comentário sem competir com assunto; não redesenhar. Preservar posição, escala e pose aprovadas ao revisar. Pose nova exige Character Lock e revisão real.
 6. Arte HQ madura com contraste e profundidade a serviço da ideia, não painéis/balões infantis automáticos. Diretrizes de cor são hipóteses para o designer, **não validação de contraste de pixels**.
-7. Cada asset indicado deve registrar direitos, evidência e fonte. Ausência de material aprovado gera `PENDENTE DE DIREITOS`, não troca silenciosa por imagem de terceiros.
-8. Cada variante deve documentar `angle`, `visual_metaphor`, `layout`, `on_image_text`, `focus`, `contrast_plan`, `nox`, `assets_used`, `rationale`. Entregar dois conceitos A/B e uma recomendação editorial **sem prever CTR**.
+7. Teste de leitura: conferir a arte em cerca de 160 px e borrada (assunto, expressão e palavra precisam sobreviver); sem o texto, a imagem ainda diz algo; sem o título, ainda há tensão. Interrogação na arte não melhora o clique. Pesquisar assets com prévia real, fonte, direitos e recorte verificados, apresentando uma escolha por vez entre A e B.
+8. Cada asset indicado deve registrar direitos, evidência e fonte. Ausência de material aprovado gera `PENDENTE DE DIREITOS`, não troca silenciosa por imagem de terceiros.
+9. Cada variante deve documentar `angle`, `visual_metaphor`, `layout`, `on_image_text`, `focus`, `contrast_plan`, `nox`, `assets_used`, `rationale`. Entregar dois conceitos A/B e uma recomendação editorial **sem prever CTR**.
 
 ## Gerar a imagem com o kit
 
