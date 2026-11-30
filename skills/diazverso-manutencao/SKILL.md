@@ -25,4 +25,4 @@ Trabalhar sempre na `main` da fonte autorizada, verificar a versão corrente e p
 7. Executar validação proporcional em ambiente isolado; entregar somente recursos operacionais e ferramentas de manutenção necessárias, sem fixtures, renders de demonstração ou relatórios de execução.
 8. Atualizar a versão e salvar pela fonte GitHub do plugin. Não instalar automaticamente.
 
-Com a fonte local disponível, `scripts/validate_plugin.py` valida o pacote e `scripts/build_plugin.py` o constrói. Esses utilitários ficam na raiz do repositório. Respeitar as instruções do host e do criador acima desta política.
+Com a fonte local disponível, `scripts/build_skill_graph.py` regenera `skills/GRAFO.md` após mudar skills, tabela de entrada ou referências; `scripts/validate_plugin.py` valida o pacote (incluindo o grafo atualizado) e `scripts/build_plugin.py` o constrói. Esses utilitários ficam na raiz do repositório. Respeitar as instruções do host e do criador acima desta política.

@@ -81,9 +81,11 @@ def reserve_insert(snapshot: dict, prefix: str, operation_id: str, fields: dict,
             if record.get("TIPO") != kind or not fields.get("idea_id") or not re.search(origin, record.get("OBSERVAÇÕES", "")):
                 return {"status": "REQUIRES_RECONCILIATION", "id": prior.get("id"), "requests": []}
         return {"status": "ALREADY_COMMITTED", "id": prior["id"], "requests": []}
-    counter_key = "LAST_ID_" + prefix
+    # VD e SH compartilham uma só sequência de produção; TF é separado.
+    family = {"TF"} if prefix == "TF" else {"VD", "SH"}
+    counter_key = "LAST_ID_TF" if prefix == "TF" else "LAST_ID_VD"
     counter = entries.get(counter_key)
-    history = [i for i in historical_ids if i.startswith(prefix + "_")]
+    history = [i for i in historical_ids if i.split("_")[0] in family]
     if counter:
         if not re.fullmatch(r"\d{1,4}", str(counter[1])):
             raise ValueError("Corrupt high-water counter")

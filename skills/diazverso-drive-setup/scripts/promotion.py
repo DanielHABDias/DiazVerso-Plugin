@@ -100,7 +100,7 @@ def plan_promotion(ideas_rows: list[list], production_rows: list[list],
         return {"status": "BLOCKED_MISSING_CONTENT", "writes_performed": False}
     prefix = "VD" if kind == "LONGO" else "SH"
     ids = {x["ID"] for x in productions} | set(historical_production_ids)
-    current = [int(x.split("_")[1]) for x in ids if x.startswith(prefix + "_")]
+    current = [int(x.split("_")[1]) for x in ids if x.split("_")[0] in {"VD", "SH"}]
     number = max(current, default=0) + 1
     if number > 9999:
         return {"status": "BLOCKED_ID_SPACE", "writes_performed": False}

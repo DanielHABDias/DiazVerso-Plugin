@@ -74,7 +74,10 @@ Aplicar a [regra de seleção e idioma](../diazverso/SKILL.md#regras-inegociáve
 
 ## Fundos e acabamento
 
-Escolher `fundo` entre as opções aceitas pela cena no `motion_kit`, não apenas pelo catálogo geral. Half-Tone (`halftone`) é o fundo pontilhado quente, anteriormente chamado papel; `meio-tom` é outra opção do kit e também é preferida no canal. O kit ainda oferece `estrelas`, `espiral` e `solido` (cor sólida, preta por padrão; `tom` escolhe a cor). Os papéis procedurais são distintos: `papel` tem facetas amassadas; `papel-dobras`, vincos mais realistas. Eles mudam em passos de stop motion. Disponibilidade no aplicativo não os torna o fundo padrão do canal.
+Escolher `fundo` entre as opções aceitas pela cena no `motion_kit`, não apenas pelo catálogo geral. Half-Tone (`halftone`) é o fundo pontilhado quente, anteriormente chamado papel; `meio-tom` é outra opção do kit e também é preferida no canal. O kit ainda oferece `estrelas`, `quadrinhos` (colagem grande de painéis de HQ do kit, sem emendas, desfocada e com vinheta, para ambientar sem roubar atenção), `espiral` e `solido` (cor sólida, preta por padrão; `tom` escolhe a cor). Os papéis procedurais são distintos: `papel` tem facetas amassadas; `papel-dobras`, vincos mais realistas. Eles mudam em passos de stop motion. Disponibilidade no aplicativo não os torna o fundo padrão do canal.
+
+- **Animação:** toda entrada e virada tem antecipação, aceleração/desaceleração e overshoot (princípios Disney); planos 2.5D com parallax em camadas e luz em toda cena.
+- **Caixas:** nunca caixa ou fundo preto atrás de título ou carimbo; só a cena `frase` mantém a caixa, com borda colorida.
 
 O fundo `espiral` cobre as duas proporções durante a rotação e o pulsar; não acrescentar máscaras ou ampliação para compensar uma falha antiga. Conferir os indicadores de foco nos cantos da revelação, carimbos de conclusão legíveis e contraste dos títulos sobre a obra. Título é opcional: omitir quando não acrescentar informação, em vez de preencher a barra por hábito.
 

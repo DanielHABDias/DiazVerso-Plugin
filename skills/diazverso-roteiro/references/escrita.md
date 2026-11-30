@@ -44,7 +44,7 @@ Ao longo do texto:
 - **Novos ganchos:** renovar a curiosidade por evidência ou mudança narrativa. A faixa de 60–90 s serve para investigar trechos estagnados, não para inserir cliffhangers artificiais.
 - **Tamanho:** usar os casos necessários para sustentar a proposta, sem repetir pontos ou alongar artificialmente.
 
-## Estrutura do Short (45–75 s)
+## Estrutura do Short (60 s ou mais quando o conteúdo sustentar)
 
 Para o Short do zero. Os intervalos abaixo são referências adaptáveis, não duração medida. Ao planejar um longo, sinalizar trechos com gancho, contexto, prova e payoff próprios em notas de direção, sem interromper a narrativa para fabricar cortes. O corte do longo reaproveita a narração e é selecionado pelos tempos reais ([Shorts](../../diazverso-shorts/SKILL.md)).
 
@@ -54,7 +54,7 @@ Antes do Short do zero, completar "Este Short existe para mostrar que…". Duas 
 2. **2–10 s:** contexto suficiente para quem não viu o longo, com a evidência correspondente.
 3. **10–40 s:** provas pertinentes, com imagens alinhadas às ideias; não obrigar uma prova por frase.
 4. **40–55 s:** a virada: "só que…", o aparte do Nox ou a comparação.
-5. **55–70 s:** payoff conciso que responde o gancho, sem limite artificial de palavras na fala.
+5. **55–60 s (ou mais, se o conteúdo sustentar):** payoff conciso que responde o gancho, sem limite artificial de palavras na fala.
 6. **Fim:** uma pergunta que faça a pessoa comentar. Se possível, a última frase conversa com a primeira para o vídeo rodar em loop.
 
 ## Frases

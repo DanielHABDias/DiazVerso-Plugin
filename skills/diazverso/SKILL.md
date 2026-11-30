@@ -89,4 +89,4 @@ Shorts têm somente título A e thumbnail A (9:16), sem teste A/B. Título B e t
 | Drive e Sheets | diazverso-drive-setup |
 | Mudar o plugin | diazverso-manutencao |
 
-Pedidos com várias etapas seguem a ordem da produção e abrem só a skill da próxima etapa.
+Pedidos com várias etapas seguem a ordem da produção e abrem só a skill da próxima etapa. Na dúvida sobre a referência, consulte o [grafo](../GRAFO.md) e abra só a linha pertinente.

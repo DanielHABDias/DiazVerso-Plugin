@@ -166,6 +166,9 @@ def validate()->dict:
                 owned+=files
             for name in pngs:
                 require(owned.count(name)==1,'Pose PNG missing from catalogo.json (or listed twice): '+name)
+    # Grafo de roteamento gerado: precisa refletir as skills atuais.
+    from build_skill_graph import OUTPUT,render
+    require(OUTPUT.is_file() and OUTPUT.read_text('utf-8')==render(),'skills/GRAFO.md desatualizado: rode scripts/build_skill_graph.py')
     return {'status':'VALID','version':manifest['version'],'skills':skill_count,'resources':len(resource_files()),
             'python_syntax':python_count,'javascript_syntax':js_count,'references':'VALID'}
 

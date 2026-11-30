@@ -29,7 +29,7 @@ Usar `scripts/sheets_batch.py` (`reserve_insert`) com:
 
 **Exigir escritor único coordenado pelo host.** Não existe lock distribuído nem compare-and-swap do Sheets neste módulo. Sem coordenação, não executar a escrita.
 
-Conferir CURRENT_SPREADSHEET_ID contra o ID real. Preservar LAST_ID_TF/VD/SH e OP_<operation_id> em Config. O batch reúne a linha, o contador e o ledger; enviá-lo pelo conector autorizado e reler os campos gravados.
+Conferir CURRENT_SPREADSHEET_ID contra o ID real. Preservar LAST_ID_TF e um contador único de produção (longos e Shorts, a mesma sequência) e OP_<operation_id> em Config. O batch reúne a linha, o contador e o ledger; enviá-lo pelo conector autorizado e reler os campos gravados.
 
 Em resposta perdida ou timeout, reler e recalcular com a mesma operação. ALREADY_COMMITTED não exige escrita. REQUIRES_RECONCILIATION exige localizar a produção/origem antes de continuar. Mesmo operation_id com conteúdo diferente é conflito. Não reenviar batch em cache nem decrementar contadores.
 

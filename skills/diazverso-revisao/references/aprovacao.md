@@ -5,7 +5,7 @@
 ## Entradas
 
 - Identificação estável `VD_####` ou `SH_####`, tipo e versão/data do roteiro, com URL do Google Doc nativo se existir e puder ser lido.
-- Tese e promessa, títulos A/B, conceito de thumbnail, gancho, payoff e revisão da embalagem.
+- Tese e promessa, títulos A/B (só no vídeo longo; o Short tem apenas A), conceito de thumbnail, gancho, payoff e revisão da embalagem.
 - Relatórios aplicados **ao mesmo roteiro/versão** das revisões facts (fatos/fontes), structure (estrutura/ritmo) e voice (voz). Uma skill existente sem relatório **não conta como revisão executada**.
 - Decisão explícita do criador sobre versão final do roteiro e escolha do packaging. Não inferir consentimento pelo silêncio, por links existentes ou por resultado positivo de ferramenta.
 

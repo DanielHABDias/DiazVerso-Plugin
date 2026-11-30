@@ -4,7 +4,7 @@
 
 ## Entradas e ativação
 
-- Roteiro ou trecho identificado (versão/data), tese, títulos A/B, conceito de thumbnail, gancho e fontes já reunidas.
+- Roteiro ou trecho identificado (versão/data), tese, títulos A/B (só no vídeo longo; o Short tem apenas A), conceito de thumbnail, gancho e fontes já reunidas.
 - Se estiverem disponíveis, fontes primárias da obra, créditos, entrevistas, documentação oficial, materiais dos criadores e dados reais; fontes secundárias confiáveis complementam, mas não substituem automaticamente uma fonte primária.
 - Conferir datas e versão da obra: quadrinhos, adaptações, timelines, reboots e universos alternativos podem contradizer-se sem erro. Não misturar cânones.
 - Não carregar biblioteca inteira, nem inventar acesso ao Drive, YouTube ou navegador. Consultar referências apenas para a alegação ativa.

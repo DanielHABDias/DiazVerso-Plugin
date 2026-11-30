@@ -16,6 +16,7 @@ Métricas informam testes; não provam causa nem garantem sucesso. Usar só dado
 - Declarar amostra e confiança (alta, média ou baixa). Poucas impressões são hipótese, não diagnóstico; não trocar a thumbnail por ansiedade.
 - Separar, quando houver: visualizações intencionais, pessoas únicas, espectadores novos e recorrentes.
 - Cada achado vira **observação e amostra → hipóteses concorrentes → trecho ou embalagem a conferir → um ajuste testável e o sinal esperado**. Mudar uma coisa por vez; várias mudanças juntas são pista, não causa.
+- Cada achado volta para títulos, thumbnail ou roteiro como hipótese do próximo vídeo.
 
 ## Utilitário
 
