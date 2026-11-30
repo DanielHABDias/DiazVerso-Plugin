@@ -1,14 +1,14 @@
 # Som da edição: onde entra, de onde vem
 
-A voz manda. Os SFX marcam o que acontece na tela, e a trilha fica por baixo. Cada som está ligado a um evento visível; som sem evento é ruído.
+A voz manda. Os SFX marcam o que acontece na tela, e a trilha fica por baixo. Cada som tem função perceptível: evento, ação, transição, ambiente ou antecipação. O silêncio também tem função.
 
 ## 1. Onde pôr cada som
 
-O som cai no quadro do evento, não no começo do beat por hábito.
+O som cai no quadro do evento, não no começo do beat por hábito. Não sonorizar cada corte: usar corte silencioso se a voz, a música ou a continuidade já conduzirem.
 
 | Evento na tela | Som do kit | Quando |
 | --- | --- | --- |
-| Corte seco para cena nova | `whoosh` ou `swish`, alternando; `whoosh-rapido` nos cortes de ritmo acelerado | alinhar o ataque ao corte; antecipar só após escutar o arquivo atual |
+| Corte seco que pede reforço | `whoosh` ou `swish`, alternando; `whoosh-rapido` nos cortes de ritmo acelerado | alinhar o ataque ao corte; antecipar só após escutar o arquivo atual |
 | Transição longa, câmera voando, entrada de capítulo | `whoosh-lento` | ajustar o movimento à gravação atual (arquivo de ~2,16 s), conferindo o ponto de chegada |
 | Botão, caixinha de inscrição ou like sendo "clicada" | `clique` | no quadro do clique da caixinha |
 | Sininho, notificação, "acertou" | `sino` | no quadro em que o ícone aparece |
@@ -27,9 +27,9 @@ Sons de meme (`tapa-eco`, `explosao`, `sino`) perdem a graça quando repetem: no
 Regras:
 
 - **Um som principal por evento**, no máximo dois em camada (por exemplo `impact` + `sub`).
-- **Variar:** o mesmo som não repete em trocas seguidas; alternar `whoosh` e `swish`.
+- **Variar com função:** não repetir efeito por hábito; manter assinatura sonora quando intencional, alternar ou omitir quando cansar.
 - **Não cobrir a fala:** corte (`whoosh`, `swish`) em 0,3; `impact`, `pop` e `camera` entre 0,35 e 0,45; `explosao` no máximo 0,35. Nunca empilhar `sub` e `impact` fortes junto da voz (satura o pico).
-- **Silêncio é ferramenta:** antes de uma virada, a trilha some por meio segundo e o `impact` volta com ela.
+- **Silêncio é ferramenta:** testar pausa curta antes de virada quando útil; não interromper música ou voz automaticamente. Pontes sonoras podem manter continuidade entre planos.
 - **Som da obra:** no plano comum, se a cena mostra um soco, uma explosão ou uma porta, o SFX combina com essa ação (soco → `impact`, porta → `camera` curto) e o vídeo da obra fica mudo. O áudio original entra só nos trechos escolhidos de 5–7 s (2–3 por vídeo longo, 1 por Short) com `pausas` no plano e `som: true` na cena, conforme o [padrão de edição](padrao-de-edicao.md).
 - **Conferência da origem:** nos intervalos sem narrador, o áudio original acompanha o vídeo real da obra. Trilha/SFX criados para um painel, foto ou frame não são áudio original da obra; não criar uma pausa de narração para esse material. Escutar cada candidato, registrar fala/ação e fonte, abaixar a trilha do canal e verificar a reprodução efetiva no render.
 - **A trilha se ouve:** cerca de 15–20 dB abaixo da voz enquanto ela fala (no Content Lab, `music.volume` ≈ 0,8 e `music.duck` ≈ 0,55), em volume constante durante toda a narração (sem subir nos respiros entre frases), quase muda sob o áudio da obra (`music.pausa` ≈ 0,08) e de volta ao volume cheio só depois da última fala, na tela final.
@@ -59,6 +59,10 @@ Duração de arquivo não é instante de ataque nem de pico. Escutar antes de al
 Nas cenas narrativas, recalcular `narrativeEvents` com props, duração e fps reais e usar sua saída em `beat.sfx`. O helper mantém cerca de um som por segundo, prioriza viradas (`impact`, `error`, `sub`) e espaça sinais em geral por 0,3 s; `sub` pode reforçar `impact`. Não acrescentar som a cada cartão para compensar a redução automática. Conferir caudas entre beats e deixar diálogos emocionais respirarem.
 
 Para um som que falta, buscar uma gravação licenciada ou criar uma receita original. O gerador local `../scripts/build_motion_sfx.mjs` serve para novos rascunhos sintéticos, sem substituir as gravações do kit. Para usar um novo nome no plano, acrescentar o WAV e a licença ao repositório do Content Lab e registrar no catálogo; só então `motion_kit` passa a aceitá-lo. Se distribuir o arquivo no plugin, atualizar também `assets/manifest.json` e validar.
+
+## Recuperar efeitos antigos
+
+Consultar histórico Git e catálogo do Content Lab para identificar versão, arquivo, licença e função dos sons antigos. Não presumir que são procedurais. Comparar arquivo antigo e atual na mesma cena, com mesma fala, trilha e nível percebido; verificar ataque, cauda, inteligibilidade, clipping e função. Se aprovado, integrar com identificador distinto e crédito válido, preservando os atuais e cenas aprovadas. Sem arquivo/licença ou acesso ao app, registrar pendência; não inventar áudio ou substituir automaticamente.
 
 ## 3. Buscar sons prontos (Openverse)
 

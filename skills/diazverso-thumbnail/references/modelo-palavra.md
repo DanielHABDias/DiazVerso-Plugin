@@ -12,42 +12,22 @@ Importar cada PNG no Content Lab assim que ficar pronto, registrar fonte e situa
 
 ## Camadas, de trás para a frente
 
-1. **Fundo `quadrinhos` do Content Lab**: colagem de revistinhas do catálogo, discreta e escurecida. Não é preciso copiar um fundo para cada projeto ou gerar outra colagem.
-2. **Meio-tom**: pontilhado preto cobrindo o fundo, combinado com vinheta escura; atrás do recorte e dos textos.
+1. **Fundo limpo:** cor, luz ou textura discreta que separe o assunto. Não usar colagem de quadrinhos nem moldura como padrão; escolher opção suportada pelo catálogo.
+2. **Textura opcional:** meio-tom ou vinheta discreta só se não poluir ou reduzir leitura.
 3. **Palavra principal** sólida, grande e brilhante em Anton, atrás do recorte.
 4. **Personagem da obra**, grande e com halo preto. O rosto e a emoção precisam se ler no celular. Preservar a identidade e os elementos aprovados.
 5. **Contorno fino da palavra principal**, alinhado com o preenchimento, na mesma cor e com brilho, na frente do recorte. Conferir que parte suficiente da palavra sólida continua visível.
 6. **Palavra complementar opcional**, sólida em Anton, somente na frente. Sem borda pesada ou deformação arbitrária. Até quatro palavras somando os dois textos; complementar o título.
-7. **Moldura colorida**: fina, com quinas internas arredondadas e exterior ocupando o retângulo da thumbnail.
-8. **Nox por cima de tudo**, inclusive da moldura: cabeça muito grande no canto inferior, olhos e gesto legíveis, corpo cortado pela borda. Depois da aprovação, preservar pose, posição e escala.
+7. **Sem moldura por padrão.** Só usar se o criador solicitar outra direção.
+8. **Nox canônico quando útil:** posição e escala subordinadas ao assunto e texto; pode ficar fora quando prejudicar o foco, conforme contrato e aprovação.
 
-As cores das palavras podem variar conforme o conceito. A moldura usa a paleta azul/amarelo/vermelho do canal. Não inserir assinatura, nome do canal ou selo na moldura por padrão. Fundo claro ou outra composição só a pedido do criador ou quando necessário à promessa; conferir o contraste real.
+As cores das palavras podem variar conforme o conceito. Não inserir assinatura, nome do canal ou selo por padrão. Fundo claro ou escuro conforme contraste e promessa. A referência provisória “Uknu” precisa ser identificada antes de estudá-la; não condicionar a composição limpa à identificação.
 
 ## Receita do Content Lab
 
 Usar **`thumbnails_generate`**, `style: "kit"`, `layout: "palavra"`. O Content Lab fornece o fundo, as camadas, as fontes e o contorno; o plugin define a direção e os parâmetros. Não escrever TSX específico do projeto nem alterar o app para cada thumbnail. Consultar `motion_kit` para o contrato atual. As medidas de estilo usam uma tela de referência 1280×720 e são escaladas pelo app; o longo é exportado em 1920×1080, com prévia de 320 px. No Short, somente A,9:16; adaptar o enquadramento e o texto para o vertical.
 
-Parâmetros do visual do canal:
-
-```json
-{
-  "layout": "palavra",
-  "background": "quadrinhos",
-  "texture": "halftone",
-  "outline": "cor",
-  "backgroundEffects": {"blur": 3, "brightness": 0.7, "saturation": 0.65, "vignette": 0.75},
-  "halftone": {"spacing": 9, "radius": 0.3, "opacity": 0.595, "color": "#000000", "full": true},
-  "border": {
-    "width": 7,
-    "radius": 24,
-    "colors": ["#2676E8", "#2676E8", "#F5C518", "#E63946"],
-    "stops": [0, 20, 52, 88],
-    "angle": 115
-  }
-}
-```
-
-A espessura equivale a 10,5 px em Full HD e o raio interno a 36 px. O Nox permanece sobre o contorno automaticamente. Se a moldura cobrir olhos, rosto, mãos ou texto relevante, ajustar só o enquadramento necessário; não mover elementos aprovados sem necessidade.
+Direção de configuração: consultar `motion_kit` para fundo simples, desativação de moldura e controle de textura/escala do Nox. Não enviar o preset antigo de colagem e borda. O catálogo documenta `background: "branco"`; testar essa opção e outras suportadas pela promessa. Se a ausência de `border` ativar um default ou o catálogo não permitir removê-la, registrar lacuna do Content Lab; não inventar flags, não certificar a thumbnail nem escrever TSX por produção. Na Etapa de evolução do aplicativo, validar a opção de remover a borda e manter receitas antigas já aprovadas.
 
 Completar cada variante com `label`, `mediaId` do PNG transparente, `text`, `tone`, `textY`, `humor`, `pose`, `side`, `focus` e `zoom`. O pacote do Nox precisa estar importado no projeto (`character_import`). Quando necessário:
 
@@ -60,6 +40,6 @@ O app salva a receita em `creative.packaging.thumbnailVariants`. Sem `variants`,
 
 ## Conferência e entrega
 
-Abrir a imagem inteira e a prévia de 320 px. Conferir o personagem e a emoção, qualidade do recorte e alpha, rosto e touca íntegros, palavra legível com preenchimento suficiente, meio-tom atrás do assunto, vinheta discreta, moldura sem cobrir o foco e Nox acima dela. Conferir cores e espessura no arquivo real; ajustar e gerar novamente se necessário.
+Abrir a imagem inteira e a prévia de 320 px. Conferir o personagem e a emoção, qualidade do recorte e alpha, rosto e touca íntegros, palavra legível com preenchimento suficiente, fundo limpo, textura discreta se usada, ausência de moldura por padrão e Nox sem competir com o foco. Conferir cores e espessura no arquivo real; ajustar e gerar novamente se necessário.
 
 Ler de volta a receita e os vínculos A/B gravados. Atualizar o kit com `deliverable_build`; não declarar aprovação humana sem o ok do criador. Publicação é manual.

@@ -31,7 +31,7 @@ Vídeos: [FALL](https://www.youtube.com/watch?v=Km8uHqIjNzA), [RunnyIA](https://
 | Título condensado sobre a cena escurecida e congelamento na piada (FALL) | `evidencia` com `legenda`, `titulo` |
 | Personagem 3D e câmera voando pelo espaço (vídeos feitos com IA e Three.js) | `nox3d` (Nox 3D com gesto) e `paineis3d` (painéis da obra no espaço) |
 | Textura constante: grão, linhas de scan, vinheta | Sempre ativa na composição |
-| Som em cada troca, pausa da música antes da virada | SFX por beat; ducking sob a voz |
+| Som em eventos relevantes, pausa da música antes da virada quando útil | SFX por beat; ducking sob a voz |
 
 ## Aberturas observadas
 
@@ -45,4 +45,4 @@ Vídeos: [FALL](https://www.youtube.com/watch?v=Km8uHqIjNzA), [RunnyIA](https://
 - **Ensino:** demonstração e progresso, com `formula` e `lista`.
 - **Argumento:** a imagem da obra sustentada por 3–5 s com câmera lenta.
 
-Combinar conforme a função. A cena muda quando a informação muda; nunca fica parada por falta de material.
+Combinar conforme a função. A cena muda quando a informação muda; sustentar quadro deliberadamente quando ajuda. Não manter plano por falta de material. Descobrir novas referências quando a demanda pedir e confirmar o trecho antes de atribuir técnica.

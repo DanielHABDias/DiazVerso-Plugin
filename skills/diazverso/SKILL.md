@@ -30,25 +30,25 @@ Shorts têm somente título A e thumbnail A (9:16), sem teste A/B. Título B e t
    8. plano de motion;
    9. prévias;
    10. enviar o render à fila e encerrar a resposta; revisão do arquivo e entrega são retomadas quando o criador voltar ao chat;
-   11. thumbnail final no [modelo do canal](../diazverso-thumbnail/references/modelo-palavra.md): palavra atravessando o personagem com halo escuro (preenchimento brilhante atrás, contorno na frente), fundo de quadrinhos com meio-tom e vinheta, moldura nas cores do canal com quinas internas arredondadas e Nox muito grande no canto, focado na cabeça, acima da moldura;
+   11. thumbnail final no [modelo do canal](../diazverso-thumbnail/references/modelo-palavra.md): composição limpa, sem moldura nem colagem decorativa de quadrinhos como padrão, assunto/emoção legíveis, texto complementar quando útil e Nox canônico sem disputar o foco; conferir o catálogo real e registrar lacunas do kit;
    12. kit de publicação manual (com o registro manual do Drive e da planilha, quando não houver acesso);
    13. Shorts cortados do vídeo longo: trechos que funcionam sozinhos, em 9:16, com a mesma edição e fechando na chamada para o vídeo completo ([Shorts](../diazverso-shorts/SKILL.md)). Short do zero só quando o criador pedir.
 5. **Edição = motion design do kit do Content Lab** (`../diazverso-motion/SKILL.md`). O Content Lab é neutro: o Nox entra em cada projeto importando o pacote `assets/brand/nox/` deste plugin com `character_import`, antes do plano de motion:
-   - **Ritmo:** troca de informação a cada 1,5–3 s, no ritmo do RunnyIA, com a câmera nunca parada.
+   - **Ritmo:** trocas de informação conforme a fala, a prova e o tempo de leitura. Usar referências de cadência como ponto de partida, não obrigação de corte ou câmera constante ([direção audiovisual](../diazverso-motion/references/direcao-audiovisual.md)).
    - **Visual:**
      - estética HQ madura: Half-Tone (`halftone`) e meio-tom (`meio-tom`) como fundos preferidos, alternando com estrelas, fundos escuros e explosões gráficas; fundo de papel e página decorativa não fazem parte da edição. Imagens reais de páginas de quadrinhos continuam permitidas como conteúdo;
      - Anton em títulos e legendas;
      - a cena da obra é a base, muitas vezes sozinha em tela cheia;
-     - abertura com a arte mais bonita do personagem em alta resolução e 5–6 cortes nos primeiros 5 s;
-     - o Nox em opinião e humor, a cada 10–20 s (no Short, a cada 6–10 s): aparte (cena desfocada, Nox inteiro subindo pela borda de baixo) gesticulando em stop motion: a pose troca enquanto ele fala, a cada 0,7–1 s, com poses do [catálogo](../diazverso-nox/references/poses.md) escolhidas conforme a narrativa, sem obrigação de usar todas;
-     - fundos, cores e cenas sempre variando, nunca iguais em seguida;
+     - abertura com imagem forte, pertinente e legível; cortes, aproximações e efeitos só quando ajudam a entender a promessa;
+     - Nox em opinião, explicação, dúvida, reação e humor conforme função; usar poses canônicas escolhidas pelo sentido e preservar o foco da prova. A frequência não é quota;
+     - fundos, cores e cenas variam quando a informação ou intenção muda; preservar continuidade quando a mesma composição funciona;
      - caixinhas HQ de lembrete (inscreva-se, like, opinião, spoiler) e recortes PNG do que está sendo falado;
      - cena da obra sempre que a fala citar algo; ela é a base do vídeo; cada imagem conferida aberta (mostra o que a fala diz, em resolução suficiente);
      - **Cena / som original = vídeo real da obra com seu áudio original**, com ação ou diálogo e a narração pausada: 2–3 trechos curtos em falas marcantes no longo. Painel de HQ, foto, frame congelado, slideshow ou imagem com zoom/parallax, trilha ou SFX não contam como cena original e nunca ocupam esse intervalo. Imagens e painéis entram durante a narração; vídeos de apoio também podem entrar durante a narração, mas com o áudio da obra mudo. Selecionar trechos pertinentes à fala, preferencialmente sem apresentador, react, webcam ou narração do uploader. Se houver interferência, buscar outra fonte; sem alternativa adequada, reenquadrar preservando a cena ou manter a presença do autor quando ela não prejudicar o argumento. A origem continua registrada. Buscar primeiro a mesma cena **dublada em português brasileiro**, com a dublagem da obra. Se só houver o trecho necessário em inglês, manter o áudio da cena e traduzir todas as falas em **caixinhas/balões HQ curtos que aparecem e trocam conforme o personagem fala**, com Anton, posição legível e sem cobrir a ação; nunca uma frase longa inteira parada. Conferir transcrição, tradução e tempos reais; seguir a [montagem das traduções](../diazverso-motion/SKILL.md#tradução-das-cenas-com-som-original). Identificar a adaptação quando ela difere da HQ e nunca usá-la como prova de um acontecimento exclusivo de outra continuidade. Sem vídeo pertinente com áudio conferido e origem registrada, manter a pendência ou a narração, sem substituir por imagem com música;
      - no vídeo longo, tela final de 15–20 s depois da última fala, só com a trilha;
-     - Shorts em 9:16 no mesmo padrão e no mesmo nível do vídeo longo, com o Nox constante ([padrão de edição](../diazverso-motion/references/padrao-de-edicao.md)).
+     - Shorts em 9:16 com mesmo acabamento, composição e ritmo próprios, Nox quando útil ([padrão de edição](../diazverso-motion/references/padrao-de-edicao.md)).
    - **Som:**
-     - SFX no quadro de cada evento da tela, variando, sem cobrir a fala; sons novos sintetizados ou do Openverse com licença comercial ([som](../diazverso-motion/references/som.md));
+     - SFX nos eventos que pedem reforço, sincronizados e abaixo da voz; corte silencioso e respiro são válidos ([som](../diazverso-motion/references/som.md));
      - legenda palavra a palavra: o tempo todo nos Shorts; no vídeo longo, só em trechos (gancho e apartes do Nox). A tradução de cenas em inglês é obrigatória também no longo e segue as falas da cena;
      - trilha licenciada abaixando sob a voz, mas audível do começo ao fim; SFX abaixo da voz, explosão mais baixa ainda.
    - **Proibido:**

@@ -1,19 +1,19 @@
 # Padrão de edição do Diazverso
 
-O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os números são a medida de um vídeo pronto: usar como alvo na decupagem e como conferência no render. Cenas, props e sons valem pelo `motion_kit` do Content Lab.
+O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os números históricos são referências para investigar ritmo e acabamento, não quotas. A [direção audiovisual](direcao-audiovisual.md) orienta a decisão e o teste de cada cena. Cenas, props e sons valem pelo `motion_kit` do Content Lab.
 
 ## Abertura (primeiros 5 s e primeiros 30 s)
 
-- **Primeira imagem:** a arte mais bonita do personagem central, em alta resolução (lado maior com pelo menos ~1500 px), em tela cheia, com foco no rosto e zoom. Nunca miniatura de wiki ou imagem pequena ampliada.
-- **Primeiros 5 s:** 5–6 cortes. Cada palavra forte do gancho troca a imagem: rosto do personagem → close → palavra gigante (`titulo`) → dois planos da obra. Flash e som em cada corte.
-- **Primeiros 30 s:** cerca de 15 trocas. Lista de fatos do gancho em cortes secos, um som diferente para cada item, e o placar (caixinha `livre` no canto superior direito) atualizando a cada item.
+- **Primeira imagem:** assunto reconhecível, ação/expressão ou prova que confirma a promessa, em alta resolução; enquadrar para o foco, não ampliar miniatura de baixa resolução.
+- **Primeiros 5 s:** entregar informação visual relevante e orientar o olhar; alternar planos, texto ou manter a imagem conforme a ideia. Não impor número de cortes, flash ou som por corte.
+- **Primeiros 30 s:** entregar prova e promessa cedo; contadores e listas só quando correspondem à estrutura real.
 - Legenda palavra a palavra em todo o gancho.
 
 ## Ritmo e variedade (vídeo inteiro)
 
-- Média de 2,5–2,7 s por troca; nenhum beat parado acima de 6 s, salvo os trechos com o áudio da obra.
-- A cena da obra é metade dos beats (`evidencia`, quase sempre em tela cheia ou em painel). O resto alterna `titulo`, `frase`, `personagem`, `aparte`, `lista`, `formula`, `comparacao`, `pagina`, `ficha`, `numero` e no máximo uma `paineis3d` a cada ~30 s.
-- **O Nox aparece a cada 10–20 s** (aparte ou cena `personagem`), sempre trocando de pose enquanto fala e com balão de ícone ou texto. Todas as poses do catálogo aparecem ao longo do vídeo.
+- Usar 1,5–3 s como referência para trocas de informação e ~2,5 s como ponto de partida histórico. Sustentar leitura, ação, reação ou respiro pelo tempo necessário; investigar estagnação sem contar cortes como qualidade.
+- A obra é base da evidência; alternar com cenas explicativas conforme função, sem percentual fixo. `paineis3d` só quando profundidade ajuda.
+- **Nox:** escolher função, enquadramento, posição e pose pelo argumento. Não usar todas as poses nem exigir intervalo fixo; preservar olhos e evidência.
 - Placar recorrente quando o roteiro conta vitórias ou derrotas ("KNULL 0 × 1 THOR"), na mesma caixinha e no mesmo canto.
 - Rótulo amarelo só quando a imagem mostra exatamente o que ele diz (edição, obra, personagem).
 
@@ -32,7 +32,7 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 
 ## Som
 
-- SFX em cada evento, abaixo da voz: corte 0,3; `impact`/`pop` 0,35–0,45; `explosao` no máximo 0,35. Nunca empilhar `sub` + `impact` fortes no primeiro segundo junto da voz (satura).
+- SFX em eventos relevantes conforme [som](som.md), sem preencher cortes por hábito; preservar voz e não empilhar impactos fortes.
 - **A trilha se ouve:** `music.volume` ≈ 0,8 e `music.duck` ≈ 0,55, ficando cerca de 15–20 dB abaixo da voz num volume **constante** durante toda a narração: não sobe nas pausas entre frases (sobe-e-desce a cada respiro é erro). Ela só volta ao volume cheio depois da última fala, na tela final. Trilha inaudível é erro.
 - Uma faixa pode cobrir o vídeo todo com `music.trechos`: um trecho forte da própria faixa no gancho, a troca de trecho dentro de uma pausa com áudio da obra, e o final natural da faixa caindo sobre a tela final. Medir onde a faixa termina de verdade (o fim pode ser silêncio) antes de calcular.
 - A trilha toca até o último quadro e sai em fade de ~4 s.
@@ -53,8 +53,8 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 
 O Short tem exatamente este padrão, só que vertical:
 
-- mesmo ritmo (troca a cada 1,5–3 s) e a mesma abertura (primeiros 3 s com 3–4 cortes e a imagem mais forte em alta resolução);
-- **o Nox constante:** aparte ou `personagem` a cada 6–10 s, trocando de pose e expressão;
+- ritmo e enquadramento adaptados ao 9:16, com gancho visual forte e tempo suficiente para ler;
+- **Nox quando útil:** reação, explicação ou aparte sem encobrir prova, texto ou ação;
 - legenda palavra a palavra o tempo todo;
 - um trecho com o áudio da obra quando houver fala marcante;
 - os mesmos níveis de som e trilha audível do começo ao fim;

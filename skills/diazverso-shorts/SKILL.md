@@ -23,12 +23,12 @@ description: "Use para criar Shorts Diazverso em 9:16: por padrão, cortes do v�
 ## Edição (os dois casos)
 
 1. Produzir pelo Content Lab (`../diazverso-contentlab/SKILL.md`) em projeto 9:16, com a receita de Short de `../diazverso-decupagem/references/receitas.md` e o padrão de edição:
-   - **abertura:** a imagem mais forte em alta resolução no primeiro segundo e 3–4 cortes nos primeiros 3 s; gancho antes de qualquer explicação, sem logo nem preâmbulo;
-   - **ritmo:** troca de informação a cada 1,5–3 s, câmera sempre em movimento, cenas e fundos variando;
-   - **Nox constante:** aparte ou cena `personagem` a cada 6–10 s, trocando de pose e de expressão enquanto fala;
+   - **abertura:** assunto forte e legível no primeiro segundo; corte quando a informação pedir, sem logo nem preâmbulo;
+   - **ritmo:** troca de informação conforme a fala e a leitura, composição readequada ao vertical, sem câmera ou fundo variando por obrigação;
+   - **Nox:** aparte, explicação ou reação quando úteis, poses conforme sentido e espaço para a evidência;
    - **obra como base:** cena da obra sempre que a fala citar algo, cada imagem conferida aberta; um trecho com o áudio da obra quando houver fala marcante;
    - **legenda palavra a palavra o tempo todo**, pelos tempos reais do Whisper;
-   - **som:** SFX em cada evento, abaixo da voz; trilha licenciada audível do começo ao fim ([som](../diazverso-motion/references/som.md));
+   - **som:** SFX nos eventos relevantes, abaixo da voz; trilha licenciada audível ([som](../diazverso-motion/references/som.md));
    - **diagramação:** 1080×1920, 30 fps; conteúdo entre 12% e 72% da altura e legenda acima da interface do Shorts (preset `references/preset-vertical-v1.json`; as margens não garantem a UI do YouTube, conferir em prévia real).
 2. Duração preferida de **pelo menos 60 s** quando o conteúdo sustentar (preferência do criador, não limite da plataforma). Menos que isso é decisão editorial registrada.
 3. Fora do Content Lab, a legenda sai de `scripts/captions.py <entrada.json> --srt-output <saida.srt>` com os tempos das palavras (`start_ms`, `end_ms`, `text`; `visual_text_only` só marca intervalos sem fala). Gerar SRT não é aferir sincronia: conferir no render.
@@ -43,6 +43,6 @@ Com render e evidências, executar `scripts/review_short.py <entrada.json>` (gan
 
 - Gancho antes de qualquer explicação; tese cumprida; payoff e CTA proporcionais.
 - No corte: o trecho se entende sem o vídeo longo e fecha na chamada com a thumbnail do vídeo completo.
-- O mesmo nível do vídeo longo: abertura forte, ritmo, Nox constante, imagens conferidas, trilha audível e SFX nos níveis do canal.
+- O mesmo nível do vídeo longo: abertura forte, ritmo, Nox com função, imagens conferidas, trilha audível e SFX nos níveis do canal.
 - 9:16 e zonas de segurança conferidos em frames reais; legenda sincronizada conferida no render.
 - **Postagem exclusivamente manual pelo criador.**

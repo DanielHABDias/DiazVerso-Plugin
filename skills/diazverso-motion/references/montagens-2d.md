@@ -69,6 +69,10 @@ Cada fonte é um objeto `{ midia: "media:<id>", inicio, titulo?, fonte?, foco?, 
 - `legendaVirada`: `virada` padrão em 42%; durante os próximos 18% o texto anterior aparece riscado junto à substituição. Depois fica só a frase corrigida. Preferir uma palavra ou expressão curta em cada campo.
 - `divisaoResolvida`: padrão começa a expansão em 33% e termina em 78%. As duas fontes avançam desde o início do beat. Para continuar a escolhida, somar a duração inteira do beat ao `inicio` dela.
 
+## Continuidade e profundidade
+
+Antes de usar uma transição, conferir o último frame da origem e o primeiro do destino: posição do assunto, direção do movimento, escala, cor e leitura. Para transformar texto em imagem ou revelar réplicas, conservar um elemento-âncora; só introduzir novos elementos após leitura do anterior. Usar [direção audiovisual](direcao-audiovisual.md) para camadas, parallax, luz e teste em 16:9/9:16. O contrato existente continua valendo; não inventar props de câmera ou luz.
+
 ## Revisão do canal
 
 Usar Anton, contorno de tinta discreto, estrelas, meio-tom e as cores do kit. Evitar sobreposição decorativa, textos longos e repetição da mesma transição. O Nox do plugin permanece com olhos amarelos sólidos, sem pupilas ou íris; qualquer mudança de expressão vem do PNG escolhido. Os recortes das obras também precisam corresponder ao argumento.
