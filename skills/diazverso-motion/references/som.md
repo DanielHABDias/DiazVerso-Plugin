@@ -66,6 +66,28 @@ Para um som que falta, buscar uma gravação licenciada ou criar uma receita ori
 
 Consultar histórico Git e catálogo do Content Lab para identificar versão, arquivo, licença e função dos sons antigos. Não presumir que são procedurais. Comparar arquivo antigo e atual na mesma cena, com mesma fala, trilha e nível percebido; verificar ataque, cauda, inteligibilidade, clipping e função. **Sons sintetizados originais, outro tipo de timbre**, disponíveis no kit do Content Lab ao lado dos atuais (ouvir em Documentação, Kit): `boom-sintetico`, `ding-sintetico`, `riser-sintetico`, `whoosh-longo-sintetico` e `whoosh-curto-sintetico`. São procedurais, sem amostras de terceiros, e a escuta ainda está pendente. Usar nos mesmos lugares de `impact`, `ding`, `riser`, `whoosh-lento` e `whoosh`, comparando na mesma cena e fala antes de preferir um timbre. Fontes conhecidas: (1) a biblioteca builtin de uma versão anterior do Content Lab (`ContentLab/builtin-assets/sfx`, 54 arquivos, como `Riser metálico`, `Riser prato reverso`, `Whoosh 01/03`, `Clique 01`, `Ding`, `Pop 01`, `Transição Flash`), que mistura efeitos neutros com sons de memes, jogos e séries: **conferir a licença de cada arquivo antes de qualquer uso**; (2) cinco procedurais removidos do plugin no commit `6cfc644` (`boom`, `ding`, `riser`, `whoosh-long`, `whoosh-short`), recuperáveis com `git show 6cfc644^:assets/sfx/<arquivo>`. Se aprovado, integrar com identificador distinto e crédito válido, preservando os atuais e cenas aprovadas. Sem arquivo/licença ou acesso ao app, registrar pendência; não inventar áudio ou substituir automaticamente.
 
+### Efeitos de meme, desenho e jogo (sintetizados)
+
+Recriações originais por síntese procedural (sem amostras de terceiros) dos timbres mais reconhecíveis de edição, memes e jogos. Estão no kit do Content Lab e em `assets/sfx/motion/`; a escuta está pendente. Regerar com `python3 scripts/gerar-sons-famosos.py --force` no repositório do Content Lab. Os de humor seguem a regra dos memes: no máximo um a cada 1–2 minutos, um por Short.
+
+- `impacto-grave-eco` (~2,40 s): revelação ou virada máxima, com eco longo; não em cortes comuns nem sob fala contínua (a cauda cobre a voz).
+- `queda-grave` (~1,25 s): decepção cômica, “bruh”, depois da fala; não em tema sério nem sobre a voz.
+- `erro-duplo` (~0,62 s): “errado”, “não é bem assim”, alternativa ao `error`; não para erro dramático (usar `glitch` ou `stinger-suspense`).
+- `arranhao-disco` (~1,10 s): interrupção, “pera aí”, virada brusca de assunto; não em transição suave nem com a trilha seguindo (a trilha deve parar junto).
+- `trombone-triste` (~2,45 s): fracasso cômico, plano que deu errado; não em perda real, morte ou tema sensível.
+- `buzina-tripla` (~1,85 s): comemoração exagerada, ironia de “vitória”; não junto de outro som alto nem perto da fala.
+- `boing-elastico` (~0,95 s): pulo, quique, algo que salta na tela; não em impacto pesado.
+- `grilos` (~2,50 s, estéreo): silêncio constrangedor depois de piada ou pergunta sem resposta; não com trilha alta por cima (abaixar a trilha).
+- `fanfarra-curta` (~1,45 s): revelação, conquista, “apresentando”; não em revelação sombria (usar `stinger-suspense`).
+- `bip-censura` (0,80 s, 1 kHz constante): cobrir palavrão ou spoiler, cortado no tamanho da palavra; não como efeito de transição.
+- `clang-metal` (~1,80 s): espada, armadura, objeto de metal, golpe seco; não em golpe de soco (usar `impact`).
+- `registradora` (~1,25 s): dinheiro, bilheteria, orçamento, lucro; não em número que não seja valor em dinheiro (usar `tick` + `ding`).
+- `stinger-suspense` (~2,50 s, estéreo): revelação sombria, reviravolta, ameaça; não em humor nem mais de uma vez por capítulo.
+- `swipe` (~0,42 s, estéreo, esquerda para direita): troca de card, lista ou tela deslizando; não em corte sem movimento lateral.
+- `moeda-8bit` (~0,60 s): ponto ganho, acerto, item coletado, em tom de jogo; não em valor final sério (usar `ding`).
+- `game-over-8bit` (~1,65 s): derrota, fim da linha, em tom de jogo; não em tragédia real.
+- `laser-8bit` (~0,32 s): tiro, raio, ataque de energia retrô; não em explosão (usar `explosao`).
+
 ## 3. Buscar sons prontos (Openverse)
 
 O [Openverse](https://openverse.org) reúne sons com licença aberta (a maior parte do Freesound) e tem uma API pública sem chave:

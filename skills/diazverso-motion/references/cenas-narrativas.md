@@ -24,6 +24,9 @@ Ler `motion_kit` para nomes, props, exemplos e eventos de som vigentes. O Conten
 | `trilhaViva` | Navegar por capítulos, entrar na obra e retornar à linha do tempo | Reutilizar a mesma lista; `de` e `ate` começam em 1. Usar eventos reais, sem inventar causalidade |
 | `personagemClose` | Nox ampliado, com balão de texto/ícone, para opinião, explicação e humor | Importar Nox; preservar o PNG e olhos sem pupilas. Escolher poses para a fala e dar 0,7–1 s por ideia |
 | `pensamentoVivo` | Expor dois ou três pensamentos simultâneos ao redor do Nox grande | Balões surgem e permanecem; não substituir cenas da obra por conceitos genéricos |
+| `carrossel3d` | Comparar de 2 a 6 obras, versões ou fases em anel que orbita e para no destaque | Quadros com a mídia real (`media:`); `destaque` é a conclusão, não decoração; cartão de cor só para rótulos |
+| `tunelQuadros` | Descer por etapas, camadas ou níveis até uma palavra de impacto | De 3 a 7 quadros em ordem real; a palavra final resume o ponto, não repete o último quadro |
+| `cuboRevelacao` | Percorrer 2–4 ideias ou lados de uma questão com giros secos | Uma ideia por face, texto curto; para provas da obra, preferir `evidencia` |
 
 As montagens por recorte, enquadramentos, faixas, anotações, retornos, cenas do Nox e transições de texto/cor estão no [guia de montagens e transições 2D](montagens-2d.md), com os nomes exatos das cenas e seus tempos.
 
@@ -49,3 +52,7 @@ Para continuar em `evidencia` sem reiniciar o vídeo, usar a mesma mídia e `che
 - Traduzir `som.eventos[].fracao` do catálogo para `sfx[].at` em segundos do beat. Mover o som quando mudar `virada`; não tocar evento de uma etapa ausente. Rever som abaixo da voz.
 - Nox é importado por projeto, nunca embutido no aplicativo. Poses especiais seguem a narrativa; não há obrigação de usar todas. Reação silenciosa pode ficar imóvel; a troca de pose acompanha fala quando houver fala.
 - Verificar abertura, virada e conclusão, tanto em 16:9 como em 9:16. Conferir texto, foco da mídia, transparência e correspondência com a narração antes de renderizar.
+
+## Moldura de TV nos trechos de filme
+
+`evidencia` aceita `tela`. Regra do canal: `tela: true` (linhas leves e vinheta) para uso geral e `tela: "forte"` para **trechos de filme, série e gravações antigas**: linhas marcadas, máscara RGB, aberração nas bordas, banda de varredura rolando, ruído e imagem mais escura e dessaturada. Não usar `forte` em HQ, arte estática ou capturas de tela (o ruído suja o texto), e conferir na prévia se o rosto ou a legenda continuam legíveis.
