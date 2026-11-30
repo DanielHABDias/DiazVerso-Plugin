@@ -366,3 +366,15 @@ Mediana dos 6 controles = 104932.5; candidato = 166374; razão = 1.59×. Idades 
 - **Feito (ContentLab):** quatro cenas novas em `motion-design.tsx`: `tituloMutante` (palavras empilhadas, fundo muda por cortina circular), `paginaDeitada` (mídia deitada em perspectiva, câmera desliza até palavra gigante), `palavraProfunda` (palavra com extrusão sobre a obra escurecida, recorte opcional), `gradeCrescente` (detalhe → sistema). Opus reescreveu a `trilhaViva` (três planos com parallax, câmera com inércia, luz no capítulo ativo, rebobinar em fita) mantendo props e testes, e aplicou luz e enquadramento (`SceneLight`) nas cenas narrativas, com ajustes em ecoVisual, lupaEvidencia, quadrosProfundidade, balancaCusto e anotacaoCena.
 - **Cenas parecidas (candidatas a corte, nada apagado):** memoria × retornoImagem; lupaEvidencia × detalheContexto; montagemEncaixe × fotogramasMudanca; bifurcacao × divisaoResolvida; duplaVida × comparacao × vinculo; convergencia × cronologiaRamos; dossie × efeitoDomino; quadrosProfundidade (coberta por carrossel3d e tunelQuadros); personagemClose × aparte × pensamentoVivo; enquadramentoAlternado × faixasSequenciais.
 - **Pendência:** Daniel decide os cortes (apagar cena exige migrar projetos que a usam); ver as cenas novas com mídia real.
+
+### 2026-11-30 | Pedidos de Daniel para retomar (quando a cota voltar) | Claude
+
+- **Já feito agora:** `tituloMutante` só muda a COR do fundo (um único estilo, `fundo`), sem caixa preta; `titulo` e `gradeCrescente` sem fundo preto atrás das palavras (fica só em `frase`, com a bordinha colorida); `palavraProfunda` com a palavra clara em camada própria (antes saía escura); título em amarelo sobre fundo amarelo vira branco.
+- **A fazer, em ordem:**
+  1. **Princípios da animação (Disney) em todas as cenas:** antecipação (recuo antes do movimento), aceleração e desaceleração, passar um pouco do ponto e voltar (overshoot), impacto em cada entrada, para gerar dopamina. Criar helper de easing/overshoot no kit e aplicar nas cenas existentes e nas novas.
+  2. **2.5D e parallax em todas as cenas**, como na Trilha Viva (Daniel gostou): planos com velocidades diferentes, luz direcional e profundidade. Regra para toda cena nova.
+  3. **`paginaDeitada`:** refazer sem o 3D forte: a página/imagem só levemente inclinada, a câmera acompanha por ela e no fim aparece a palavra escrita.
+  4. **`gradeCrescente`:** mostrar a grade bem mais cedo e trocar o estilo (Daniel não gostou).
+  5. **Fundo `explosao` → espiral:** criar o fundo de espiral e trocar todas as referências (kit, catálogo, contrato, testes, plugin, skills); sem preocupação com compatibilidade.
+  6. **Cenas antigas:** Daniel vai apagar os projetos antigos; pode remover cenas e compatibilidade sem migrar. Cortes sugeridos: `quadrosProfundidade`, `retornoImagem`, `fotogramasMudanca` (e os outros grupos parecidos listados na entrada anterior, a confirmar).
+  7. Escutar os sons novos; testar cenas com mídia real; `tela: "forte"` em filme real.
