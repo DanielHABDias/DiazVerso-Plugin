@@ -154,6 +154,19 @@ Começar por montagem, composição, movimento e iluminação na mesma cena. Os 
 - **[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar):** avaliar separadamente direção de cena e melhorias no motor. Para as cenas, estudar no [guia de direção](https://github.com/lemomo-ai/lemo-opuscar/blob/main/DIRECTOR.md) antecipação, ação e continuidade do movimento, poses legíveis e câmera com propósito. Comparar o antes/depois de uma cena curta com o Nox, usando a mesma narração. Essas técnicas se sobrepõem a princípios clássicos de animação associados à Disney; não presumir que o projeto implemente todos os 12 princípios.
 - **Para o Content Lab:** na [Etapa 6](#etapa-6-content-lab-nox-e-operação), comparar o [guia técnico](https://github.com/lemomo-ai/lemo-opuscar/blob/main/TECHNIQUE.md) com o que o motor já oferece: renderizar um quadro diretamente pelo seu tempo, sem depender do quadro anterior, e usar uma timeline única para alinhar cortes, efeitos, som e legendas. Se houver lacuna, medir tempo de prévia, consistência dos quadros e sincronia em um trecho curto antes de propor qualquer mudança. Conferir a [licença por material](https://github.com/lemomo-ai/lemo-opuscar#licence) antes de reaproveitar código, estilos ou assets; as permissões para criar um filme e para incorporar material ao plugin são distintas. Por enquanto, só referência e avaliação, sem instalar, copiar o pacote ou trocar de motor.
 
+### Dois Reels para estudar ritmo e continuidade
+
+As duas referências são gravações de tela com a animação rodando no computador. Os pontos abaixo vêm da descrição do Daniel; confirmar no playback e marcar breves trechos de interesse antes de aplicar.
+
+1. **[Reel 1: texto na tela, rapidez e fluidez](https://www.instagram.com/reel/DgJUe2UMH4-/).** O vídeo dentro da gravação é vertical. Estudar como a informação troca rápido sem parecer uma sequência de blocos soltos: entrada e saída do texto, ordem da leitura e como uma animação conduz à próxima. Buscar agilidade com clareza: a pessoa precisa conseguir ler e aprender, sem acelerar tudo por padrão.
+2. **[Reel 2: transformação dentro do mesmo plano](https://www.instagram.com/reel/DgWXyYuxFon/).** A abertura é mais lenta, com a construção de uma casinha. Depois entram palavras e imagens na mesma composição; uma imagem se multiplica em réplicas e o fundo muda de cor suavemente, sem precisar trocar de cenário. Estudar como passar de texto para imagem, preservar um ponto de referência visual quando o plano mudar e usar cor, posição e movimento para ligar os momentos.
+
+Aplicar os aprendizados a **cenas existentes** do Content Lab, não copiar os vídeos. Comparar a cena atual com uma versão ajustada usando a mesma fala: na primeira, avaliar tempo de leitura e conexão entre entradas; na segunda, avaliar continuidade no mesmo plano e transição texto → imagem → réplicas. Começar no **horizontal (16:9)**; adaptar para o **corte vertical (9:16)** com enquadramento, posição e tamanho do texto próprios, em vez de só recortar. Conferir em prévia por cena, sem render completo para cada ajuste.
+
+### Recuperar os efeitos sonoros antigos sem tirar os atuais
+
+- Identificar os SFX antigos que o Cláudio criou (possivelmente procedurais, a confirmar) pela biblioteca ou pelo histórico do projeto. Reintegrar os que ainda funcionam **como opções ao lado dos atuais**, sem sobrescrever a biblioteca nem mudar automaticamente as cenas já aprovadas. Testar os dois conjuntos na mesma cena e escolher por função e clareza sob a narração; preservar os atuais que já funcionam.
+
 **Entregável:** duas prévias comparáveis, com decisão por cena e uma referência enxuta para cada lacuna real.
 
 **Aceite:** a prova, a voz e a hierarquia visual ficaram legíveis; movimento, luz e som reforçam a intenção sem disputar atenção. Render completo fica para a entrega ou pedido explícito.
