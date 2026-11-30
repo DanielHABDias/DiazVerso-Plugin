@@ -20,7 +20,7 @@ Vídeos: [FALL](https://www.youtube.com/watch?v=Km8uHqIjNzA), [RunnyIA](https://
 
 | Técnica (referência) | Cena ou efeito do kit |
 | --- | --- |
-| Palavras gigantes em cortes secos, com bordas vermelha e azul, e zoom contínuo (RunnyIA) | `titulo`, `Punch` |
+| Palavras gigantes em cortes secos, com bordas vermelha e azul, e zoom contínuo (RunnyIA) | `titulo` |
 | Frases "pensadas" em fonte arredondada sobre fundo de estrelas, como respiro (RunnyIA) | `frase` |
 | Avatar âncora cuja expressão está nos olhos (RunnyIA) | Nox em poses (personagem do projeto no Content Lab) em `aparte`, `personagem`, `evidencia`, `lista`, `numero` e `cta` |
 | Interface recriada como prova: painel, número, seta (RunnyIA) | `numero`, `ficha` |
@@ -29,7 +29,7 @@ Vídeos: [FALL](https://www.youtube.com/watch?v=Km8uHqIjNzA), [RunnyIA](https://
 | Arte da obra sustentada com aproximação lenta (Um Nerd) | `evidencia` com `movimento` |
 | Personagens frente a frente na comparação (Um Nerd) | `comparacao` |
 | Título condensado sobre a cena escurecida e congelamento na piada (FALL) | `evidencia` com `legenda`, `titulo` |
-| Personagem 3D e câmera voando pelo espaço (vídeos feitos com IA e Three.js) | `nox3d` (Nox 3D com gesto) e `paineis3d` (painéis da obra no espaço) |
+| Personagem 3D e câmera voando pelo espaço (vídeos feitos com IA e Three.js) | `personagemDestaque` (personagem em PNG, sem 3D) e `paineis3d` (painéis da obra no espaço) |
 | Textura constante: grão, linhas de scan, vinheta | Sempre ativa na composição |
 | Som em eventos relevantes, pausa da música antes da virada quando útil | SFX por beat; ducking sob a voz |
 

@@ -16,6 +16,8 @@ O vídeo do canal é **uma composição Remotion** escrita como **roteiro em bea
 
 O roteiro em beats diz **o que** aparece, **quando** e **com qual som**.
 
+**Lista completa do kit:** [catálogo do kit de motion](references/catalogo-kit.md) traz todas as cenas (com quando usar, props principais e som sugerido), todos os fundos e todos os sons do Content Lab, gerados a partir do catálogo. Esta skill acrescenta o padrão do canal; se a lista e o `motion_kit` divergirem, vale o `motion_kit`.
+
 ## Fluxo
 
 1. Partir do roteiro aprovado, do [padrão de edição](references/padrao-de-edicao.md) (o nível que todo vídeo e todo Short precisa ter: abertura, ritmo, Nox, imagens, áudio da obra, som, tela final) e do [padrão visual](../diazverso-core/references/padrao-visual.md). Para decisões de corte, composição, luz e movimento, consultar [direção audiovisual](references/direcao-audiovisual.md); [linguagem das referências](references/linguagem.md) fornece exemplos de função.
@@ -31,7 +33,7 @@ O roteiro em beats diz **o que** aparece, **quando** e **com qual som**.
 6. Revisar frames de prévia antes do render: o assunto aparece? O texto é legível? Há sobreposição? A prova fica visível tempo suficiente? O movimento e a transição preservam o foco? Corrigir um achado por vez.
 7. Enviar o render final à fila e encerrar o turno, conforme a [regra principal](../diazverso/SKILL.md#regras-inegociáveis). Quando o criador voltar e o render estiver concluído, conferir o vídeo, escuta completa e o kit de publicação (`../diazverso-criacao-video/SKILL.md`).
 
-Para investigação, ramificações, revelações, mudança de vínculo (`vinculo`), lembrança e retorno (`memoria`), alternância entre responsabilidades (`duplaVida`), linha do tempo navegável por capítulos (`trilhaViva`), Nox em close (`personagemClose`) e pensamentos em balões (`pensamentoVivo`), consultar [uso narrativo das cenas do kit](references/cenas-narrativas.md). A implementação e os exemplos executáveis ficam exclusivamente no Content Lab. Para encaixes, comparação alinhada, detalhe/contexto, faixas, anotações, retorno de imagem, texto com recorte, reações do Nox e transições 2D, ler [montagens e transições 2D](references/montagens-2d.md).
+Para investigação, ramificações, revelações, mudança de vínculo (`vinculo`), lembrança e retorno (`memoria`), alternância entre responsabilidades (`duplaVida`), linha do tempo navegável por capítulos (`trilhaViva`), Nox em close (`personagemClose`) e pensamentos em balões (`pensamentoVivo`), consultar [uso narrativo das cenas do kit](references/cenas-narrativas.md). A implementação e os exemplos executáveis ficam exclusivamente no Content Lab; a lista de nomes válidos está no [catálogo do kit](references/catalogo-kit.md). Para encaixes, comparação alinhada, detalhe/contexto, faixas, anotações, retorno de imagem, texto com recorte, reações do Nox e transições 2D, ler [montagens e transições 2D](references/montagens-2d.md).
 
 ## Contrato
 

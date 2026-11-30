@@ -4,6 +4,8 @@ A voz manda. Os SFX marcam o que acontece na tela, e a trilha fica por baixo. Ca
 
 ## 1. Onde pôr cada som
 
+Lista completa dos 42 sons do kit, com uso e origem: [catálogo do kit](catalogo-kit.md). Esta seção só orienta onde cada um entra.
+
 O som cai no quadro do evento, não no começo do beat por hábito. Não sonorizar cada corte: usar corte silencioso se a voz, a música ou a continuidade já conduzirem.
 
 | Evento na tela | Som do kit | Quando |
