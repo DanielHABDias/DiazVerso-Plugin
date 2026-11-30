@@ -141,6 +141,10 @@ Começar por montagem, composição, movimento e iluminação na mesma cena. Os 
 
 **Variações visuais pontuais:** explorar pixel art ou efeito de jogo e preto e branco em piadas, apartes fora do fluxo normal ou momentos tristes. Escolher pelo efeito narrativo e conferir se o assunto continua legível. Não transformar em filtro padrão.
 
+### Referências de animação produzida com agentes
+
+- **[`cartoon-3d-short`](https://github.com/mromidev/claude-animated-shorts):** referência para estudar como o Claude Code planeja e renderiza histórias animadas com personagens 2D em cenários 3D via Three.js e Remotion. Começar pelo guia visual e pelos exemplos de direção de câmera, profundidade e foco, iluminação, silhueta de personagens e sincronização de som. Avaliar o que pode virar uma melhoria pontual no kit do Content Lab, como encaixar o Nox em camadas 2D/3D ou usar movimento de câmera para revelar algo. Comparar com a mesma cena no fluxo atual antes de adotar. Estudar a técnica sem copiar roteiro, personagens ou cenas de referência e sem instalar a skill nesta atualização do plano.
+
 **Entregável:** duas prévias comparáveis, com decisão por cena e uma referência enxuta para cada lacuna real.
 
 **Aceite:** a prova, a voz e a hierarquia visual ficaram legíveis; movimento, luz e som reforçam a intenção sem disputar atenção. Render completo fica para a entrega ou pedido explícito.
