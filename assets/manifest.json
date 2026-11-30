@@ -1168,6 +1168,71 @@
           "drawing_style": true
         }
       }
+    },
+    {
+      "id": "sfx.motion.boom-sintetico",
+      "name": "boom-sintetico.wav",
+      "kind": "sfx",
+      "path": "assets/sfx/motion/boom-sintetico.wav",
+      "size_bytes": 72044,
+      "sha256": "2810c19d1ff76e5ee850e4bf83945cbde287e58dcb6d8c6ba888db45da2cadb8",
+      "git_blob_sha1": "54a8119b81542f97488a2e8be0d1697694d130d9",
+      "mime_type": "audio/wav",
+      "rights": "Original sintetizado (procedural), sem amostras de terceiros; direitos do canal.",
+      "source": "gerador procedural original do Diazverso",
+      "status": "TECHNICAL_CANDIDATE_LISTENING_PENDING"
+    },
+    {
+      "id": "sfx.motion.ding-sintetico",
+      "name": "ding-sintetico.wav",
+      "kind": "sfx",
+      "path": "assets/sfx/motion/ding-sintetico.wav",
+      "size_bytes": 62444,
+      "sha256": "72e6d6a3f0211809d93384ce525ae709a59c8bef42b9757387a9fb9a855c384c",
+      "git_blob_sha1": "ae336530ebe10f3daca8a10d8f9139eccba829df",
+      "mime_type": "audio/wav",
+      "rights": "Original sintetizado (procedural), sem amostras de terceiros; direitos do canal.",
+      "source": "gerador procedural original do Diazverso",
+      "status": "TECHNICAL_CANDIDATE_LISTENING_PENDING"
+    },
+    {
+      "id": "sfx.motion.riser-sintetico",
+      "name": "riser-sintetico.wav",
+      "kind": "sfx",
+      "path": "assets/sfx/motion/riser-sintetico.wav",
+      "size_bytes": 144044,
+      "sha256": "f5d34886947f291c17d9592e790e672dc9aa90ddf5736e5ee7827a8e3d8e6857",
+      "git_blob_sha1": "c4b93edfcdc790a8dc1df0197d2fb024baf5376f",
+      "mime_type": "audio/wav",
+      "rights": "Original sintetizado (procedural), sem amostras de terceiros; direitos do canal.",
+      "source": "gerador procedural original do Diazverso",
+      "status": "TECHNICAL_CANDIDATE_LISTENING_PENDING"
+    },
+    {
+      "id": "sfx.motion.whoosh-longo-sintetico",
+      "name": "whoosh-longo-sintetico.wav",
+      "kind": "sfx",
+      "path": "assets/sfx/motion/whoosh-longo-sintetico.wav",
+      "size_bytes": 115244,
+      "sha256": "e40d3d4370408c72376faec89e51ea81a284886a7ce243021ce50c805c5d2f65",
+      "git_blob_sha1": "ceb700776db43e170106479ac8db14f914864c57",
+      "mime_type": "audio/wav",
+      "rights": "Original sintetizado (procedural), sem amostras de terceiros; direitos do canal.",
+      "source": "gerador procedural original do Diazverso",
+      "status": "TECHNICAL_CANDIDATE_LISTENING_PENDING"
+    },
+    {
+      "id": "sfx.motion.whoosh-curto-sintetico",
+      "name": "whoosh-curto-sintetico.wav",
+      "kind": "sfx",
+      "path": "assets/sfx/motion/whoosh-curto-sintetico.wav",
+      "size_bytes": 26924,
+      "sha256": "edeed370d0297f0e6ab46cbaedc649623e283c0a6979a86184d6c9f7b79654ab",
+      "git_blob_sha1": "cc2afbbea788ee5cbd27252ef8659c7309e7afa2",
+      "mime_type": "audio/wav",
+      "rights": "Original sintetizado (procedural), sem amostras de terceiros; direitos do canal.",
+      "source": "gerador procedural original do Diazverso",
+      "status": "TECHNICAL_CANDIDATE_LISTENING_PENDING"
     }
   ]
 }

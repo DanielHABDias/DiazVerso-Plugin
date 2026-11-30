@@ -343,3 +343,11 @@ Mediana dos 6 controles = 104932.5; candidato = 166374; razão = 1.59×. Idades 
 - **Mudança e motivo:** ContentLab `6c59d61`: Edição vira fluxo de cenas (um nó por cena, linha entre nós, falha em preto e branco com X pixelado e rótulo FALHOU, estado desatualizada via `stale` no manifesto, progresso, player com Esc e setas, rodapé que aprova pelo mesmo caminho do gate, editor manual atrás de “Editar manualmente”); sai da Edição o roteiro em beats e o resultado final (ficam na Revisão). ContentLab (commit seguinte): `boom/ding/riser/whoosh-longo/whoosh-curto-legado` no kit. Plugin: `estilos-reels.md` (padrões dos dois Reels) e `som.md`.
 - **Evidência:** `npm run check` com 444 testes e build; tela conferida em 1280 px e 375 px com o Short “o Otto sabia…” em modo leitura; os Reels e as folhas estão em `~/Downloads/Referencias-Reels`.
 - **Pendência / próxima ação:** ver uma falha real e uma prévia em andamento no app (gerar prévias de uma cena de teste em projeto de análise); escutar os `-legado` na mesma cena; avaliar a biblioteca builtin de 54 sons (memes e jogos) cena a cena e só importar o que tiver licença clara; transformar os padrões dos Reels em cenas do kit quando houver lacuna (grade que se multiplica, transição por padrão, fundo que muda de cor sem cortar).
+
+### 2026-11-30 | Ajustes pedidos por Daniel: nomes dos sons e documentação do kit | Claude
+
+- **Estado:** concluído; sem escuta dos sons.
+- **Decisões de Daniel:** sem a palavra “legado”, backup ou `.old` em nomes e textos. Os cinco sons procedurais passam a ser outro tipo de timbre, com sufixo `-sintetico` (`boom-sintetico`, `ding-sintetico`, `riser-sintetico`, `whoosh-longo-sintetico`, `whoosh-curto-sintetico`); substituem os nomes `*-legado` citados na entrada anterior, que não existem mais.
+- **Feito:** ContentLab: arquivos, catálogo e descrições renomeados, aparecem em Documentação > Sons do kit para ouvir (conferido após reiniciar o app); a Documentação das cenas ganhou lista com busca e mostra só a descrição da cena escolhida, com prévia 16:9 ou 9:16. Plugin: os cinco WAVs entraram em `assets/sfx/motion` e em `assets/manifest.json` (hash e direitos), e `som.md` diz quando usá-los.
+- **Evidência:** `npm run check` com 445 testes e build; `validate_plugin.py` válido; tela conferida no navegador.
+
