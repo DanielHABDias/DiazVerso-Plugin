@@ -31,6 +31,7 @@ Ler `motion_kit` para nomes, props, exemplos e eventos de som vigentes. O Conten
 | `palavraProfunda` | Clímax de uma ideia: palavra gigante com volume sobre a obra escurecida, com recorte opcional à frente | Variação da `palavraRecortada`; palavra curta; recorte PNG realmente transparente |
 | `gradeCrescente` | Passar de um detalhe para um sistema: o símbolo único troca e a grade se multiplica | Símbolos que representem a ideia; não usar como enfeite de transição |
 | `personagemDestaque` | Personagem da obra como assunto: PNG livre grande (`personagem: { midia, rotulo?, foco? }`) com contraluz na cor `luz`, sombra no chão e a obra desfocada atrás; `palavra` opcional | PNG realmente transparente e com licença registrada; não substitui o Nox nas falas do canal, só mostra o personagem citado |
+| `personagemTitulo` | Apresentar um personagem (PNG livre) com o nome ou a ideia em título gigante atrás dele, em 2.5D com contraluz e vinheta | Primeiro teste; PNG realmente transparente; título curto (até 2 linhas); evitar usar junto de `titulo` com as mesmas palavras |
 | `elencoProfundo` | Diálogo, rivalidade ou grupo: 2–4 PNGs em profundidade, quem fala (`falando` ou `ordem` por corte) à frente e iluminado | Alinhar `ordem` com quem a fala cita em cada trecho; não inventar falas canônicas; no máximo 4 personagens |
 | `transicaoLiquida` | Passar de uma obra/cena para outra com uma bolha líquida que se espalha (`cena` → `proxima`, `cor`, `origem`) | As duas mídias devem ser reais (`media:`); usar em viradas leves ou de humor, não em todo corte |
 | `transicaoOnda` | Passagem de lugar, tempo ou maré de acontecimentos: borda em onda com espuma varre a tela | Duração de 0,8–1,5 s; não encadear com outra transição orgânica |
@@ -53,7 +54,7 @@ Para continuar em `evidencia` sem reiniciar o vídeo, usar a mesma mídia e `che
 
 ## Compor no estilo do canal
 
-- Usar Anton e as cores do kit; preferir Half-Tone (`halftone`) e meio-tom (`meio-tom`), alternando com estrelas, escuro e espirais. Os fundos de papel amassado disponíveis no kit não são a base estética do canal; não usar página decorativa como fundo. Imagens reais de páginas de HQ podem ser conteúdo das mídias.
+- Usar Anton e as cores do kit; preferir Half-Tone (`halftone`) e meio-tom (`meio-tom`), alternando com estrelas, cor sólida (`solido`) e espirais. Os fundos de papel amassado disponíveis no kit não são a base estética do canal; não usar página decorativa como fundo. Imagens reais de páginas de HQ podem ser conteúdo das mídias.
 - Associar cada entrada ao tempo real da fala. Se a cena precisar de vários passos legíveis, dar tempo a cada um ou dividir o beat; não despejar todo o texto.
 - Usar `media:<id>` com os painéis e cenas citados; o motion organiza o argumento. Alternar com a obra sozinha em tela cheia.
 - Traduzir `som.eventos[].fracao` do catálogo para `sfx[].at` em segundos do beat. Mover o som quando mudar `virada`; não tocar evento de uma etapa ausente. Rever som abaixo da voz.
