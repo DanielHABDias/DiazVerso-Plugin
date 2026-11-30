@@ -27,6 +27,10 @@ Ler `motion_kit` para nomes, props, exemplos e eventos de som vigentes. O Conten
 | `carrossel3d` | Comparar de 2 a 6 obras, versões ou fases em anel que orbita e para no destaque | Quadros com a mídia real (`media:`); `destaque` é a conclusão, não decoração; cartão de cor só para rótulos |
 | `tunelQuadros` | Descer por etapas, camadas ou níveis até uma palavra de impacto | De 3 a 7 quadros em ordem real; a palavra final resume o ponto, não repete o último quadro |
 | `cuboRevelacao` | Percorrer 2–4 ideias ou lados de uma questão com giros secos | Uma ideia por face, texto curto; para provas da obra, preferir `evidencia` |
+| `tituloMutante` | Gancho ou virada de tese em 2–5 palavras que se acumulam enquanto o fundo muda de cor e de estilo | Uma ideia por palavra; não passar de 5; não usar logo depois de `titulo` com as mesmas palavras |
+| `paginaDeitada` | Mostrar uma página web, documento ou captura como um lugar: a câmera desliza por ela até uma palavra gigante | Mídia real e legível (`media:`); a palavra final é a conclusão do que foi mostrado |
+| `palavraProfunda` | Clímax de uma ideia: palavra gigante com volume sobre a obra escurecida, com recorte opcional à frente | Variação da `palavraRecortada`; palavra curta; recorte PNG realmente transparente |
+| `gradeCrescente` | Passar de um detalhe para um sistema: o símbolo único troca e a grade se multiplica | Símbolos que representem a ideia; não usar como enfeite de transição |
 
 As montagens por recorte, enquadramentos, faixas, anotações, retornos, cenas do Nox e transições de texto/cor estão no [guia de montagens e transições 2D](montagens-2d.md), com os nomes exatos das cenas e seus tempos.
 
