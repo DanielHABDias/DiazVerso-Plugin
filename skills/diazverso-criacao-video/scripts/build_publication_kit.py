@@ -146,6 +146,10 @@ def build_kit(data: dict) -> dict:
     seconds = [c["seconds"] for c in chapters]
     if chapters and (seconds != sorted(set(seconds)) or seconds[0] != 0 or len(seconds) < 3 or any(b - a < 10 for a, b in zip(seconds, seconds[1:]))):
         raise ValueError("Capítulos: começar em 00:00, ao menos três, ordenados e com 10 s ou mais cada")
+    video_seconds = data.get("video_seconds")
+    if chapters and video_seconds is not None:
+        if not isinstance(video_seconds, int) or isinstance(video_seconds, bool) or video_seconds <= seconds[-1] + 9:
+            raise ValueError("Capítulos: o último também precisa de 10 s ou mais até o fim do vídeo (video_seconds do render final)")
     pending = [title for key, title in (
         ("creator_approved", "aprovação do criador"),
         ("render_verified", "render final conferido"),
@@ -153,6 +157,8 @@ def build_kit(data: dict) -> dict:
     ) if not data[key]]
     if not short and not chapters:
         pending.append("capítulos com os tempos do render final")
+    if chapters and video_seconds is None:
+        pending.append("duração do render final (video_seconds) para conferir o último capítulo")
     if not short and not data.get("music"):
         pending.append("créditos da trilha licenciada")
     return {

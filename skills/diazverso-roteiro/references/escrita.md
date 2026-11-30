@@ -7,6 +7,9 @@ O roteiro é escrito para ser **ouvido** e **montado em beats**. A narração se
 - **Embalagem pronta:** título e conceito de thumbnail escolhidos (`../../diazverso-titulos/SKILL.md`). O roteiro existe para cumprir essa promessa, e a abertura confirma o clique nos primeiros segundos.
 - **Uma tese ou pergunta central clara:** formular a proposta em uma frase, seja sobre personagem, obra, acontecimento ou tema real. Personagem não precisa ser o sujeito da tese de ensino.
 - **Payoff definido:** o que o público entende no fim. Escrever o fim antes do meio.
+- **Gate da tese:** completar "Este vídeo existe para mostrar que…" e registrar quem se interessa, a pergunta específica, o que o vídeo demonstra, a evidência e o limite. Se a evidência não sustenta a promessa, reduzir a promessa, não aumentar o tom.
+- **Aberturas:** escrever cinco aberturas de mecanismos diferentes (pergunta, prova, contradição, cena, dado) e comparar duas por especificidade, tensão, prova e naturalidade de fala. Teste: se título e thumbnail sumissem, a primeira frase ainda faria a pessoa continuar? Avaliação manual, sem score de ferramenta.
+- **Cronologia só quando é a promessa:** obra antiga não pede retrospectiva. Se a tese for mais forte, a trajetória vira evidência; abertura com data só se ela inicia a cadeia causal. A obra principal aparece em 30–90 s.
 
 ## Estrutura do vídeo longo
 
@@ -44,6 +47,8 @@ Ao longo do texto:
 ## Estrutura do Short (45–75 s)
 
 Para o Short do zero. Os intervalos abaixo são referências adaptáveis, não duração medida. Ao planejar um longo, sinalizar trechos com gancho, contexto, prova e payoff próprios em notas de direção, sem interromper a narrativa para fabricar cortes. O corte do longo reaproveita a narração e é selecionado pelos tempos reais ([Shorts](../../diazverso-shorts/SKILL.md)).
+
+Antes do Short do zero, completar "Este Short existe para mostrar que…". Duas ideias independentes viram dois Shorts. Estrutura: gancho, contexto mínimo, uma ou duas provas fortes e payoff, de modo que funcione para quem chegou de paraquedas.
 
 1. **0–2 s:** a imagem mais forte e a frase do gancho juntas (contradição ou pergunta).
 2. **2–10 s:** contexto suficiente para quem não viu o longo, com a evidência correspondente.
@@ -87,6 +92,7 @@ Antes de entregar o roteiro, conferir todos os blocos `scene`: existe um candida
 - As transições têm relações claras e naturais, sem repetir conectivos por obrigação?
 - A curiosidade se renova com propósito, sem suspense vazio ou ganchos artificiais?
 - A fala mantém seu raciocínio independentemente dos beats visuais?
+- Lendo só as falas, sem os títulos de capítulo, todo início de bloco com pergunta, pronome ou "isso" tem referente na própria fala?
 - Toda afirmação sobre a obra tem uma mídia correspondente?
 - O payoff responde exatamente o que o título e o gancho prometeram?
 - As CTAs e a despedida atendem à regra da skill principal, com outros vídeos reais indicados no longo e "falou" como última palavra narrada?

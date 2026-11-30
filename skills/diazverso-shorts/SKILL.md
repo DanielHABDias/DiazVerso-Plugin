@@ -30,6 +30,8 @@ description: "Use para criar Shorts Diazverso em 9:16: por padrão, cortes do v�
    - **legenda palavra a palavra o tempo todo**, pelos tempos reais do Whisper;
    - **som:** SFX nos eventos relevantes, abaixo da voz; trilha licenciada audível ([som](../diazverso-motion/references/som.md));
    - **diagramação:** 1080×1920, 30 fps; conteúdo entre 12% e 72% da altura e legenda acima da interface do Shorts (preset `references/preset-vertical-v1.json`; as margens não garantem a UI do YouTube, conferir em prévia real).
+   - **mídia horizontal:** a obra em 16:9 ocupa o 9:16 em tela cheia (`cover`, centro), sem miniatura central com barras; reenquadramento pontual só como exceção registrada. A faixa de 12% a 72% vale para texto e legenda.
+   - **término:** o Short termina até 1,00 s depois da última fala audível, CTA incluída, sem cauda musical nem fade longo; silêncio final não conta. Conferir a duração real do MP4 depois do render.
 2. Duração preferida de **pelo menos 60 s** quando o conteúdo sustentar (preferência do criador, não limite da plataforma). Menos que isso é decisão editorial registrada.
 3. Fora do Content Lab, a legenda sai de `scripts/captions.py <entrada.json> --srt-output <saida.srt>` com os tempos das palavras (`start_ms`, `end_ms`, `text`; `visual_text_only` só marca intervalos sem fala). Gerar SRT não é aferir sincronia: conferir no render.
 4. Conferir prévias de todos os beats e o render inteiro (padrão de edição, "Conferência do render").

@@ -12,6 +12,7 @@ O plugin não distribui trilhas. A música vem de uma fonte com licença para ca
 | Incompetech (Kevin MacLeod), CC BY 4.0 | Crédito na descrição: faixa, autor, incompetech.com e o link da licença. |
 
 Não usar trilha de filmes, séries, jogos ou covers dessas trilhas; não usar faixa encontrada em vídeo de terceiros; não sintetizar "música" procedural como trilha final (os SFX procedurais continuam permitidos).
+Arquivo no computador, no Drive ou numa biblioteca local não comprova licença nem ausência de Content ID. Antes do uso, conferir o tipo de licença e a atribuição na fonte e registrar a evidência; trilha comercial de obra não vira royalty-free.
 
 ## Registro
 
@@ -21,10 +22,12 @@ Cada faixa entra na produção com a licença verificável: no Content Lab, `med
 
 Mapear clima por trecho (descoberta, tensão, impacto, humor, respiro); buscar faixas licenciadas com andamento e instrumentação que deixem espaço à voz. Comparar duas opções no mesmo trecho com nível semelhante e escutar transições, clareza e final; não escolher por fama, nem presumir licença de música ouvida em Reels. Guardar versão, fonte, licença, atribuição e trecho usado.
 
+Tom por função: mistério crescente pede clima próprio, não jazz leve; brutalidade vem de textura e graves; esperança depois de uma crise pede emoção contida. Só trocar de faixa quando a função emocional muda, e lembrar que o silêncio antes do payoff pode valer mais que uma troca.
+
 ## Uso
 
 - Uma faixa pode cobrir o vídeo inteiro em trechos (`music.trechos` no Content Lab): um trecho forte da própria faixa no gancho, a troca de trecho só onde a trilha está quase muda (um trecho com o áudio da obra) e o final natural da faixa sobre a tela final. Trocar de faixa, quando houver, também só nesses pontos ou entre blocos, nunca no meio de uma frase.
-- Medir a faixa antes de planejar: muitas terminam em silêncio antes do fim do arquivo. A trilha toca até o último quadro do vídeo e sai em fade de ~4 s.
+- Medir a faixa antes de planejar: muitas terminam em silêncio antes do fim do arquivo. Nos longos, a trilha toca até o último quadro e sai em fade de ~4 s; o Short termina até 1,00 s depois da última fala (ver [Shorts](../../diazverso-shorts/SKILL.md)).
 - A trilha abaixa sob a voz (o kit faz isso pelos tempos das palavras), mas continua audível: cerca de 15–20 dB abaixo da voz (`music.volume` ≈ 0,8, `music.duck` ≈ 0,55). Fica constante durante toda a narração, sem subir nos respiros entre frases; só volta ao volume cheio depois da última fala (tela final). Silêncio de até 0,3 s antes de uma revelação, quando ajudar.
 - **SFX em eventos relevantes**, com função; nem todo beat requer efeito:
   - `whoosh` ou `swish` em troca de cena;

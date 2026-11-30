@@ -37,3 +37,10 @@ Registrar (a) promessa e ponto de payoff, (b) mapa breve das batidas, (c) redund
 - Respeitar a voz autoral: explicar o tema, sem “YouTuber genérico”, ganchos falsos ou cliffhangers em cada parágrafo.
 - Não alterar Docs/Sheets sem conexão/permissões e leitura de retorno. **Aprovação estrutural não aprova o roteiro inteiro** nem altera status em Produções automaticamente.
 - Usar `diazverso-core` para preferências editoriais sob demanda; [voz](voz.md) para humanização e [aprovação](aprovacao.md) para o gate.
+
+## Testes complementares
+
+- **Valor cedo × progressão:** se a tese ainda não apareceu, antecipar; se a abertura já entregou provas, consequências e conclusão, guardar para depois só o que aprofunda.
+- **Contexto é evidência:** entra se aumenta a contradição, explica a causa, prepara uma prova ou muda a leitura; senão, resumir ou cortar.
+- **Palavra carregada na embalagem:** se título ou thumbnail usam uma, ligar o termo cedo à entidade e marcar se é fato, interpretação ou opinião; o payoff mostra por que a palavra estava lá. Se o roteiro só sustenta uma versão mais fraca, corrigir a embalagem.
+- **Ordem ao reduzir:** preservar tese, evidência indispensável, nuance que evita conclusão injusta, piadas que funcionam, CTA e contexto necessário, nessa ordem; exemplos extras saem primeiro, e entre dois equivalentes fica o melhor. Cortar onde o espectador já entendeu.

@@ -25,3 +25,7 @@ Para cada trecho problemático, mostrar `ANTES`, `DEPOIS` e `MOTIVO` de modo bre
 ## Gate
 
 Uma revisão de voz só fica concluída quando o texto revisado preserva **fatos e hipóteses marcados**, mantém a promessa narrativa, soa conversado em PT-BR e não introduz persona artificial. Reabrir facts/structure se as modificações alterarem evidência, ritmo ou payoff. Não marcar `REVISÃO=APROVADO` em Sheets: voice aprova no máximo a **qualidade textual da voz**, não o roteiro inteiro; script-approval exige gate editorial/humano. Não escrever em Docs/Sheets sem conexão, autorização e leitura de retorno.
+
+## Experiência pessoal
+
+Não escrever primeira pessoa de experiência ("quando eu joguei", "na minha primeira leitura", "eu senti") sem confirmação do criador. Sem ela, usar formulação neutra, como "a obra mostra…".

@@ -6,6 +6,7 @@ Abrir quando a montagem, foco, movimento, iluminação ou transição precisar d
 
 - Antes de cortar, identificar o que o público precisa entender ou sentir e onde está olhando. Priorizar emoção, argumento e ritmo; depois continuidade do olhar, eixo e espaço. A [Regra dos Seis de Murch](https://blogs.ischool.berkeley.edu/i290-viznarr-s12/the-rule-of-six-walter-murch/) é referência de decisão, não score automático.
 - Manter a prova até ser reconhecida. Cortar no ponto de informação, ação ou reação; não reiniciar movimento/texto a cada frase. Usar corte seco, continuidade no mesmo plano ou transição motivada. Antes/depois: conferir último/início de plano, direção, escala, ponto de interesse, áudio e entendimento. Alternar rapidez com respiro. Não adicionar efeitos para preencher silêncio.
+- **Palavra-âncora:** a prova ou o nome dito na narração fica legível até o fim da pronúncia, idealmente já assentado no começo dela; câmera e entrada terminam antes do termo, com um hold legível depois da chegada.
 - Classificar mídia: evidência da afirmação, explicação ou clima. Priorizar o quadro/trecho que mostra a ação, expressão ou detalhe no momento dito; verificar obra, versão, origem, direitos, resolução e recorte. Não usar apoio como prova. Respeitar a regra de áudio original.
 
 ## Composição, profundidade e luz

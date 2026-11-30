@@ -8,6 +8,7 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 - **Primeiros 5 s:** entregar informação visual relevante e orientar o olhar; alternar planos, texto ou manter a imagem conforme a ideia. Não impor número de cortes, flash ou som por corte.
 - **Primeiros 30 s:** entregar prova e promessa cedo; contadores e listas só quando correspondem à estrutura real.
 - Legenda palavra a palavra em todo o gancho.
+- **Prévia dos primeiros 30 s com narração e som:** promessa visível cedo, primeira prova legível, holds suficientes para a leitura e a cena seguinte sem queda de energia. Se falhar, corrigir só os beats afetados.
 
 ## Ritmo e variedade (vídeo inteiro)
 
@@ -35,7 +36,7 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 - SFX em eventos relevantes conforme [som](som.md), sem preencher cortes por hábito; preservar voz e não empilhar impactos fortes.
 - **A trilha se ouve:** `music.volume` ≈ 0,8 e `music.duck` ≈ 0,55, ficando cerca de 15–20 dB abaixo da voz num volume **constante** durante toda a narração: não sobe nas pausas entre frases (sobe-e-desce a cada respiro é erro). Ela só volta ao volume cheio depois da última fala, na tela final. Trilha inaudível é erro.
 - Uma faixa pode cobrir o vídeo todo com `music.trechos`: um trecho forte da própria faixa no gancho, a troca de trecho dentro de uma pausa com áudio da obra, e o final natural da faixa caindo sobre a tela final. Medir onde a faixa termina de verdade (o fim pode ser silêncio) antes de calcular.
-- A trilha toca até o último quadro e sai em fade de ~4 s.
+- Nos longos, a trilha toca até o último quadro e sai em fade de ~4 s; no Short, o término segue a regra da skill de Shorts (até 1,00 s depois da última fala).
 - Mix final: −14 LUFS integrado, pico abaixo de −1 dBTP.
 
 ## Fim do vídeo longo

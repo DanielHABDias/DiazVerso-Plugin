@@ -57,6 +57,42 @@ def analyze(data: dict) -> dict:
         ratio = data["average_view_duration_seconds"] / data["video_duration_seconds"]
         result["avg_view_duration_percent"] = round(100 * ratio, 2)
         result["note"] = "Duração média percentual descritiva; pode superar 100% por repetição."
+    fmt = data.get("format")
+    if fmt is not None:
+        if fmt not in ("long", "short"):
+            raise ValueError("format deve ser long ou short")
+        result["format"] = fmt
+    if "age_days" in data:
+        if isinstance(data["age_days"], bool) or not isinstance(data["age_days"], (int, float)) or data["age_days"] < 0:
+            raise ValueError("age_days inválido")
+        result["age_days"] = data["age_days"]
+    surfaces = data.get("surfaces")
+    if surfaces is not None:
+        if not isinstance(surfaces, dict):
+            raise ValueError("surfaces deve ser um objeto")
+        result["surfaces"] = {}
+        for name, row in surfaces.items():
+            imp, clk = row.get("impressions") if isinstance(row, dict) else None, row.get("clicks") if isinstance(row, dict) else None
+            if not isinstance(imp, (int, float)) or not isinstance(clk, (int, float)) or isinstance(imp, bool) or isinstance(clk, bool) or imp < 0 or clk < 0 or clk > imp:
+                raise ValueError(f"Superfície inválida: {name}")
+            result["surfaces"][name] = {"impressions": imp, "clicks": clk, "ctr_percent": round(100 * clk / imp, 2) if imp else None}
+    controls = data.get("controls")
+    if controls is not None:
+        if not isinstance(controls, list) or not controls:
+            raise ValueError("controls deve ser uma lista não vazia")
+        views = []
+        for item in controls:
+            if not isinstance(item, dict) or isinstance(item.get("views"), bool) or not isinstance(item.get("views"), (int, float)) or item["views"] < 0:
+                raise ValueError("Controle inválido: views obrigatório")
+            if fmt and item.get("format", fmt) != fmt:
+                raise ValueError("Controle de formato diferente: não misturar Shorts e longos")
+            views.append(item["views"])
+        views.sort(); mid = len(views) // 2
+        median = views[mid] if len(views) % 2 else (views[mid - 1] + views[mid]) / 2
+        result["controls"] = {"count": len(views), "median_views": median,
+                              "views_over_median": round(data["views"] / median, 2) if median else None,
+                              "confidence": "baixa" if len(views) < 5 else "média"}
+        result["note_controls"] = "Razão descritiva sobre a mediana dos controles; não é causa nem previsão. Idades devem ser equivalentes."
     result["hypotheses_for_ideas"].append({
         "type": "HIPÓTESE PARA PESQUISAR",
         "text": "Comparar tema, embalagem e abertura com outros vídeos do próprio canal antes de inferir o motivo de desempenho.",
