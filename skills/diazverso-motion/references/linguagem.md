@@ -25,7 +25,7 @@ Vídeos: [FALL](https://www.youtube.com/watch?v=Km8uHqIjNzA), [RunnyIA](https://
 | Avatar âncora cuja expressão está nos olhos (RunnyIA) | Nox em poses (personagem do projeto no Content Lab) em `aparte`, `personagem`, `evidencia`, `lista`, `numero` e `cta` |
 | Interface recriada como prova: painel, número, seta (RunnyIA) | `numero`, `ficha` |
 | Lista como objeto: fichas em perspectiva às quais o vídeo volta (RunnyIA) | `lista` |
-| Mangá e HQ com linhas de velocidade atrás (RunnyIA) | Fundo `explosao`, `pagina` com onomatopeia |
+| Mangá e HQ com linhas de velocidade atrás (RunnyIA) | Fundo `espiral`, `pagina` com onomatopeia |
 | Arte da obra sustentada com aproximação lenta (Um Nerd) | `evidencia` com `movimento` |
 | Personagens frente a frente na comparação (Um Nerd) | `comparacao` |
 | Título condensado sobre a cena escurecida e congelamento na piada (FALL) | `evidencia` com `legenda`, `titulo` |

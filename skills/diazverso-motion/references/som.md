@@ -12,7 +12,7 @@ O som cai no quadro do evento, não no começo do beat por hábito. Não sonoriz
 | Transição longa, câmera voando, entrada de capítulo | `whoosh-lento` | ajustar o movimento à gravação atual (arquivo de ~2,16 s), conferindo o ponto de chegada |
 | Botão, caixinha de inscrição ou like sendo "clicada" | `clique` | no quadro do clique da caixinha |
 | Sininho, notificação, "acertou" | `sino` | no quadro em que o ícone aparece |
-| Explosão, revelação enorme, fundo `explosao` entrando | `explosao` | no quadro do estouro; abaixar a trilha junto |
+| Explosão, revelação enorme | `explosao` | no quadro do estouro; abaixar a trilha junto |
 | Piada física, "toma!", correção seca, meme | `tapa` (seco) ou `tapa-eco` (o tapa de meme, com eco) | na palavra da piada; `tapa-eco` no máximo uma vez a cada 1–2 minutos |
 | Palavra gigante, título, virada | `impact` (+ `sub` só nas viradas fortes) | no quadro em que a palavra bate |
 | Nox entra no aparte, balão estala, caixinha ou recorte aparece | `pop` | no quadro do estalo |
