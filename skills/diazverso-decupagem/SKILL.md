@@ -10,7 +10,7 @@ A montagem é a composição de motion do kit (`../diazverso-motion/SKILL.md`); 
 ## Decupar
 
 1. Receber ID, formato e revisão aprovada do roteiro. Conferir narração, mídias, origem e justificativa editorial; para trechos das obras, seguir a autorização permanente do guia de mídia, sem nova confirmação.
-2. Quebrar o roteiro em beats de 1,5–3 s: uma frase ou meia frase por beat. Para cada um, definir:
+2. Decupar em beats visuais, usando 1,5–3 s como referência de troca de informação do padrão atual, não como tamanho de frase. Ancorar nos pontos de sentido e tempos reais das palavras; um período pode atravessar vários beats. Preservar a narração aprovada e não inventar timestamps quando faltar transcrição. Para cada beat, definir:
    - a função: evidência, explicação, reação/humor ou orientação;
    - a cena do kit;
    - a mídia da obra;

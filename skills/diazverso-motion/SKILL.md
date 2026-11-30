@@ -20,7 +20,7 @@ O roteiro em beats diz **o que** aparece, **quando** e **com qual som**.
 
 1. Partir do roteiro aprovado, do [padrão de edição](references/padrao-de-edicao.md) (o nível que todo vídeo e todo Short precisa ter: abertura, ritmo, Nox, imagens, áudio da obra, som, tela final) e do [padrão visual](../diazverso-core/references/padrao-visual.md). Para técnicas de ritmo, consultar a [linguagem das referências](references/linguagem.md).
 2. Reunir as **cenas das obras** citadas: imagens e trechos curtos, com direitos conferidos ([imagens e direitos](../diazverso-core/references/imagens-e-direitos.md)). Nomes de arquivo descritivos (`batman-1940.jpg`) ajudam a casar mídia e fala.
-3. Com narração: gerar ou gravar a narração, depois **transcrever com tempos por palavra**. Os beats começam onde a frase é dita. Sem narração: o texto na tela conduz, e os tempos seguem a música (tempos de 0,5 s a 120 BPM).
+3. Com narração: gerar ou gravar a narração, depois **transcrever com tempos por palavra**. Ancorar cada beat no ponto da fala a que a informação visual corresponde, pelos tempos reais das palavras; não obrigar início/fim de frase como limite. Sem narração: o texto na tela conduz, e os tempos seguem a música (tempos de 0,5 s a 120 BPM).
 4. Escrever os beats com as cenas de `motion_kit`: uma troca de informação a cada 1,5–3 s e nenhum beat parado acima de 6 s.
    - **Gancho:** `titulo`. **Evidência:** `evidencia`, `pagina` e `comparacao`.
    - **Opinião, piada ou dúvida:** `aparte` sobre a cena, com poses; `personagem` com `poses` só às vezes. **Princípio:** `formula`. **Aplicação:** `lista`. **Dado:** `numero`.

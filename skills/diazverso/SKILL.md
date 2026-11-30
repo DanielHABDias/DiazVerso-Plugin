@@ -22,7 +22,7 @@ Shorts têm somente título A e thumbnail A (9:16), sem teste A/B. Título B e t
 4. **Ordem da produção** (nenhuma etapa é pulada):
    1. tema polêmico, que ensina algo ou que desperta curiosidade, e a tese pesquisada;
    2. título e thumbnail, antes do roteiro (o roteiro cumpre o que eles prometem);
-   3. roteiro na estrutura do canal (`../diazverso-roteiro/references/escrita.md`): gancho, prova e promessa contável, casos, contraponto, payoff e pergunta, capítulos e blocos de narração, cena/som original e direção visual; só a fala vai à voz;
+   3. roteiro na estrutura do canal (`../diazverso-roteiro/references/escrita.md`): gancho, prova e promessa específica (contável quando fizer sentido), casos, contraponto, payoff e pergunta, capítulos e blocos de narração, cena/som original e direção visual; só a fala vai à voz;
    4. revisão de fatos, estrutura e voz;
    5. aprovação;
    6. cenas das obras com fonte e uso editorial registrados conforme o [guia de mídia](../diazverso-contentlab/references/baixar-midia.md), sem confirmação adicional por produção;

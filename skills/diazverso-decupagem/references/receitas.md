@@ -1,6 +1,6 @@
 # Receitas de vídeo completo
 
-Mapas de bloco → cenas do kit de motion (`../../diazverso-motion/SKILL.md`) para começar a decupagem. Cada bloco se quebra em beats de 1,5–3 s. Ajustar ao roteiro aprovado; a função do beat vem antes da cena. Cenas do kit: `titulo`, `frase`, `personagem` (Nox), `aparte` (Nox), `evidencia`, `pagina`, `numero`, `ficha`, `formula`, `lista`, `comparacao`, `paineis3d`, `cta` e `telafinal`. O nível de acabamento (abertura, Nox, imagens, áudio da obra, som) é o do [padrão de edição](../../diazverso-motion/references/padrao-de-edicao.md).
+Mapas de bloco → cenas do kit de motion (`../../diazverso-motion/SKILL.md`) para começar a decupagem. Cada bloco pode abranger vários beats visuais de referência 1,5–3 s, conforme [decupagem](../SKILL.md); não fracionar a fala por pontuação para caber nos cortes. Ajustar ao roteiro aprovado; a função do beat vem antes da cena. Cenas do kit: `titulo`, `frase`, `personagem` (Nox), `aparte` (Nox), `evidencia`, `pagina`, `numero`, `ficha`, `formula`, `lista`, `comparacao`, `paineis3d`, `cta` e `telafinal`. O nível de acabamento (abertura, Nox, imagens, áudio da obra, som) é o do [padrão de edição](../../diazverso-motion/references/padrao-de-edicao.md).
 
 ## Vídeo longo (8–14 min, 1920×1080)
 

@@ -1,6 +1,6 @@
 # Escrever o roteiro
 
-O roteiro é escrito para ser **ouvido** e **montado em beats**. A fala mantém períodos naturais e conversacionais; as trocas visuais em beats são decididas na montagem, sem obrigar a quebrar toda frase em 1,5–3 s.
+O roteiro é escrito para ser **ouvido** e **montado em beats**. A narração segue o raciocínio: períodos e pausas naturais, sem obrigação de uma frase por beat ou de número fixo de palavras. Um período pode atravessar vários beats visuais, e uma imagem pode sustentar mais de uma frase. A decupagem decide as trocas e as ancora aos tempos reais das palavras; não inserir pontuação ou pausas na fala apenas para acompanhar cortes. Para ritmo e respiração, consultar [narração](../../diazverso-core/references/narracao.md) quando necessário.
 
 ## Antes de escrever
 
@@ -37,26 +37,26 @@ A estrutura combina como as três referências do canal constroem o roteiro, med
 
 Ao longo do texto:
 
-- **Ligações:** cada bloco liga ao seguinte por "mas" ou "então", nunca por "e aí".
-- **Novos ganchos:** a cada 60–90 s.
+- **Ligações:** organizar relações de causa, consequência, contraste, pergunta ou continuidade. Escolher conectivos naturais (inclusive “e aí” quando fizer sentido), sem fórmula obrigatória; não adicionar causalidade que a evidência não sustenta.
+- **Novos ganchos:** renovar a curiosidade por evidência ou mudança narrativa. A faixa de 60–90 s serve para investigar trechos estagnados, não para inserir cliffhangers artificiais.
 - **Tamanho:** usar os casos necessários para sustentar a proposta, sem repetir pontos ou alongar artificialmente.
 
 ## Estrutura do Short (45–75 s)
 
-Para o Short do zero. O corte do vídeo longo reaproveita a narração do longo ([Shorts](../../diazverso-shorts/SKILL.md)).
+Para o Short do zero. Os intervalos abaixo são referências adaptáveis, não duração medida. Ao planejar um longo, sinalizar trechos com gancho, contexto, prova e payoff próprios em notas de direção, sem interromper a narrativa para fabricar cortes. O corte do longo reaproveita a narração e é selecionado pelos tempos reais ([Shorts](../../diazverso-shorts/SKILL.md)).
 
 1. **0–2 s:** a imagem mais forte e a frase do gancho juntas (contradição ou pergunta).
-2. **2–10 s:** quem, onde, quando, em uma frase, com a cena na tela.
-3. **10–40 s:** 2 ou 3 provas rápidas, uma por frase, cada uma com sua imagem.
+2. **2–10 s:** contexto suficiente para quem não viu o longo, com a evidência correspondente.
+3. **10–40 s:** provas pertinentes, com imagens alinhadas às ideias; não obrigar uma prova por frase.
 4. **40–55 s:** a virada: "só que…", o aparte do Nox ou a comparação.
-5. **55–70 s:** o payoff em até 6 palavras, que responde o gancho.
+5. **55–70 s:** payoff conciso que responde o gancho, sem limite artificial de palavras na fala.
 6. **Fim:** uma pergunta que faça a pessoa comentar. Se possível, a última frase conversa com a primeira para o vídeo rodar em loop.
 
 ## Frases
 
 - Uma ideia clara por frase, com períodos e pausas naturais. Dividir quando a compreensão pedir, sem limite obrigatório de palavras para acompanhar cortes visuais.
 - Concreto antes de abstrato: o nome, a edição, a cena, o número, e só então o conceito.
-- Palavra de impacto no fim da frase: é ela que vira o destaque na tela.
+- Destacar visualmente a palavra ou a ideia relevante no momento em que a fala a apresenta; não rearranjar a frase para terminar sempre com palavra de impacto.
 - Voz do canal: conversada, opinativa, irônica. Humor que nasce do assunto. Sem locução épica, bordões ou "e é aí que tudo muda" repetido.
 - Separar fato da obra, interpretação e opinião ("na HQ, ele…", "pra mim, isso mostra…").
 
@@ -70,7 +70,7 @@ Cada capítulo tem `id`, `title` e `blocks`. Cada bloco tem `id`, `type`, `title
 - `scene`: exclusivamente um trecho de **vídeo real da obra com áudio original**, sem narrador, conforme a [regra da skill principal](../../diazverso/SKILL.md#regras-inegociáveis). Informar função narrativa, obra/adaptação, episódio ou título, fonte consultada, ação/fala de entrada e saída, duração estimada e estado de conferência/ direitos. Timecodes só depois de conferir o arquivo. Painéis, fotos e frames entram em `direction` acompanhando a narração; não criar `scene` de imagem com trilha ou desenho sonoro. Quando a adaptação diferir da HQ, preparar a troca na fala e identificar a versão na tela, voltando depois ao argumento sem misturar continuidades.
 - `direction`: imagem, enquadramento, movimento, Nox, texto na tela, efeitos e alternativas de edição; não é falado.
 
-Títulos de capítulo/bloco e `script.sources` ficam fora da voz. A IA gera um take por bloco `narration`, na ordem dos capítulos e blocos. Ao gravar, o criador vê somente essas falas agrupadas por capítulo; o título orienta, mas não é lido. A montagem gera automaticamente a transcrição palavra por palavra com Whisper `large-v3` completo; a edição usa os tempos reais consultados em `narration_transcript`. Os blocos de cena e direção são preservados para a edição e no roteiro do kit; não viram fala. No Google Doc, manter os rótulos e estilos do template, com a mesma ordem de capítulos e blocos.
+Títulos de capítulo/bloco e `script.sources` ficam fora da voz. A IA gera um take por bloco `narration`, na ordem dos capítulos e blocos. Ao gravar, o criador vê somente essas falas agrupadas por capítulo; o título orienta, mas não é lido. Com o áudio final montado, solicitar a transcrição palavra por palavra com Whisper `large-v3` completo conforme [Content Lab](../../diazverso-contentlab/SKILL.md); a edição usa os tempos reais conferidos em `narration_transcript`. Os blocos de cena e direção são preservados para a edição e no roteiro do kit; não viram fala. No Google Doc, manter os rótulos e estilos do template, com a mesma ordem de capítulos e blocos.
 
 Para ajustar uma parte, usar `script_get` e `script_edit` com `baseRevision` atual e operações por IDs. Acrescentar, remover, renomear e mover capítulos/blocos, inclusive blocos entre capítulos, sem recriar os IDs do conteúdo preservado. `beforeId` indica posição; sem ele, inserir no fim. Validar com `dryRun` quando necessário e reler após conflito. Ferramentas e conexão: `../../diazverso-contentlab/SKILL.md`.
 
@@ -84,9 +84,10 @@ Antes de entregar o roteiro, conferir todos os blocos `scene`: existe um candida
 - A promessa é clara, específica e sustentada pelo vídeo? Se houver uma lista, ela ajuda a orientação?
 - As questões são resolvidas com exemplos e evidências, em uma progressão que desenvolve a tese?
 - Há contraponto?
-- Cada bloco tem "mas" ou "então" ligando ao próximo?
-- Há um novo gancho a cada 60–90 s?
+- As transições têm relações claras e naturais, sem repetir conectivos por obrigação?
+- A curiosidade se renova com propósito, sem suspense vazio ou ganchos artificiais?
+- A fala mantém seu raciocínio independentemente dos beats visuais?
 - Toda afirmação sobre a obra tem uma mídia correspondente?
 - O payoff responde exatamente o que o título e o gancho prometeram?
 - As CTAs e a despedida atendem à regra da skill principal, com outros vídeos reais indicados no longo e "falou" como última palavra narrada?
-- Lido em voz alta, soa como conversa?
+- O texto soa conversado? Quando houver gravação/leitura real, conferir respiração, pausas e ênfase; sem áudio, registrar somente avaliação textual.
