@@ -25,6 +25,24 @@ Decisão do criador: o `elencoCinema` é hoje a melhor cena do Content Lab, a ma
 - Reavaliar `numero`, `formula`, `lista` e `cta`: elevar ao nível acima ou remover, depois de o criador ver o resultado.
 - Passar câmera, luz, vinheta e parallax nas cenas que ainda são planas.
 
+## Revisão de cenas existentes (pedido do criador)
+
+Revisar cada uma, propor variações e atualizar. Nada disso foi implementado ainda.
+
+- **`titulo`: mais modos de entrada.** Hoje aparece pulando de cima (ou empilhando em queda). Acrescentar:
+  - escrito (a palavra se escreve, como à mão);
+  - abrir do meio para fora;
+  - pular na tela (sai da tela e salta para aparecer, em vez de cair);
+  - revisar as outras variações já existentes.
+- **`frase`: variações.** É uma cena muito boa por causa do contorno. Criar variações dela mantendo a borda.
+- **Cenas de personagem:** avaliar quais variações fazem sentido (enquadramento, câmera, entrada).
+- **`numero`: repensar.** É a que menos faz sentido, porque de repente vira um gráfico. Trocar por outra forma de representar números, coerente com o padrão Diazverso.
+- **`paginaDeitada`:** ainda não ficou boa, mexer nela.
+- **Iluminação em estilo cinema, sem perder o halftone.** Rever a luz das cenas para dar a pegada de cinema e manter a identidade de quadrinhos com halftone. O Carrossel 3D (`paineis3d`) é o bom exemplo de aplicação do halftone.
+- **`elencoCinema`:** é a referência de motion design trabalhado. Permitir mais personagens, com limite de até 10, que podem ser personagens ou empresas (PNGs que a pessoa escolher).
+- **Outras cenas com personagens** (`apresentacaoPersonagem` e afins): também aceitar mais que 3, até 10.
+- **`mesaQuadrinhos`:** nova cena, irmã da `mesaPolaroid`, em que caem quadrinhos (painéis de HQ) em vez de polaroides.
+
 ## Critérios de pronto, para cada cena
 
 - Prévia com `previa.segundos` e exemplo com mídias de demonstração.
