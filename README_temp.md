@@ -222,6 +222,10 @@ O objetivo é aprimorar efetivamente o aplicativo e as integrações, não produ
 - **Modelos a avaliar:** texto simples; texto com link de vídeo onde ele for suportado; enquete com opções de texto ou imagem conforme a plataforma; e post de imagem com legenda. Permitir selecionar ou criar a imagem de cada opção quando o formato aceitar. Dar prévia do recorte por plataforma e, para recursos sem suporte, entregar texto e imagens prontos para publicação manual.
 - **Exemplo de teste:** um post na janela de Vingadores: Doutor Destino perguntando se o público gostou, achou abaixo do esperado ou superestimado, com escolhas e imagens quando couberem. Conferir legibilidade e formato em uma prévia de cada plataforma, sem postar nesta etapa.
 
+### Ordem técnica após auditoria do Content Lab
+
+A auditoria da main do aplicativo está registrada no diário da Etapa 6, com caminhos, revisão e critérios de teste. Prioridade: (1) corrigir padrão do planejador e reutilizar controles de thumbnail existentes; (2) instrumentar tempos e introduzir prévias por cena com estado/revisão; (3) testar cache e render incremental preservando a composição única, timeline e mix global; (4) sincronização manual e IDs, com compatibilidade do acervo; (5) decidir catálogo SQLite após medição; (6) triagens de motor, publicação e posts separadas. Não alterar o app, conector ou dados reais a partir deste chat restrito ao plugin. Usar commits e testes na frente autorizada; não criar novos vídeos para validar.
+
 **Entregável:** melhorias de código/fluxo implementadas na frente autorizada quando viáveis, medidas reproduzíveis, prévia por cena e verificação isolada de Drive/planilha com IDs exemplificados. No chat restrito ao plugin, entregar diagnóstico, contratos, critérios e encaminhamento para implementação, com estado real e bloqueios.
 
 **Aceite:** o fluxo mínimo consegue registrar e recuperar o mesmo item sem tocar no acervo; melhorias maiores de interface são avaliadas por tempo até a prévia e uso real, não pelo volume de mudanças.

@@ -36,12 +36,12 @@ A composição final usa o kit; recorte ou transformação da arte pode exigir u
 | --- | --- |
 | Modelo do canal | `layout: "palavra"` |
 | Personagem da obra dentro da palavra (recorte PNG inteiro, alta resolução) | `mediaId` |
-| Fundo limpo | escolher opção simples confirmada no catálogo (ex.: `branco` ou mídia autorizada simples quando suportada); evitar `quadrinhos` por padrão |
+| Fundo limpo | `background: "preto"` ou `"branco"`, conforme catálogo vigente; evitar `quadrinhos` por padrão |
 | Fundo claro (branco com leve tom da cor e meio-tom suave) | `background: "branco"` |
 | Contorno da frente | na cor da palavra (padrão); `outline: "branco"` só a pedido |
 | Palavra ou frase (até 2 linhas com `/`) | `text` |
 | Cor da palavra (o fundo escuro contrasta sozinho) | `tone`: `vermelho`, `amarelo`, `branco`, `azul`, `verde` |
-| Textura e moldura | textura discreta opcional; sem moldura, confirmar como desativar no contrato real; não inventar propriedade |
+| Textura e moldura | `texture: "nenhuma"` como ponto de partida; omitir `border` em variante nova completa ou desmarcar Borda colorida na interface; conferir resultado |
 | Emoção (Nox) e canto | `pose` (`rindo`, `facepalm`…) com `humor`, e `side` |
 | Enquadramento do personagem | `focus` e `zoom` conforme a pose e a leitura no celular; pode mostrar mais corpo |
 | Altura da palavra | `textY` (0,5 = meio); subir para 0,26–0,36 quando o Nox ficar no lado do começo da palavra |
