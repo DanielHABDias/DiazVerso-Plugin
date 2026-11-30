@@ -378,3 +378,9 @@ Mediana dos 6 controles = 104932.5; candidato = 166374; razão = 1.59×. Idades 
   5. **Fundo `explosao` → espiral:** criar o fundo de espiral e trocar todas as referências (kit, catálogo, contrato, testes, plugin, skills); sem preocupação com compatibilidade.
   6. **Cenas antigas:** Daniel vai apagar os projetos antigos; pode remover cenas e compatibilidade sem migrar. Cortes sugeridos: `quadrosProfundidade`, `retornoImagem`, `fotogramasMudanca` (e os outros grupos parecidos listados na entrada anterior, a confirmar).
   7. Escutar os sons novos; testar cenas com mídia real; `tela: "forte"` em filme real.
+
+### 2026-11-30 | Plano: transições orgânicas e formas redondas + início dos princípios de animação | Claude
+
+- **Pedido de Daniel (entra no plano):** os vídeos são "muito quadrados": faltam círculos e formas diferentes. Analisar e aplicar transições orgânicas: onda (wave), líquido ou fumaça que preenche a tela e, por dentro dela, a imagem muda para a próxima; cortinas circulares e máscaras de forma livre (blob). Fazer primeiro uma análise (frames de referência de vídeos que usam isso e o que o kit já tem: só a cortina circular do `tituloMutante`) e depois um conjunto de transições do kit, com som próprio (`whoosh-longo-sintetico`, `swipe`) e prévia na Documentação. Formas redondas também nos painéis e cartões das cenas (cantos arredondados, recortes circulares, bolhas), sem perder o traço de HQ.
+- **Começou agora:** `pop`, `slide` e o novo `anticipate` em `fx.tsx` (antecipação, estouro, recuo e acomodação) valem para todas as cenas que já usam `pop` e `slide`. Teste em `scenes.test.jsx`.
+- **Próximo:** aplicar `anticipate` nos saltos e entradas principais (titulo, evidencia, aparte, cenas 3D), com overshoot no movimento de câmera; depois 2.5D/parallax por cena, na ordem do plano anterior.
