@@ -1,0 +1,18 @@
+# Pesquisa comparativa de pautas para vídeos longos
+
+Usar quando for necessário identificar teses promissoras ou estudar referências brasileiras e estrangeiras. É uma extensão da pesquisa editorial, não uma previsão de viralização. Não abrir roteiro ou produção sem decisão editorial.
+
+## Amostra e evidência
+
+1. Definir público, formato LONGO, janela de publicação, temas candidatos e data de coleta. Buscar em português e inglês, no nicho e em nichos adjacentes. Separar vídeos ligados a lançamento de evergreen; não confundir buscas por tema com amostra de desempenho.
+2. Por canal, escolher longos comparáveis (idade, formato editorial, duração e contexto de lançamento semelhantes). Incluir destaques e controles comuns/fracos; registrar o critério de seleção, exclusões e o tamanho da amostra. Preferir pelo menos cinco controles quando disponíveis, sem forçar conclusão com amostra pequena. Não incluir Shorts, Reels, lives ou trailers como controle de ensaio longo.
+3. Registrar por vídeo: URL, título, canal, idioma, data de publicação, duração, views e data da observação, idade na observação, formato, origem/tema, motivo da inclusão. Se a data de coleta da fonte for desconhecida ou a métrica estiver desatualizada, indicar isso; não atribuir à data da consulta uma contagem histórica. Duração/formatos não confirmados ficam em triagem, não em cálculo conclusivo.
+4. Calcular mediana de views dos controles comparáveis do mesmo canal, excluindo o vídeo avaliado; dividir views do candidato pela mediana. Preferir contagens na mesma idade desde o upload (por exemplo 7 ou 28 dias). Sem histórico, usar apenas snapshots de idades próximas, rotular aproximação e registrar a diferença. Sem denominador adequado, deixar índice não calculado. Scores de ferramentas externas podem ser pistas com metodologia própria, não equivalem automaticamente a essa mediana. Não misturar idiomas/canais em um único denominador, nem converter Shorts em longos. [YouTube: contagem de Shorts](https://support.google.com/youtube/answer/10059070?hl=pt-BR).
+5. Avaliar separadamente tema, recorte, embalagem e execução. Quando houver acesso real ao vídeo/transcrição, marcar promessa, primeira prova, sequência de revelações e fechamento com trecho/tempo; título e descrição não comprovam execução, retenção ou thumbnail. Extrair princípios, não copiar tese, frases, imagens ou cenas. Comparar contexto temporal (pré/durante/pós evento ou evergreen); não atribuir causalidade a uma só variável.
+
+## Seleção e entrega
+
+- Montar lista curta (3–5 candidatos se houver material) com pergunta/tese, diferencial, público, demanda observada e limites, fontes primárias, prova visual possível e janela. Comparar com o contexto brasileiro e interesse do canal; não prometer métricas. Registrar candidato prioritário e contraponto.
+- Para o candidato, indicar duas hipóteses de embalagem que variem um fator, respeitar skills de títulos e thumbnail; registrar qual sinal avaliar após publicar (superfície, idade, impressões, CTR/retenção pertinentes). Sem métricas do canal, não inferir causa nem preencher números.
+- [YouTube Agent Skill](https://github.com/jakeschincariol/youtube-agent-skill) e [Higgsfield Skills](https://github.com/higgsfield-ai/skills) são referências opcionais: extrair apenas critérios úteis; nenhum score prevê views. Verificar custos, privacidade, idioma e limites antes de executar ferramentas. Não instalar ou enviar mídia automaticamente.
+- Se faltarem dados, entregar triagem parcial e próxima coleta concreta; não declarar amostra válida ou tese aprovada. Comparar Reels/Shorts próprios separadamente apenas com métricas reais e janelas equivalentes.
