@@ -32,6 +32,10 @@ O canal adota o uso transformativo de trechos para análise, crítica e comentá
 - selecionar duração e quantidade pelo argumento; no áudio original, preservar a unidade dramática, as frases e as reações completas, sem um teto fixo que mutile a cena;
 - seguir as revisões de produção já combinadas, sem criar aprovação obrigatória extra da lista de mídias ou da importação.
 
+## Arte editorial e edição pontual
+
+Quando o criador pedir uma arte nova de personagem ou transformação de uma arte existente, usar ferramenta de imagem autorizada apenas se disponível, respeitando a fonte, os direitos e a identidade. Não copiar traço de artista nem fingir que fan art é material oficial. Registrar como arte editorial/gerada, nunca como prova de cena canônica. Para edição pontual, especificar o elemento a mudar e o que deve ficar (pose, identidade, proporção, composição, fundo, luz e cor); comparar origem e resultado lado a lado, verificar alterações indevidas, alpha e resolução. Se o resultado desviar, corrigir só o necessário. Não editar o Nox canônico; poses seguem [Character Lock](../../diazverso-nox/SKILL.md). Sem ferramenta ou licença adequada, registrar lacuna, não simular geração. Usar mídia original da obra para provar afirmações; a arte editorial pode explicar ou ilustrar hipótese identificada.
+
 ## Estados no manifesto
 
 `PLANNED` → `SOURCED` (arquivo local, origem e função registradas) → `VERIFIED` (conteúdo, versão, qualidade e limites do trecho conferidos) → `PLACED`. A passagem de mídia por esses estados não exige nova confirmação do criador. A revisão do vídeo segue o fluxo combinado; não marcar como conferido o áudio que não foi ouvido. Sem evidência adequada, buscar outra fonte ou registrar a lacuna, não preencher com texto genérico.

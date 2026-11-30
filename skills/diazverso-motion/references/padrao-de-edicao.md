@@ -19,7 +19,7 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 
 ## Imagens
 
-- **Abrir cada imagem antes de usar.** O nome do arquivo pode estar errado: a imagem precisa mostrar o que a fala e o rótulo dizem. Imagem que não confere sai do beat; sem imagem certa, a fala vira `frase` ou `titulo`.
+- **Abrir cada imagem antes de usar.** O nome do arquivo pode estar errado: a imagem precisa mostrar o que a fala e o rótulo dizem. Imagem que não confere sai do beat; buscar evidência adequada ou reformular/registrar lacuna. `frase` ou `titulo` só como apoio breve, não substituto da prova.
 - **Resolução:** em tela cheia, lado maior com pelo menos ~1000 px; abaixo disso, só em painel pequeno. Trocar miniaturas por arte grande da mesma obra.
 - **Capas e pôsteres verticais** entram em painel em pé (o kit faz isso sozinho em `evidencia` sem `cheia`), com o rosto inteiro. Em tela cheia, usar `foco` no rosto.
 - Desenho em 4:3: `zoom` 1,15 para preencher o 16:9 e cortar bordas.

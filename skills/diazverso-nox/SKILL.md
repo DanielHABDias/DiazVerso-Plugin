@@ -9,13 +9,13 @@ description: "Use para pôr o Nox no vídeo ou na thumbnail, escolher poses do c
 
 ## Na edição
 
-O Content Lab não traz o Nox: em cada projeto, o pacote `assets/brand/nox/` (poses e `assets/brand/nox/poses/catalogo.json`) entra como personagem por `character_import`, com os direitos confirmados (`../diazverso-contentlab/SKILL.md`). Depois, o Nox entra pelo kit (`../diazverso-motion/SKILL.md`) em opinião e humor, quase sempre em aparte: a cena desfoca e ele sobe inteiro pela borda de baixo. Ele gesticula em **stop motion**: enquanto fala, troca o desenho inteiro de uma vez a cada 0,7–1 s, escolhendo poses conforme o sentido da fala, sem obrigação de usar todas.
+O Content Lab não traz o Nox: em cada projeto, o pacote `assets/brand/nox/` (poses e `assets/brand/nox/poses/catalogo.json`) entra como personagem por `character_import`, com os direitos confirmados (`../diazverso-contentlab/SKILL.md`). Depois, o Nox entra pelo kit (`../diazverso-motion/SKILL.md`) em opinião, explicação, dúvida, reação ou humor, conforme a cena; no aparte: a cena desfoca e ele sobe inteiro pela borda de baixo. Ele gesticula em **stop motion**: troca o desenho inteiro conforme gesto e intenção, sem obrigação de frequência ou de usar todas as poses.
 
 Cada pose é um PNG pronto (gesto e olhos desenhados) em `assets/brand/nox/poses/`. Variantes `-b` são sorteadas. O [catálogo e as regras de uso](references/poses.md) listam as 33 poses (36 PNGs, incluindo variantes) com gesto, olhos e tons. A expressão vem do desenho da pose: o kit não desenha olhos, só escolhe a pose pelo tom.
 
 ## Na thumbnail
 
-O Nox entra em toda thumbnail do modelo, muito grande no canto inferior, acima de todas as outras camadas, com foco na cabeça, olhos e gesto e o corpo cortado pela borda. Aplicar o [modelo de thumbnail](../diazverso-thumbnail/references/modelo-palavra.md). Preservar posição, escala e pose aprovadas em revisões posteriores.
+O Nox pode entrar na thumbnail quando reforçar identidade ou comentário sem disputar o foco; usar posição, escala, expressão e recorte conforme a composição limpa. Aplicar o [modelo de thumbnail](../diazverso-thumbnail/references/modelo-palavra.md). Preservar posição, escala e pose aprovadas em revisões posteriores.
 
 ## Pose nova
 
