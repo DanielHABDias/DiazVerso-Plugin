@@ -1,6 +1,8 @@
 # Estrutura Google
 
-Raiz Diazverso, planilha nativa Canal do YT — V1.0 (Diazverso), Roteiros/Longos e Roteiros/Shorts, Thumbnails/Longos e Thumbnails/Shorts. Docs e imagens ficam diretamente nessas pastas, com ID no nome; não criar pasta por vídeo por padrão.
+Raiz Diazverso, planilha nativa Canal do YT — V1.0 (Diazverso), **Roteiros** e **Thumbnails**. A numeração é única e crescente entre longos e Shorts (quatro dígitos, sem reutilizar), então as pastas são planas: sem `Longos`/`Shorts` e sem pasta por vídeo. O tipo fica na coluna TIPO da planilha. Docs e imagens ficam diretamente nessas pastas, com o número no nome. Drives antigos que ainda têm as subpastas continuam válidos; não migrar nem apagar sem pedido.
+
+Nomes: roteiro `{ID} — [tema] — Roteiro`; thumbnails `TH_0001_A` e `TH_0001_B` no longo e `TH_0001` no Short (que só tem A).
 
 Bibliotecas opcionais: Assets, Backgrounds, Memes, Músicas e Sounds. Localizar por identidade, MIME e pai; ter um arquivo na biblioteca não comprova direitos.
 
@@ -8,7 +10,7 @@ Bibliotecas opcionais: Assets, Backgrounds, Memes, Músicas e Sounds. Localizar 
 
 Abas Produções, Ideias, Afiliados e Config (oculta). Cabeçalhos exatos são definidos em `../scripts/validate_sheet_schema.py`; validar a linha 1 antes de editar. Preservar abas desconhecidas e conteúdo fora da alteração autorizada.
 
-- Ideias usa TF_####; produção longa VD_####; Short SH_####. Não reutilizar IDs emitidos.
+- Ideias usa TF_####; produções usam uma sequência única entre longos e Shorts (quatro dígitos), por exemplo longo 1 e seus três Shorts 2, 3 e 4, e a próxima produção 5. Os IDs `VD_`/`SH_` já emitidos continuam válidos e nada é renumerado. Não reutilizar IDs emitidos. O contador único ainda depende do alinhamento do conector e do app; sem ele, o criador confere o próximo número livre.
 - A ideia só sai de Ideias depois de conferir a produção, a origem, o vínculo e o Doc. Remoção exige autorização pertinente.
 - Produções guarda tipo, tema, status, prioridade, títulos A/B, thumbnails A/B, roteiro, vínculos, planejamento, data/URL reais de publicação, revisão, observações e kit.
 - Shorts usam somente TÍTULO A e THUMBNAIL A; deixar as duas colunas B vazias. Docs e kits de Shorts também têm uma única embalagem A, sem teste A/B.

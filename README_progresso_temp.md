@@ -325,3 +325,12 @@ Mediana dos 6 controles = 104932.5; candidato = 166374; razão = 1.59×. Idades 
 - **Evidência:** commits `2ca41f7` e o seguinte; `scripts/validate_plugin.py` com 17 skills e referências válidas; `analyze_metrics.py` exercitado com dados de exemplo (controle de formato diferente é recusado).
 - **Decisões do criador registradas:** o botão global do Drive continua enviando thumbnails A e B; Drive recebe A e B nos longos.
 - **Pendência / próxima ação:** decidir a assinatura de abertura dos Shorts (explosão do Minecraft, só na referência antiga; o vídeo não está no plugin); confirmar qual mix vale no Content Lab (−14 LUFS e `music.volume` 0,8 contra voz +4 dB e música −11 dB da referência); identificar a capa "Uknu" (pista: SEMPRE/VOLTAM do VD_0006, não confirmada); confirmar estrutura de pastas de thumbnail no Drive (por produção ou só Longos/Shorts); licenciar um a um os sons da biblioteca builtin antiga antes de qualquer reuso; testar as regras de som e edição com prévias reais.
+
+
+### 2026-11-30 | Decisões do criador: Shorts, mix, capa do KNULL e Drive plano | Claude
+
+- **Estado:** implementado; sem teste real no Drive nem escuta.
+- **Decisões de Daniel:** a abertura Minecraft dos Shorts morreu; Shorts são feitos como os longos (motion design) e normalmente saem como cortes do longo, depois dele. Mix: usar o ajuste mais alto já aprovado (voz +4 dB, trilha −11 dB). A capa “Uknu” é a do vídeo do KNULL (palavra “FRAUDE”). Numeração única entre longos e Shorts, quatro dígitos; no Drive, Roteiros e Thumbnails planos, sem `Longos`/`Shorts`; thumbnails `TH_0001_A`/`TH_0001_B` no longo e `TH_0001` no Short; a planilha mantém o TIPO. O botão global “Sincronizar agora” continua enviando A e B.
+- **Feito:** plugin: mix centralizado em `musica.md` e referenciado por som, padrão de edição e narração (−14 LUFS removido); `modelo-palavra.md` descreve a capa do KNULL; Drive (estrutura, modo manual, detecção e `discover_structure.py` aceitam estrutura plana e ainda registram subpastas legadas); README_temp atualizado. ContentLab (`b5103fa`): `prepare` cria só `Roteiros` e `Thumbnails`, `groupFolder` mantém destino legado, novo vínculo manual não cria `Produções/<ID>`, nomes `TH_####`.
+- **Evidência:** `npm run check` com 439 testes e build; discovery testada com Drive plano e com subpasta legada.
+- **Pendência:** contador único de ID no conector, na planilha (`sheets_batch.py` ainda separa VD/SH) e no app; cortes de Shorts continuam a ser validados pelo prefixo `SH_`. Testar o Drive em pasta isolada. Medir o mix com escuta e LUFS reais.

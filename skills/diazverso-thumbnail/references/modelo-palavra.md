@@ -21,7 +21,7 @@ Importar cada PNG no Content Lab assim que ficar pronto, registrar fonte e situa
 7. **Sem moldura por padrão.** Só usar se o criador solicitar outra direção.
 8. **Nox canônico quando útil:** posição e escala subordinadas ao assunto e texto; pode ficar fora quando prejudicar o foco, conforme contrato e aprovação.
 
-As cores das palavras podem variar conforme o conceito. Não inserir assinatura, nome do canal ou selo por padrão. Fundo claro ou escuro conforme contraste e promessa. A referência provisória “Uknu” precisa ser identificada antes de estudá-la; não condicionar a composição limpa à identificação.
+As cores das palavras podem variar conforme o conceito. Não inserir assinatura, nome do canal ou selo por padrão. Fundo claro ou escuro conforme contraste e promessa. A capa de referência preferida do criador é a do vídeo do **KNULL** (palavra "FRAUDE"): palavra gigante em Anton, vermelha com brilho, atrás do protagonista; contorno fino branco da mesma palavra na frente; fundo escuro e desfocado, sem colagem de quadrinhos; protagonista colorido e nítido no centro, ocupando a altura; Nox pequeno no canto inferior, sem competir. Estudar proporção, recorte, contraste e leitura em miniatura, sem copiar a arte nem tratá-la como template obrigatório.
 
 ## Receita do Content Lab
 

@@ -37,7 +37,7 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 - **A trilha se ouve:** `music.volume` ≈ 0,8 e `music.duck` ≈ 0,55, ficando cerca de 15–20 dB abaixo da voz num volume **constante** durante toda a narração: não sobe nas pausas entre frases (sobe-e-desce a cada respiro é erro). Ela só volta ao volume cheio depois da última fala, na tela final. Trilha inaudível é erro.
 - Uma faixa pode cobrir o vídeo todo com `music.trechos`: um trecho forte da própria faixa no gancho, a troca de trecho dentro de uma pausa com áudio da obra, e o final natural da faixa caindo sobre a tela final. Medir onde a faixa termina de verdade (o fim pode ser silêncio) antes de calcular.
 - Nos longos, a trilha toca até o último quadro e sai em fade de ~4 s; no Short, o término segue a regra da skill de Shorts (até 1,00 s depois da última fala).
-- Mix final: −14 LUFS integrado, pico abaixo de −1 dBTP.
+- Mix final: voz +4 dB e trilha −11 dB (cerca de −17 LUFS integrado, pico abaixo de −1 dBTP), conforme o [mix preferido](../../diazverso-decupagem/references/musica.md).
 
 ## Fim do vídeo longo
 

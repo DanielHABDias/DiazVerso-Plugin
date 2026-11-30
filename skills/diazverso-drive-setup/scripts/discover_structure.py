@@ -18,6 +18,8 @@ REQUIRED = {
     "Thumbnails": FOLDER,
     "Canal do YT — V1.0 (Diazverso)": SHEET,
 }
+# Subpastas legadas: a numeração é única entre longos e Shorts, então Roteiros e Thumbnails são planos.
+# Se um Drive antigo ainda as tem, são registradas; ausência nunca é falta nem pede reparo.
 SUBFOLDERS = {"Longos": FOLDER, "Shorts": FOLDER}
 OPTIONAL = {"Assets", "Backgrounds", "Memes", "Músicas", "Sounds"}
 
@@ -118,7 +120,7 @@ def discover(snapshot: Mapping[str, Any]) -> dict[str, Any]:
     if not isinstance(children, dict) or not isinstance(preferred, dict):
         raise ValueError("children/preferred_ids devem ser objetos")
 
-    def walk(parent_id: str, prefix: str, expected: Mapping[str, str]) -> None:
+    def walk(parent_id: str, prefix: str, expected: Mapping[str, str], legacy: bool = False) -> None:
         pages = children.get(parent_id)
         if pages is None:
             raise ValueError(f"Listagem não fornecida para {prefix or 'Diazverso'}")
@@ -126,13 +128,15 @@ def discover(snapshot: Mapping[str, Any]) -> dict[str, Any]:
         for name, mime in expected.items():
             key = f"{prefix}/{name}" if prefix else name
             selected = _choose(entries, name, mime, preferred.get(key))
+            if legacy and selected["status"] == "MISSING":
+                continue
             output["folders"][key] = selected
             if selected["status"] == "MISSING":
                 (output["optional_missing"] if key in OPTIONAL else output["missing"]).append(key)
             elif selected["status"] != "EXISTS":
                 output["ambiguous"].append(key)
-            if name in ("Roteiros", "Thumbnails") and selected["status"] == "EXISTS":
-                walk(selected["id"], key, SUBFOLDERS)
+            if name in ("Roteiros", "Thumbnails") and selected["status"] == "EXISTS" and selected["id"] in children:
+                walk(selected["id"], key, SUBFOLDERS, legacy=True)
 
     root_expected = {**REQUIRED, **{name: FOLDER for name in sorted(OPTIONAL)}}
     walk(root_id, "", root_expected)

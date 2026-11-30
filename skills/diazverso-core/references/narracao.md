@@ -25,6 +25,6 @@ Quando for necessário testar voz e houver áudio autorizado, comparar o mesmo t
 
 ## Mix
 
-- Narração em −16 LUFS integrados (aceitável −14 a −18), pico até −1 dBTP.
+- Nível da voz e mix final: seguir o [mix preferido](../../diazverso-decupagem/references/musica.md) (voz +4 dB, trilha −11 dB); medir e escutar a prévia.
 - Para música sob a fala, seguir [música](../../diazverso-decupagem/references/musica.md), sem impor um segundo padrão de nível/ducking nesta referência.
 - Escuta completa obrigatória antes da aprovação: medição de LUFS não substitui ouvir.
