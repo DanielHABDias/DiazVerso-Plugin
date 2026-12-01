@@ -80,6 +80,7 @@ Shorts têm somente título A e thumbnail A (9:16), sem teste A/B. Título B e t
 | Roteiro | diazverso-roteiro |
 | Revisão de embalagem, fatos, estrutura, voz e aprovação | diazverso-revisao |
 | Edição, motion, som, legenda | diazverso-motion |
+| Criar ou elevar uma cena, extra ou transição do kit de motion do Content Lab | diazverso-criar-cenas |
 | Decupar em beats, revisar o render | diazverso-decupagem |
 | Revisar a edição (abertura, visual, áudio e sincronia) antes e depois do render | diazverso-revisao-edicao |
 | Buscar cenas e mídia das obras | find-broll |

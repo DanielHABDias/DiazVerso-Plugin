@@ -30,6 +30,9 @@ Auditoria das 57 cenas (render de quadros por cena com mídias de demonstração
 - 3455262: recorte `saida: voar`, `elencoCinema.fundoTroca`, paginaDeitada centrada no 9:16, exemplos de lista/ficha.
 Depois: hudGame, mesas narrativas, palco editorial e personagem passaram a ok; lista, ficha e cta continuam ok-fracas (só exemplos melhores).
 
+## Feito: plugin 1.34.0 (princípios de animação profissional)
+Auditoria e lacunas em `docs/principios-animacao-profissional.md`. ContentLab 6ab5696: transições de beat empurrar/glitch/janela (passagens.tsx), Rastro, mask reveal, split text pela transcrição, textura analógica, easing no fundo e no Ken Burns; 2f1ae70: rastro no hudGame e no confronto; 253882e: MOTION.md e README. Plugin: guia `transicoes-e-movimento.md`, SKILL motion, skill nova `diazverso-criar-cenas`, catálogo regerado.
+
 ## Próximos
 - Elevar `lista`, `ficha` e `cta` ao nível do `numero` (câmera, 2.5D, neon sem caixa).
 - Render real em vídeo (não só quadros) de vozNarrador com narração montada, moldura e caixinhas.

@@ -60,7 +60,7 @@ Cada fonte é um objeto `{ midia: "media:<id>", inicio, titulo?, fonte?, foco?, 
 
 ## Continuidade e profundidade
 
-Antes de usar uma transição, conferir o último frame da origem e o primeiro do destino: posição do assunto, direção do movimento, escala, cor e leitura. Para transformar texto em imagem ou revelar réplicas, conservar um elemento-âncora; só introduzir novos elementos após leitura do anterior. Usar [direção audiovisual](direcao-audiovisual.md) para camadas, parallax, luz e teste em 16:9/9:16. O contrato existente continua valendo; não inventar props de câmera ou luz.
+Antes de usar uma transição, conferir o último frame da origem e o primeiro do destino: posição do assunto, direção do movimento, escala, cor e leitura. Para transformar texto em imagem, usar `transicao: "janela"` (a palavra vira janela para a cena seguinte); para revelar réplicas, conservar um elemento-âncora; só introduzir novos elementos após leitura do anterior. Usar [direção audiovisual](direcao-audiovisual.md) para camadas, parallax, luz e teste em 16:9/9:16. O contrato existente continua valendo; não inventar props de câmera ou luz.
 
 ## Revisão do canal
 
