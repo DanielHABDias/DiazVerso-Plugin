@@ -54,3 +54,9 @@ Revisar cada uma, propor variações e atualizar. Nada disso foi implementado ai
 
 - Render real em vídeo da fala flutuante, das capas e do cartaz.
 - Prévias em 9:16 e variantes `capaQuadrinho:polaroide` e `:painel`, `titulo:empilhar`, `evidencia:fecharRosto`.
+
+
+## Estado em 1.32.0 (ContentLab f13a6e5, e40ae19, 4cc92cc)
+
+Feito: luz de cinema com halftone compartilhada (`LuzCinema`); `titulo` com entradas escrito/abrir/pular e saída mergulho; `frase` com estilos maquina/carimbo/camera; `personagem` com enquadramentos; elenco até 10 PNGs (`elencoCinema`, cartaz, atos); `numero` refeito em neon; `paginaDeitada` refeita; `mesaQuadrinhos`, `hudGame`, `inserto`; `formula` e `lista` com câmera e luz; `cta` com luz.
+Pendente: confronto (dois personagens com câmera alternando) e revelação (faixas, push-in no rosto, título atrás) como cenas próprias; `recorte` com `saida: voar` e troca de fundo no `elencoCinema`; render real em vídeo e prévias 9:16 das cenas novas; cenas 3D (WebGL) sem luz nova.

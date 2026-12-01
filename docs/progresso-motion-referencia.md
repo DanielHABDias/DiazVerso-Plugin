@@ -14,6 +14,12 @@ Base: `docs/analise-referencia-SBJRUVkdHyA.md`. Atualizar após cada entrega.
 - Catálogo: todas as cenas com `previa`; `variantes` aparecem como `cena:variante` na Documentação
 - npm run check: 476 testes ok; prévias conferidas no navegador (cartaz, evidencia, capaQuadrinho, mesaPolaroid, elencoCinema 13 s)
 
+## Revisão cinematográfica (plugin 1.32.0, em andamento)
+Lote 1 (ContentLab f13a6e5): `LuzCinema` em fx.tsx (luz direcional, contraluz, halftone de sombra, vinheta, clarões) aplicada em titulo, frase, personagem, evidencia, aparte, pagina, ficha, formula, lista, comparacao, cta; `titulo` com entradas escrito/abrir/pular (titulo.tsx); `frase` com estilos maquina/carimbo/camera; `numero` refeito como neon gigante (numero.tsx).
+Lote 2 (ContentLab e40ae19): elencoCinema e cartaz até 10 PNGs (duas fileiras), apresentacaoPersonagem atos até 10; `personagem` com enquadramento inteiro/meio/close e entrada pulo/deslizar; `paginaDeitada` refeita (mesa, luminária, marca-texto); LuzCinema nas cenas narrativas (Board e Stage editorial).
+Lote 3 (ContentLab 4cc92cc): mesaQuadrinhos, hudGame, inserto, saída mergulho do título, formula/lista com câmera e luz, cta com luz.
+Plugin 1.32.0: catálogo regenerado (57 cenas), SKILL motion e cenas-narrativas atualizados, GRAFO, validate VALID.
+
 ## Em andamento
 - (nada)
 
@@ -22,7 +28,7 @@ Base: `docs/analise-referencia-SBJRUVkdHyA.md`. Atualizar após cada entrega.
 - SKILL motion: seção "Nível de edição", falaFlutuante, faixas, fundos novos; cenas-narrativas e montagens-2d sem cenas removidas
 
 ## Próximos / pendentes
-- `transicao: "pixel"`, cena `hudGame`, extra `inserto`, saída `mergulho` do título, `recorte` com `saida: voar`, `fundoTroca` no elencoCinema
+- `recorte` com `saida: voar`, `fundoTroca` no elencoCinema; cenas de confronto e revelação; render real e prévias 9:16 das cenas novas
 - Revisão visual do Daniel para decidir outras cenas "bregas" (candidatas: numero, formula, lista, cta)
 
 ## Commits

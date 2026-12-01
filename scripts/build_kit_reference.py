@@ -32,10 +32,10 @@ ORIGEM_PROCEDURAL = 'Original (procedural)'
 
 # Cenas por função. Cada cena do catálogo deve aparecer aqui uma única vez.
 GRUPOS = [
-    ('Gancho e título', 'Palavras gigantes (corte, empilhar, letras em queda) e viradas de tese.', [
+    ('Gancho e título', 'Palavras gigantes (corte, empilhar; entradas queda, escrito, abrir, pular; saída mergulho) e viradas de tese.', [
         'titulo']),
     ('Evidência da obra', 'Cena da obra (`media:<id>`) como base visual; a fala decide o recorte e o tempo.', [
-        'evidencia', 'paginaDeitada', 'lupaEvidencia', 'anotacaoCena', 'capaQuadrinho', 'mesaPolaroid']),
+        'evidencia', 'paginaDeitada', 'lupaEvidencia', 'anotacaoCena', 'capaQuadrinho', 'mesaPolaroid', 'mesaQuadrinhos', 'inserto']),
     ('Personagem (PNG livre e Nox)', 'Personagem do projeto (`character_import`) em poses, ou PNG livre de personagem citado. Sem o pacote importado, não use as cenas de personagem nem `aparte`.', [
         'personagem', 'aparte', 'personagemClose', 'pensamentoVivo', 'personagemPrimeiroPlano',
         'personagemReacao', 'personagemAlternado', 'personagemDestaque',
@@ -49,8 +49,8 @@ GRUPOS = [
         'faixasSequenciais', 'divisaoResolvida', 'legendaVirada', 'telafinal']),
     ('Profundidade 3D', 'Câmera virtual sobre painéis e quadros. Exige WebGL no render; é destaque (no máximo 1 a cada ~30 s).', [
         'paineis3d', 'carrossel3d', 'tunelQuadros', 'palavraProfunda']),
-    ('Motion design', 'Número, frase, símbolos e giros sobre fundos do kit.', [
-        'frase', 'numero', 'cuboRevelacao']),
+    ('Motion design', 'Número neon, frase, símbolos, giros e viradas de ritmo (HUD de jogo) sobre fundos do kit.', [
+        'frase', 'numero', 'cuboRevelacao', 'hudGame']),
     ('Transições entre mídias', 'Passagem orgânica de uma mídia para outra. Não encadear duas transições orgânicas seguidas.', [
         'transicaoLiquida', 'transicaoOnda']),
 ]
