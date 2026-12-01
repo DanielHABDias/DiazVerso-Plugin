@@ -11,12 +11,19 @@ Pendências que existiam só nos arquivos temporários do plano de evolução (n
 ## Cenas
 - Daniel decide o corte das cenas parecidas: `memoria` × `lupaEvidencia` × `evidencia` com `camera`; `montagemEncaixe`; `bifurcacao` × `divisaoResolvida`; `duplaVida` × `comparacao` × `vinculo`; `convergencia` × `cronologiaRamos`; `dossie` × `efeitoDomino`; `personagemClose` × `aparte` × `pensamentoVivo`; `enquadramentoAlternado` × `faixasSequenciais`. (`quadrosProfundidade`, `retornoImagem` e `fotogramasMudanca` já foram removidas.)
 
-- Da referência SBJRUVkdHyA, ainda não implementados: `transicao: "pixel"`, cena `hudGame`, extra `inserto` (cartão sobre fundo desfocado, flashback, vídeo vertical), saída `mergulho` do título, `recorte` com `saida: "voar"`, `fundoTroca` no `elencoCinema`.
-- Avaliar se `numero`, `formula`, `lista` e `cta` parecem infantis perto da referência (fonte arredondada, ✓, cartas).
+- Ainda não implementado da referência SBJRUVkdHyA: `transicao: "pixel"` (degraus de pixel entre beats).
+- `lista`, `ficha` e `cta` seguem na faixa "ok-fraca" da auditoria: elevar ao nível de `numero`/`elencoCinema` ou remover.
+- Cenas novas ainda por criar: revelação (faixas de cinema, push-in lento no rosto, título neon atrás do personagem).
+- Conferir variações de câmera/enquadramento nas cenas do palco editorial e de personagem.
+
+## Verificações abertas (render e mídia real)
+- Render real em vídeo com narração montada: `falaFlutuante`, capas, cartaz, `ondaSonora`/`vozNarrador` (áudio real), split text com transcrição real, moldura e espelhamento.
+- Quadros do `hudGame` e do `confronto` com rastro; textura `papel` em tela cheia; 9:16 de todas as cenas alteradas.
+- Cenas WebGL/3D não verificáveis no navegador embutido: conferir no navegador do criador.
 
 ## Produção e integrações
 - Contador único de ID no conector, na planilha (`sheets_batch.py`) e no app; testar o Drive em pasta isolada (nomes `TH_####`, pastas planas).
 - Avaliar a biblioteca builtin de 54 sons (memes e jogos) um a um, e só importar o que tiver licença clara.
 - Identificar o pacote "ClipDrop".
-- Pilotos: raea/HyperFrames, SQLite com sincronização e rollback, Graphify (grafo técnico de código, opcional), posts para Comunidade e Instagram.
+- Pilotos: raea/HyperFrames, SQLite com sincronização e rollback, Graphify (grafo técnico de código, opcional), posts para Comunidade, Instagram e Facebook (plano em `PLANO-POSTS.md`, na raiz).
 - Etapa 7 (segundo canal): futura.
