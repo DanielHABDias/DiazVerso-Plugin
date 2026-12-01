@@ -60,3 +60,9 @@ Revisar cada uma, propor variações e atualizar. Nada disso foi implementado ai
 
 Feito: luz de cinema com halftone compartilhada (`LuzCinema`); `titulo` com entradas escrito/abrir/pular e saída mergulho; `frase` com estilos maquina/carimbo/camera; `personagem` com enquadramentos; elenco até 10 PNGs (`elencoCinema`, cartaz, atos); `numero` refeito em neon; `paginaDeitada` refeita; `mesaQuadrinhos`, `hudGame`, `inserto`; `formula` e `lista` com câmera e luz; `cta` com luz.
 Pendente: confronto (dois personagens com câmera alternando) e revelação (faixas, push-in no rosto, título atrás) como cenas próprias; `recorte` com `saida: voar` e troca de fundo no `elencoCinema`; render real em vídeo e prévias 9:16 das cenas novas; cenas 3D (WebGL) sem luz nova.
+
+
+## Estado em 1.33.0 (ContentLab c888b53 … 3455262)
+
+Feito: hudGame como confronto de luta; cenas novas `confronto`, `ranking`, `capitulo`, `vozNarrador` (onda sonora quadrada) e extra `ondaSonora`; caixinhas de CTA com presets; `recorte` com `saida: voar`; `fundoTroca` no `elencoCinema`; espelhamento de filme/desenho/série em todo o kit; filtro de TV proporcional; moldura de cena crua; câmera nas mesas narrativas e no palco editorial; personagemClose com enquadramentos. Itens 1, 4, 6 e 7 da lista de novas cenas: feitos (a revelação continua coberta pelo `cartaz`).
+Pendente: `lista`, `ficha` e `cta` no nível do `numero`; render real em vídeo das cenas novas.

@@ -39,7 +39,7 @@ GRUPOS = [
     ('Personagem (PNG livre e Nox)', 'Personagem do projeto (`character_import`) em poses, ou PNG livre de personagem citado. Sem o pacote importado, não use as cenas de personagem nem `aparte`.', [
         'personagem', 'aparte', 'personagemClose', 'pensamentoVivo', 'personagemPrimeiroPlano',
         'personagemReacao', 'personagemAlternado', 'personagemDestaque',
-        'elencoCinema', 'apresentacaoPersonagem', 'cta']),
+        'elencoCinema', 'apresentacaoPersonagem', 'confronto', 'vozNarrador', 'cta']),
     ('Conceitos narrativos', 'Relações, causas, hipóteses e percursos sobre a obra. Orientação editorial de quando usar: [cenas narrativas](cenas-narrativas.md).', [
         'dossie', 'cronologiaRamos', 'revelacaoCamadas', 'contradicao', 'efeitoDomino', 'constelacao',
         'bifurcacao', 'limiar', 'balancaCusto', 'ecoVisual', 'pecaAusente', 'convergencia',
@@ -49,8 +49,8 @@ GRUPOS = [
         'faixasSequenciais', 'divisaoResolvida', 'legendaVirada', 'telafinal']),
     ('Profundidade 3D', 'Câmera virtual sobre painéis e quadros. Exige WebGL no render; é destaque (no máximo 1 a cada ~30 s).', [
         'paineis3d', 'carrossel3d', 'tunelQuadros', 'palavraProfunda']),
-    ('Motion design', 'Número neon, frase, símbolos, giros e viradas de ritmo (HUD de jogo) sobre fundos do kit.', [
-        'frase', 'numero', 'cuboRevelacao', 'hudGame']),
+    ('Motion design', 'Número neon, frase, símbolos, ranking, abertura de capítulo e confronto de jogo de luta sobre fundos do kit.', [
+        'frase', 'numero', 'cuboRevelacao', 'hudGame', 'ranking', 'capitulo']),
     ('Transições entre mídias', 'Passagem orgânica de uma mídia para outra. Não encadear duas transições orgânicas seguidas.', [
         'transicaoLiquida', 'transicaoOnda']),
 ]
@@ -70,7 +70,7 @@ FUNDOS_USO = {
 }
 
 # Campos de beat (contrato contentlab-motion-v1, src/core/contracts.js), resumidos para o canal.
-BEAT_PRESETS_CAIXINHA = 'inscricao, like, sininho, opiniao, spoiler, fonte, comenta, livre'
+BEAT_PRESETS_CAIXINHA = 'inscricao, inscricaoClara, instagram, like, sininho, comenta, produto, curso, opiniao, spoiler, fonte, livre'
 BEAT_CANTOS = 'superior-esquerdo, superior-direito, inferior-esquerdo, inferior-direito'
 
 NOTAS = {
@@ -223,10 +223,11 @@ def gerar(catalog_path: Path, brand_path: Path) -> str:
     out.append('- **`transicao`**: `fluida` (padrão) faz o beat anterior se dissolver por baixo do novo e o fundo se transformar sem cortar; `corte` é troca seca, com `flash` opcional. Use `corte` só para golpe proposital (virada, susto).')
     out.append('- **`flash`** (padrão `true`): clarão que acompanha a troca seca; o canal o usa junto de `transicao: corte`.')
     out.append('- **`legenda`** (opcional): ' + ' '.join(brand['captions']) + ' Nos demais beats, `legenda: false`.')
-    out.append(f'- **`extras`** (até 6, por cima da cena; tempos relativos ao beat): `tipo: "caixinha"` com `preset` ({BEAT_PRESETS_CAIXINHA}), `texto`, `canto` ({BEAT_CANTOS}), `at`, `duracao`; ou `tipo: "recorte"` com `midia: "media:<id>"` (PNG transparente), `lado`, `tamanho`, `at`, `duracao`, `giro`; ou `tipo: "falaFlutuante"` com ' + ', '.join(f'`{k}`' for k in kit['extras'].get('falaFlutuante', {}).get('props', {})) + f' ({kit["extras"].get("falaFlutuante", {}).get("regra", "")}).')
+    out.append(f'- **`extras`** (até 6, por cima da cena; tempos relativos ao beat): `tipo: "caixinha"` com `preset` ({BEAT_PRESETS_CAIXINHA}), `texto`, `canto` ({BEAT_CANTOS}), `at`, `duracao`; ou `tipo: "recorte"` com `midia: "media:<id>"` (PNG transparente), `lado`, `tamanho`, `at`, `duracao`, `giro`; ou `tipo: "falaFlutuante"` com ' + ', '.join(f'`{k}`' for k in kit['extras'].get('falaFlutuante', {}).get('props', {})) + f' ({kit["extras"].get("falaFlutuante", {}).get("regra", "")}); ou `tipo: "ondaSonora"` com ' + ', '.join(f'`{k}`' for k in kit['extras'].get('ondaSonora', {}).get('props', {})) + f' ({kit["extras"].get("ondaSonora", {}).get("regra", "")}). Caixinha: {kit["extras"].get("caixinha", {}).get("regra", "")}. Recorte: `saida` {kit["extras"].get("recorte", {}).get("props", {}).get("saida", "")}. Extras com variantes aparecem na Documentação como ' + ', '.join(f'`{t}:{v}`' for t, e in kit['extras'].items() if isinstance(e, dict) for v in e.get('variantes', {})) + '.')
+    out.append('- **`obra`** (opcional): `filme`, `desenho`, `serie`, `jogo`, `hq` ou `outro`; filme, desenho e série saem espelhados em qualquer cena e com TV forte na evidência. **`espelhar`** (opcional) força ou desliga o espelhamento. **`moldura`** (opcional): `{ obra, subtitulo, estilo: hq|cinema|cantos, marca }`, `true` ou `false`; ligada por padrão na cena crua da obra (evidencia cheia sem câmera, fala ou reação).')
     out.append('- **`faixas`** (opcional): `cinema` (letterbox preto que entra em 0,25 s) ou `ornamento` (faixas finas decoradas, trechos de filme) durante o beat inteiro.')
     out.append('- **`variantes`** (campo de cena no catálogo): outros modos da mesma cena com exemplo próprio, mostrados na Documentação como `cena:variante`.')
-    out.append(f'- **`tela: "forte"`** na cena `evidencia`: {cenas["evidencia"]["props"]["tela"]}.')
+    out.append(f'- **`tela`** na cena `evidencia`: {cenas["evidencia"]["props"]["tela"]}.')
     out.append('- **`previa`** (campo de cena no catálogo, `previa.segundos`): duração da prévia de referência. ' +
                ('Hoje: ' + ', '.join(f'`{n}` ({c["previa"]["segundos"]} s)' for n, c in cenas.items() if c.get('previa')) + '.'
                 if any(c.get('previa') for c in cenas.values()) else 'Nenhuma cena tem prévia de referência.'))

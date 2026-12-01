@@ -20,8 +20,20 @@ Lote 2 (ContentLab e40ae19): elencoCinema e cartaz até 10 PNGs (duas fileiras),
 Lote 3 (ContentLab 4cc92cc): mesaQuadrinhos, hudGame, inserto, saída mergulho do título, formula/lista com câmera e luz, cta com luz.
 Plugin 1.32.0: catálogo regenerado (57 cenas), SKILL motion e cenas-narrativas atualizados, GRAFO, validate VALID.
 
-## Em andamento
-- (nada)
+## Feito: plugin 1.33.0 (diretor de motion)
+Auditoria das 57 cenas (render de quadros por cena com mídias de demonstração; script local fora do repositório). Antes: ótimas = titulo e entradas, frase e estilos, numero, elencoCinema, trilhaViva, paineis3d, apresentacaoPersonagem; ok = evidencia, formula, comparacao, montagemEncaixe, faixasSequenciais, telafinal, aparte, capas e mesas, inserto; fracas = hudGame, personagem (caixa preta), lista, ficha, cta, as 16 mesas narrativas (UI pequena e parada), personagemClose/Reacao/PrimeiroPlano/Alternado (câmera parada).
+- c888b53: hudGame refeito como confronto de luta (variante empresas); cena `confronto`; Board narrativo com câmera; `personagem` sem caixa preta.
+- c9e768c: onda sonora (`vozNarrador` com variantes blocos/degraus/barras e extra `ondaSonora`, áudio real via @remotion/media-utils); caixinhas de CTA (inscricao, inscricaoClara, instagram, like, sininho, comenta, produto, curso, livre…) com prévias `caixinha:<preset>` na Documentação.
+- 1b9f3ee: espelhamento central (Img/Media do kit, painéis 3D, thumbnail) para filme/desenho/série; filtro de TV proporcional (forte por padrão nessas obras); moldura de cena crua; `obra` na importação; campos do beat (transicao, faixas, obra, espelhar, moldura) aceitos no MCP.
+- 037fb4b: `ranking` e `capitulo`; sininho automático em vídeo longo.
+- 884fa5d: palco editorial com câmera; personagemClose com três enquadramentos; personagemReacao com soco de câmera.
+- 3455262: recorte `saida: voar`, `elencoCinema.fundoTroca`, paginaDeitada centrada no 9:16, exemplos de lista/ficha.
+Depois: hudGame, mesas narrativas, palco editorial e personagem passaram a ok; lista, ficha e cta continuam ok-fracas (só exemplos melhores).
+
+## Próximos
+- Elevar `lista`, `ficha` e `cta` ao nível do `numero` (câmera, 2.5D, neon sem caixa).
+- Render real em vídeo (não só quadros) de vozNarrador com narração montada, moldura e caixinhas.
+- Cenas WebGL sem luz nova; 3D só conferido por render headless.
 
 ## Feito (Plugin 1.31.0)
 - catalogo-kit.md regenerado (54 cenas, 10 fundos), GRAFO.md, validate VALID

@@ -19,13 +19,17 @@ A montagem é a composição de motion do kit (`../diazverso-motion/SKILL.md`); 
 4. Trilha e SFX seguem [música](references/musica.md).
 5. Em diálogo didático com o Nox, definir dúvida → tentativa → consequência → explicação, sem inventar falas canônicas.
 6. Para cada bloco `scene`, aplicar a [regra de cena / som original](../diazverso/SKILL.md#regras-inegociáveis): reservar um vídeo real com áudio da própria cena, sem narração. Conferir fonte, trecho, movimento, faixa de áudio, direitos e adaptação/continuidade. Imagem/painel permanece sob narração; não preencher a pausa com música sobre imagem nem com vídeo fabricado de stills.
+7. Para cada mídia da obra, registrar o tipo (`filme`, `desenho`, `serie`, `jogo`, `hq`) na importação (`obra`) ou no beat. Mídia de filme, desenho ou série sai **sempre espelhada** em qualquer cena do kit (jogo e HQ não) e, na `evidencia`, com filtro de TV forte. Cena da obra **crua em tela cheia** (sem cena do kit em volta) leva a **moldura**: marca d'água do canal e caixinha com o nome da obra (`moldura: { obra, subtitulo }`). Detalhes em [motion](../diazverso-motion/SKILL.md).
+8. Caixinhas de CTA (inscrição, Instagram, like, sininho, produto/curso na descrição, comenta) entram como lembretes discretos ao longo do vídeo, espaçadas e fora de rostos, legendas e falas importantes ([motion](../diazverso-motion/SKILL.md)).
+
 
 ## Revisar
 
 1. Antes do render: prévias de frames (`motion_preview` no Content Lab), conferidas beat a beat.
 2. Na retomada solicitada pelo criador após o render: frames e áudio reais, com os utilitários de [QA e correções](references/qa.md). Um achado por vez; enviar o novo render à fila e encerrar o turno. Revisar o mesmo achado quando o criador voltar, conforme a [regra de render](../diazverso/SKILL.md#regras-inegociáveis).
 3. Vertical: `../diazverso-shorts/SKILL.md`.
-4. Assistir e escutar cada intervalo de áudio original do começo ao fim: vídeo real em movimento, som da obra audível, narrador ausente e retorno sincronizado. Reprovar imagem/painel com trilha no lugar de cena original, mesmo que o arquivo seja MP4; registrar a correção antes de concluir o QA.
+4. Conferir que a mídia de filme, desenho ou série está espelhada, com TV forte e moldura quando for cena crua; texto e logos legíveis (não espelhados).
+5. Assistir e escutar cada intervalo de áudio original do começo ao fim: vídeo real em movimento, som da obra audível, narrador ausente e retorno sincronizado. Reprovar imagem/painel com trilha no lugar de cena original, mesmo que o arquivo seja MP4; registrar a correção antes de concluir o QA.
 
 ## Som
 
