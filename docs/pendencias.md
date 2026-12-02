@@ -25,5 +25,5 @@ Pendências que existiam só nos arquivos temporários do plano de evolução (n
 - Contador único de ID no conector, na planilha (`sheets_batch.py`) e no app; testar o Drive em pasta isolada (nomes `TH_####`, pastas planas).
 - Avaliar a biblioteca builtin de 54 sons (memes e jogos) um a um, e só importar o que tiver licença clara.
 - Identificar o pacote "ClipDrop".
-- Pilotos: raea/HyperFrames, SQLite com sincronização e rollback, Graphify (grafo técnico de código, opcional), posts para Comunidade, Instagram e Facebook (plano em `PLANO-POSTS.md`, na raiz).
+- Pilotos: raea/HyperFrames, SQLite com sincronização e rollback, Graphify (grafo técnico de código, opcional), posts para Comunidade, Instagram e Facebook (feito na 1.35.0; falta testar `post_generate` ponta a ponta com o app e confirmar 1:1 no Facebook).
 - Etapa 7 (segundo canal): futura.
