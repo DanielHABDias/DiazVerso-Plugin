@@ -13,7 +13,7 @@ Toda cena nova precisa de:
 
 1. **Câmera virtual que se move de verdade.** Entra com estouro ou antecipação (`anticipate`, `pop`), empurra devagar durante a cena, troca de foco e dá soco nos impactos. Nunca parada.
 2. **2.5D com parallax.** Fundo, meio e frente em planos separados, com velocidades e escalas diferentes. O `Background` já vai para um plano próprio.
-3. **Luz de cinema** com `LuzCinema` (`fx.tsx`): luz-chave de um lado, contraluz, sombra em halftone e vinheta com sombra de baixo. Os `flashes` acompanham as trocas.
+3. **Luz de cinema** com `LuzCinema` (`fx.tsx`): luz-chave de um lado, contraluz e vinheta com sombra de baixo. **Halftone nunca por cima do texto ou do personagem**: ele só existe nos fundos (a `LuzCinema` vem com `halftone` desligado). Os `flashes` acompanham as trocas.
 4. **Disney:** antecipação, aceleração e frenagem, overshoot, squash e stretch no pouso. Nada linear.
 5. **Neon de UMA cor** (`TextoBrilho`) junto do assunto. Sem gradiente, extrusão ou contorno duplo.
 6. **Identidade de HQ:** halftone, Anton e as cores do kit. As cores do Nox ficam para o glitch.
@@ -34,7 +34,7 @@ Toda cena nova precisa de:
 | Glitch | `GlitchNox` (`movimento.tsx`), paleta `NOX` | Só em erro, virada ou Nox. |
 | Mask reveal | `MascaraSobe` (`movimento.tsx`) | A palavra sobe de trás de uma linha. |
 | Split text | `useTemposFala` e `itemAtual` (`movimento.tsx`) | Cada palavra ou linha entra quando é falada; aceitar a prop `tempos`. |
-| Tirar a cara de digital | `Film`, `TexturaAnalogica`, halftone da `LuzCinema` | Já vêm na composição; não somar outro grão. |
+| Tirar a cara de digital | `Film`, `TexturaAnalogica` | Já vêm na composição; não somar outro grão. |
 
 ## Onde mexer
 
