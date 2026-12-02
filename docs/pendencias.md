@@ -18,7 +18,7 @@ Pendências que existiam só nos arquivos temporários do plano de evolução (n
 ## Verificações abertas (render e mídia real)
 - Render real em vídeo com narração montada: `falaFlutuante`, capas, cartaz, `ondaSonora`/`vozNarrador` (áudio real), split text com transcrição real, moldura e espelhamento.
 - Quadros do `hudGame` e do `confronto` com rastro; textura `papel` em tela cheia; 9:16 de todas as cenas alteradas.
-- Cenas de luz e sombra (1.36.0): conferidas só em quadros de render com as imagens de demonstração (SVG chapado) e o PNG do Nox; falta ver com trecho real de desenho e de filme, com vídeo tocando (`salaProjecao` com `som: true`), com `fala` seguindo a transcrição real na `lanterna`, a `silhueta` com `pose` de um pacote importado e as prévias na aba Documentação do app. A plateia da `salaProjecao` no 9:16 fica bem discreta.
+- Cenas de luz e sombra (1.36.1): conferidas só em quadros de render com as imagens de demonstração (SVG chapado) e o PNG do personagem; falta ver com trecho real de desenho e de filme, com `fala` seguindo a transcrição real na `lanterna`, a `silhueta` com `pose` de um pacote importado e as prévias na aba Documentação do app.
 - `duracaoTransicao` e a janela de 1,3 s: conferidas em quadros em sequência (janela de 1,3 s e de 2 s, 16:9 e 9:16); `fluida`, `empurrar` e `glitch` com duração alterada só nos testes, sem render.
 - Cenas WebGL/3D não verificáveis no navegador embutido: conferir no navegador do criador.
 

@@ -52,7 +52,7 @@ GRUPOS = [
     ('Motion design', 'Número neon, frase, símbolos, ranking, abertura de capítulo e confronto de jogo de luta sobre fundos do kit.', [
         'frase', 'numero', 'cuboRevelacao', 'hudGame', 'ranking', 'capitulo']),
     ('Luz e sombra', 'Contraste preto × luz: o preto fica em volta da mídia da obra e a luz revela, sem escurecer nem tingir a obra. Vinheta mais suave em desenho. Orientação: [cenas narrativas](cenas-narrativas.md#luz-e-sombra).', [
-        'lanterna', 'salaProjecao', 'revelacao', 'silhueta', 'persianas']),
+        'lanterna', 'revelacao', 'silhueta', 'persianas']),
     ('Transições entre mídias', 'Passagem orgânica de uma mídia para outra. Não encadear duas transições orgânicas seguidas.', [
         'transicaoLiquida', 'transicaoOnda']),
 ]
