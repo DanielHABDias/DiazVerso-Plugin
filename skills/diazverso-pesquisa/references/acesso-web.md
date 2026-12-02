@@ -4,7 +4,7 @@ Consultar ao pesquisar fora da busca comum (YouTube, X, Reddit, Instagram, TikTo
 
 ## Ler (pesquisa)
 
-1. **Ferramentas próprias primeiro:** busca e leitura web, com `site:dominio` quando ajudar. Se o corpo, os comentários ou as legendas encontrados bastarem, responder sem instalar nem logar nada.
+1. **Ferramentas próprias primeiro:** busca e leitura web, com `site:dominio` quando ajudar. Para YouTube, confirmar título, canal, data, duração e visualizações na página pública. Abrir a descrição, os capítulos e **Mostrar transcrição** no navegador para verificar a abertura, a primeira prova e as viradas. Ler comentários públicos e registrar se a amostra é de destaque ou recente; tratar impressões do público como qualitativas. Usar rastreadores públicos apenas para complementar com contagens datadas, checando período e origem. Para demanda, consultar Google Trends no Brasil e indicar se o filtro é Pesquisa na Web ou Pesquisa do YouTube; índices expressam interesse relativo, não volume. Se essas fontes bastarem, responder sem instalar nem logar nada.
 2. **Agent Reach** ([Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach), MIT) só preenche lacunas: quando a busca falha ou traz apenas o trecho, ou para legendas e transcrições do YouTube, posts e threads do X, Reddit e perfis do Instagram.
    - Conferir com `agent-reach doctor --text`.
    - Se não estiver instalado, dizer ao criador que existe e como instalar (`npx skills add Panniantong/Agent-Reach@agent-reach`). Instalar só a pedido dele.

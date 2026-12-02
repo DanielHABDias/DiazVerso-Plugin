@@ -11,7 +11,7 @@ description: "Use quando o criador pedir títulos A/B, embalagem de vídeo, prom
 
 1. Ler tese, público, formato (longo ou Short) e o que o vídeo realmente entrega. Se faltar uma decisão essencial, pedir só essa.
 2. Conferir o **tema**: polêmico (opinião defensável), que ensina algo ou que desperta curiosidade (`../diazverso-pesquisa/SKILL.md`). O título carrega esse ângulo. Depois, escrever a **promessa em uma frase**: o que o público vai saber ou sentir depois de assistir. Título e thumbnail apontam para essa frase, sem respondê-la.
-3. Antes de fechar, olhar os últimos 5 a 10 longos do canal (entidades, palavras e estilo de thumbnail repetidos): repetir estrutura pode ser bom com tese diferente, repetir o mesmo pacote por inércia não. Procurar precedentes do tema e de tensões equivalentes, no Brasil e fora, por desempenho relativo ao canal e recência, sem piso fixo de views (views altas não provam que o título causou o clique), e anotar título, canal e visualizações conferidos na página de cada vídeo. Depois, gerar **pelo menos 10 títulos** variando o ângulo de entrada ([ângulos](references/modelos.md)): contradição, potencial perdido, resposta inesperada, micro-história, reavaliação e veredito. O título do canal é polêmico: toma posição e provoca.
+3. Antes de fechar, olhar os últimos 5 a 10 longos do canal (entidades, palavras e estilo de thumbnail repetidos): repetir estrutura pode ser bom com tese diferente, repetir o mesmo pacote por inércia não. Procurar precedentes do tema e de tensões equivalentes, no Brasil e fora, com a janela e o piso da [pesquisa comparativa de longos](../diazverso-pesquisa/references/pautas-comparativas.md) (visualizações altas não provam que o título causou o clique), e anotar título, canal e visualizações conferidos na página de cada vídeo. Depois, gerar **pelo menos 10 títulos** variando o ângulo de entrada ([ângulos](references/modelos.md)): contradição, potencial perdido, resposta inesperada, micro-história, reavaliação e veredito. O título do canal é polêmico: toma posição e provoca.
 4. Filtrar pela forma:
    - **Tamanho:** até ~60 caracteres; o essencial nos primeiros 40, que aparecem no celular.
    - **Começo:** a entidade reconhecível (personagem, obra, equipe) no começo, quando couber.
@@ -39,4 +39,4 @@ description: "Use quando o criador pedir títulos A/B, embalagem de vídeo, prom
 | O vídeo entrega exatamente isso? | Mudar o título, não o vídeo |
 | Título e thumbnail dizem coisas diferentes e complementares? | Mudar o texto da thumbnail |
 
-Ferramentas como vidIQ, quando conectadas, dão sinais de busca e tendência; não são garantia. O criador decide a embalagem. Gerar títulos não autoriza criar a arte final, renderizar ou publicar.
+Usar buscas públicas, páginas dos vídeos e Google Trends para verificar sinais de procura e tendência conforme a pesquisa comparativa. O criador decide a embalagem. Gerar títulos não autoriza criar a arte final, renderizar ou publicar.
