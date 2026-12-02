@@ -5,7 +5,7 @@ description: "Use para criar posts (não vídeos) do Diazverso no Content Lab: c
 
 # Posts 1:1 do Diazverso
 
-Posts são tão importantes quanto o vídeo, principalmente na Comunidade do YouTube. **Formato único: 1:1, 1080×1080**, o mesmo material para as três plataformas. O Content Lab só **gera os arquivos**; o criador publica manualmente (a API pública do YouTube não cria posts da Comunidade). Nunca prometa publicar.
+Posts são tão importantes quanto o vídeo, principalmente na Comunidade do YouTube. **Formato único: 1:1, 1080×1080**, o mesmo material para as três plataformas. Post é uma entidade própria do Content Lab, **independente de projeto de vídeo**: fica na aba **Posts** da barra lateral (e pelas ferramentas MCP). O Content Lab só **gera os arquivos**; o criador publica manualmente (a API pública do YouTube não cria posts da Comunidade). Nunca prometa publicar.
 
 ## Escolha do tipo
 
@@ -26,14 +26,15 @@ Posts são tão importantes quanto o vídeo, principalmente na Comunidade do You
 
 ## Fluxo
 
-1. Projeto com mídias importadas (`media_list`/`media_search`). **Escolha você mesmo a imagem de cada opção** do quiz/enquete e passe em `opcoes[].midia`; a escolha automática do Content Lab só casa palavras com nome e obra da mídia e serve de reserva.
-2. Chame `post_generate` (`path`, `tipo`, `nome`, e `cards`, `pergunta`/`opcoes`/`gabarito`, `video`, `legenda`, `hashtags`, `tom`, `fundo`).
-3. Abra as prévias de 320 px em `output/previas/post-<nome>-*-celular.png` e confira leitura, margem e imagem certa em cada resposta. Ajuste e gere de novo.
-4. Entregue ao criador a pasta `output/posts/<nome>/` e o `legenda.txt`.
+1. Crie ou retome o post: `post_list` (sem `id` lista; com `id` traz o post inteiro). Não precisa de projeto de vídeo; só a divulgação pode vincular um (`path`) para puxar a thumbnail e o Nox.
+2. Importe as imagens com `post_media_import` (`postId`, `sources` do computador ou `fromProject` com mídias de um projeto; informe `rights` e `obra`). **Escolha você mesmo a imagem de cada opção** do quiz/enquete e passe em `opcoes[].midia`; a escolha automática só casa palavras com nome e obra da mídia e ignora imagens com direitos pendentes.
+3. Chame `post_generate`: sem `postId` cria um post novo (`nome`, `tipo`); com `postId` atualiza e regenera. Campos: `cards`, `titulo`, `video`, `pergunta`, `opcoes`, `gabarito`, `gabaritoCard`, `legenda`, `hashtags`, `tom`, `fundo`, `pose`, `humor`. Campos de conteúdo enviados substituem o salvo.
+4. Abra as prévias de 320 px e confira leitura, margem e a imagem certa em cada resposta. Ajuste e gere de novo.
+5. Entregue a pasta do post (`pasta` no retorno) e o `legenda.txt`. O criador também edita e gera pela aba Posts.
 
 ## Saída
 
-- `output/posts/<nome>/`: PNGs numerados 1080×1080 e `legenda.txt`.
+- Cada post fica em `<dados do app>/posts/<id>/`: `post.json`, `midias/`, `output/` (PNGs numerados 1080×1080, `legenda.txt`, pacotes) e `previas/`.
 - Quiz e enquete geram **dois pacotes**: `pacote-youtube/` (pergunta, `opcao-A..D.png` limpas, `texto-youtube.txt`; o criador monta a enquete nativa) e `pacote-instagram-facebook/` (imagens com a chamada "comenta a resposta", mais o card de gabarito com `gabaritoCard`).
 
 ## Calendário
