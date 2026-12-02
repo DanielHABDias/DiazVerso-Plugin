@@ -45,7 +45,7 @@ No Diazverso, o universo geek ganha histórias, análises, explicações e opini
 Marvel, DC, super-heróis, filmes, séries, animações, games e tudo que faz parte desse universo.
 
 Inscreva-se no Diazverso:
-https://www.youtube.com/@DiazVerso?sub_confirmation=1
+https://www.youtube.com/@diazversoyt?sub_confirmation=1
 
 Instagram:
 https://www.instagram.com/diazversoyt/

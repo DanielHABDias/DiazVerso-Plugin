@@ -14,7 +14,7 @@ DISCLOSURE = ("Os links de compra acima podem ser de afiliado. Se você comprar 
               "uma comissão, sem custo adicional para você, e isso ajuda o canal.")
 ABOUT = ("No Diazverso, o universo geek ganha histórias, análises, explicações e opiniões.\n\n"
          "Marvel, DC, super-heróis, filmes, séries, animações, games e tudo que faz parte desse universo.\n\n"
-         "Inscreva-se no Diazverso:\nhttps://www.youtube.com/@DiazVerso?sub_confirmation=1\n\n"
+         "Inscreva-se no Diazverso:\nhttps://www.youtube.com/@diazversoyt?sub_confirmation=1\n\n"
          "Instagram:\nhttps://www.instagram.com/diazversoyt/")
 NOTICE = ("Trechos e materiais de terceiros podem ser utilizados em contextos de comentário, crítica, análise, "
           "informação e entretenimento. Os direitos sobre esses materiais pertencem aos seus respectivos titulares.")
