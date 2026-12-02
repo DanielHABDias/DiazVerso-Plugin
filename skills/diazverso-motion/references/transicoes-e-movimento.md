@@ -10,9 +10,15 @@ O campo `transicao` vale para o beat que **entra**. O beat anterior continua mon
 |---|---|---|
 | `fluida` (padrão, 0,33 s) | Os elementos do beat que sai somem, o fundo novo cruza por cima e os elementos novos entram. | Mesma cena em sequência, mudança de tom, entrada e saída de aparte. |
 | `empurrar` (0,53 s) | A cena nova empurra a anterior no mesmo plano. As duas andam coladas, com aceleração, overshoot leve e rastro no eixo do empurrão. `direcao`: `esquerda` (padrão), `direita`, `cima`, `baixo`. | Passagem preferida do canal entre beats de **tipos diferentes** (obra → título → obra, frase → evidência). Dá a sensação de mesmo plano com beat novo. |
-| `janela` (0,73 s) | A palavra do beat anterior vira uma janela recortada nas letras, com contorno neon. A cena nova aparece dentro dela e a câmera entra na palavra até a janela ocupar a tela. Texto em `janela`, ou a última palavra do título anterior. | Gancho e títulos de capítulo: a palavra dita abre a cena da obra que prova o que ela diz. Uma ou duas vezes por vídeo. |
+| `janela` (1,3 s) | A palavra do beat anterior vira uma janela recortada nas letras. O contorno neon acende no tamanho do título, piscando, e só então a cena nova (já visível dentro das letras) cresce em ease-in-out suave até a janela ocupar a tela. Texto em `janela`, ou a última palavra do título anterior. | Gancho e títulos de capítulo: a palavra dita abre a cena da obra que prova o que ela diz. Uma ou duas vezes por vídeo. |
 | `glitch` (0,33 s) | Falha digital nas cores do Nox: vermelho e azul deslocados como o contorno dele, faixas escorregando, blocos amarelos e de tinta. A troca acontece no meio. | Erro, "não é bem assim", desmentido, virada, entrada do Nox opinando. No máximo uma a cada ~20 s, com o SFX `glitch`. |
 | `corte` | Troca seca, com `flash` opcional. | Golpe proposital (susto, impacto). |
+
+**Duração (`duracaoTransicao`).** Campo do beat que entra, em segundos, de 0,15 a 3. Vale para `fluida`, `empurrar`, `glitch` e `janela`; é ignorado no `corte`. Sem o campo, cada tipo usa o padrão da tabela. No render, a passagem nunca ocupa mais que 75% do beat que entra: num beat de 1,6 s, a passagem fica em no máximo 1,2 s. Valor fora dos limites faz o `motion_plan_set` recusar o plano. `motion_plan_auto` aceita `duracaoTransicao` e grava o valor em todos os beats que entram com transição.
+
+- Janela de gancho com respiro: `duracaoTransicao` 1,6 a 2, com o beat da obra de 2,5 s ou mais. Prévia: `transicao:janela-lenta`.
+- Empurrão mais calmo em vídeo reflexivo: 0,7 a 0,9. Acima de ~1 s o wipe perde o impacto.
+- Glitch: mantenha curto (0,25 a 0,45).
 
 Direção do empurrão:
 

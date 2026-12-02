@@ -18,7 +18,7 @@ Toda cena nova precisa de:
 5. **Neon de UMA cor** (`TextoBrilho`) junto do assunto. Sem gradiente, extrusão ou contorno duplo.
 6. **Identidade de HQ:** halftone, Anton e as cores do kit. As cores do Nox ficam para o glitch.
 7. **Sem caixa preta** atrás de título, nome ou carimbo. Só a `frase` tem caixa, com borda colorida.
-8. **Vinheta** e partículas de poeira ou luz em deriva, para dar ar.
+8. **Vinheta** e partículas de poeira ou luz em deriva, para dar ar. Com mídia de obra, o preto fica **em volta** (sala, faixas, vinheta) e nada escurece ou tinge a mídia por cima; a força da vinheta vem de `vinhetaObra` (`fx.tsx`, também `obra` na `LuzCinema`): desenho mais suave que filme e série. Referência: `luz-sombra.tsx`.
 9. **16:9 e 9:16 desenhados à parte.** No vertical, o conteúdo fica entre 12% e 72% da altura.
 
 ## Princípios de animação profissional
@@ -48,7 +48,7 @@ Os caminhos são relativos a `ContentLab/`; arquivos citados só pelo nome ficam
 | Catálogo | `catalog.json`: `cenas.<nome>` com `uso`, `props`, `exemplo` (mídias como `media:<nome>`), `previa.segundos`, `som` e `variantes` (prévia `cena:variante`). Extras em `extras`; transições em `transicoes.tipos` |
 | Prévia na Documentação | `src/server/brand-docs.js` (`withDemoMedia` troca `media:*` pelas imagens de demonstração; `recorte`, `personagem` e `grupo` viram PNG recortado) e `src/ui/KitPreview.jsx` |
 | Mídia da obra | `Img`, `Media` e `useAsset` de `stage.tsx`. Eles espelham filme, desenho e série sozinhos. Nunca usar o `Img` do `remotion` direto |
-| Transição entre beats | `passagens.tsx` (`PassagemBeat`, `passagemDe`, `DURACAO_TRANSICAO`) |
+| Transição entre beats | `passagens.tsx` (`PassagemBeat`, `passagemDe`, `DURACAO_TRANSICAO`, `quadrosTransicao`); a duração de cada uma vem de `duracaoTransicao` do beat (0,15–3 s, no máximo 75% do beat). Animação interna da transição sempre proporcional a `quadros`, nunca em quadros fixos |
 | Plano automático | `src/server/motion-planner.js` |
 | Testes | `*.test.jsx` em `src/motion/kit/` (jsdom, `useCurrentFrame` mockado). Seguir `movimento.test.jsx` e `cinema-lote1.test.jsx` |
 | Documentação do app | `MOTION.md` em `docs/` |

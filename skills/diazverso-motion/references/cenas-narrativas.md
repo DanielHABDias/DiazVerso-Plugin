@@ -40,6 +40,18 @@ Ler `motion_kit` para nomes, props, exemplos e eventos de som vigentes. O Conten
 | `transicaoLiquida` | Passar de uma obra/cena para outra com uma bolha líquida que se espalha (`cena` → `proxima`, `cor`, `origem`) | As duas mídias devem ser reais (`media:`); usar em viradas leves ou de humor, não em todo corte |
 | `transicaoOnda` | Passagem de lugar, tempo ou maré de acontecimentos: borda em onda com espuma varre a tela | Duração de 0,8–1,5 s; não encadear com outra transição orgânica |
 
+## Luz e sombra
+
+Cinco cenas de contraste preto × luz. Regra do canal: o preto fica **em volta** (sala escura, faixas, vinheta) e a luz revela. A mídia da obra nunca é escurecida nem tingida por cima, porque o canal mostra muito desenho e animação, com cores chapadas que ficam "lavadas" ou sujas com filtro. A única exceção é fora do foco da `lanterna`, com escuro moderado. A vinheta segue o tipo da obra (`obra` no beat ou na mídia): desenho 0,42, filme e série 0,8, outros 0,62; `vinheta` (0–1) força outro valor. Marque `obra: "desenho"` nos trechos de animação.
+
+| Cena | Quando usar | Props principais | Cuidados |
+| --- | --- | --- | --- |
+| `lanterna` | Apontar detalhes numa cena da obra, um de cada vez: "repara no fundo", pistas, easter eggs | `midia`; `pontos: [{ x, y, raio?, at?, fala?, texto? }]` (frações da mídia original; omitido = rota automática); `escuro` (0–0,9, padrão 0,55); `abrir` (padrão true: a luz abre no fim); `tempos`; `vinheta` | Beat de 3 s ou mais. Em desenho, não suba `escuro` além de ~0,65. Com mídia espelhada, o foco espelha junto (dê as coordenadas da imagem original). Use `fala` com a palavra dita para o foco seguir a narração transcrita. Legenda curta, uma por ponto. |
+| `salaProjecao` | "Quando isso estreou", bilheteria, reação do público, abrir um trecho com som original como se estivesse no cinema | `midia`; `inicio`; `som`/`volume`; `texto` (letreiro curto acima da tela); `luz` (cor do feixe); `plateia` (false tira as silhuetas); `vinheta` | A tela fica com as cores originais: o feixe passa por baixo dela. Com `som: true`, siga a regra de pausa na narração e caixinhas de tradução se a cena for em inglês. |
+| `revelacao` | Apresentar o vilão, "era ele o tempo todo", primeira aparição, personagem do capítulo | `titulo` (curto); `personagem` (PNG: título neon atrás dele); `midia` (sozinha: imagem inteira com título na frente; com PNG: fundo levemente desfocado); `rosto: { x, y }`; `luz`; `fundo`/`tom` | Título curto (nome ou 2–3 palavras): no 16:9 o personagem fica à direita e cobre só o fim da palavra. Confira na prévia se o nome continua legível. |
+| `silhueta` | "Quem é esse?", mistério, apresentação com suspense, o Nox chegando com uma revelação | `personagem` (PNG) ou `pose` (pose do Nox); `luz`; `texto` (nome que acende com a cor); `lado`; `revela` (fração do beat, padrão 0,45) | Escurecer o personagem até a revelação é o efeito da cena; ele termina com as cores originais. PNG bem recortado (borda limpa) para o contorno de luz ficar bonito. |
+| `persianas` | Frase de abertura ou gancho com clima noir | `texto`; `imagem` (foto ou arte, opcional); `luz`; `angulo` (−60 a 60, padrão −22); `laminas` (3–14, padrão 7); `fundo` (solido, gradiente, grade-neon, espiral, quadrinhos) | **Nunca com mídia de obra** (as faixas escurecem a imagem); para cena da obra, use `lanterna`. Frase curta. |
+
 As montagens por recorte, enquadramentos, faixas, anotações, retornos, cenas do Nox e transições de texto/cor estão no [guia de montagens e transições 2D](montagens-2d.md), com os nomes exatos das cenas e seus tempos.
 
 ## Como montar as cenas expressivas
