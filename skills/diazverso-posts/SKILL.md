@@ -22,11 +22,11 @@ Posts são tão importantes quanto o vídeo, principalmente na Comunidade do You
 - Último card do carrossel sempre com chamada (inscrever, comentar, ver o vídeo).
 - Texto da opção do quiz: até 30 caracteres (36 na enquete), por causa do limite do YouTube.
 - Imagens de obra precisam de direitos confirmados; obra espelhada segue a regra do kit.
-- Identidade: HQ, halftone, neon de uma cor, sem caixa preta atrás do título, Nox em pose quando ajudar (`pose`/`humor`). Fundos: solido, espiral, quadrinhos, gradiente, grade-neon.
+- Identidade: HQ, halftone, neon de uma cor, sem caixa preta atrás do título, personagem do projeto em pose quando ajudar (`pose`/`humor`; no canal Diazverso, o Nox). Fundos: solido, espiral, quadrinhos, gradiente, grade-neon.
 
 ## Fluxo
 
-1. Crie ou retome o post: `post_list` (sem `id` lista; com `id` traz o post inteiro). Não precisa de projeto de vídeo; só a divulgação pode vincular um (`path`) para puxar a thumbnail e o Nox.
+1. Crie ou retome o post: `post_list` (sem `id` lista; com `id` traz o post inteiro). Não precisa de projeto de vídeo; só a divulgação pode vincular um (`path`) para puxar a thumbnail e o personagem.
 2. Importe as imagens com `post_media_import` (`postId`, `sources` do computador ou `fromProject` com mídias de um projeto; informe `rights` e `obra`). **Escolha você mesmo a imagem de cada opção** do quiz/enquete e passe em `opcoes[].midia`; a escolha automática só casa palavras com nome e obra da mídia e ignora imagens com direitos pendentes.
 3. Chame `post_generate`: sem `postId` cria um post novo (`nome`, `tipo`); com `postId` atualiza e regenera. Campos: `cards`, `titulo`, `video`, `pergunta`, `opcoes`, `gabarito`, `gabaritoCard`, `legenda`, `hashtags`, `tom`, `fundo`, `pose`, `humor`. Campos de conteúdo enviados substituem o salvo.
 4. Abra as prévias de 320 px e confira leitura, margem e a imagem certa em cada resposta. Ajuste e gere de novo.

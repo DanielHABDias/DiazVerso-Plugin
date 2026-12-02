@@ -16,7 +16,7 @@ Toda cena nova precisa de:
 3. **Luz de cinema** com `LuzCinema` (`fx.tsx`): luz-chave de um lado, contraluz e vinheta com sombra de baixo. **Halftone nunca por cima do texto ou do personagem**: ele só existe nos fundos (a `LuzCinema` vem com `halftone` desligado). Os `flashes` acompanham as trocas.
 4. **Disney:** antecipação, aceleração e frenagem, overshoot, squash e stretch no pouso. Nada linear.
 5. **Neon de UMA cor** (`TextoBrilho`) junto do assunto. Sem gradiente, extrusão ou contorno duplo.
-6. **Identidade de HQ:** halftone, Anton e as cores do kit. As cores do Nox ficam para o glitch.
+6. **Identidade de HQ:** halftone, Anton e as cores do kit. As cores do personagem ficam para o glitch.
 7. **Sem caixa preta** atrás de título, nome ou carimbo. Só a `frase` tem caixa, com borda colorida.
 8. **Vinheta** e partículas de poeira ou luz em deriva, para dar ar. Com mídia de obra, o preto fica **em volta** (sala, faixas, vinheta) e nada escurece ou tinge a mídia por cima; a força da vinheta vem de `vinhetaObra` (`fx.tsx`, também `obra` na `LuzCinema`): desenho mais suave que filme e série. Referência: `luz-sombra.tsx`.
 9. **16:9 e 9:16 desenhados à parte.** No vertical, o conteúdo fica entre 12% e 72% da altura.
@@ -31,7 +31,7 @@ Toda cena nova precisa de:
 | Parallax | planos com fator `d`, como o `plano(d)` do `hudGame` | O fundo anda menos que a frente. |
 | Match cut / track match | `transicao: "janela"` (`passagens.tsx`), `saida: "mergulho"` do título | A forma que sai continua na que entra. |
 | Wipe | `transicao: "empurrar"` | Passagem entre beats; a cena não precisa simular. |
-| Glitch | `GlitchNox` (`movimento.tsx`), paleta `NOX` | Só em erro, virada ou Nox. |
+| Glitch | `GlitchPersonagem` (`movimento.tsx`), paleta `PALETA_GLITCH` | Só em erro ou virada. |
 | Mask reveal | `MascaraSobe` (`movimento.tsx`) | A palavra sobe de trás de uma linha. |
 | Split text | `useTemposFala` e `itemAtual` (`movimento.tsx`) | Cada palavra ou linha entra quando é falada; aceitar a prop `tempos`. |
 | Tirar a cara de digital | `Film`, `TexturaAnalogica` | Já vêm na composição; não somar outro grão. |

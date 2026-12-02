@@ -14,7 +14,7 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 
 - Usar 1,5–3 s como referência para trocas de informação e ~2,5 s como ponto de partida histórico. Sustentar leitura, ação, reação ou respiro pelo tempo necessário; investigar estagnação sem contar cortes como qualidade.
 - A obra é base da evidência; alternar com cenas explicativas conforme função, sem percentual fixo. `paineis3d` só quando profundidade ajuda.
-- **Nox:** escolher função, enquadramento, posição e pose pelo argumento. Não usar todas as poses nem exigir intervalo fixo; preservar olhos e evidência.
+- **Personagem:** escolher função, enquadramento, posição e pose pelo argumento. Não usar todas as poses nem exigir intervalo fixo; preservar olhos e evidência.
 - Placar recorrente quando o roteiro conta vitórias ou derrotas ("KNULL 0 × 1 THOR"), na mesma caixinha e no mesmo canto.
 - Rótulo amarelo só quando a imagem mostra exatamente o que ele diz (edição, obra, personagem).
 
@@ -55,7 +55,7 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 O Short tem exatamente este padrão, só que vertical:
 
 - ritmo e enquadramento adaptados ao 9:16, com gancho visual forte e tempo suficiente para ler;
-- **Nox quando útil:** reação, explicação ou aparte sem encobrir prova, texto ou ação;
+- **Personagem quando útil:** reação, explicação ou aparte sem encobrir prova, texto ou ação;
 - legenda palavra a palavra o tempo todo;
 - um trecho com o áudio da obra quando houver fala marcante;
 - os mesmos níveis de som e trilha audível do começo ao fim;

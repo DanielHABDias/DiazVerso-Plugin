@@ -28,7 +28,7 @@ Cena da obra (`media:<id>`) como base visual; a fala decide o recorte e o tempo.
 - **`mesaQuadrinhos`**. Quando: Mesa de quadrinhos vista de cima, irmã da mesaPolaroid: 1 a 6 painéis de HQ (borda de tinta, legenda amarela, onomatopeia vermelha, meio-tom) caem um a um sobre uma página de papel com meio-tom; cada um bate na mesa (a sombra encolhe, a mesa treme e a onomatopeia estoura). A câmera deriva e gira devagar e, com mergulho, acelera até o painel destaque até ele encher o quadro (o beat seguinte abre a mesma mídia em tela cheia). Sequência de cenas de uma obra, cronologia de HQ, 'as 5 melhores páginas'. Props: `paineis`, `superficie`, `destaque`, `mergulho`, `luzJanela`, `titulo`. Som: `camera` na entrada do primeiro painel e no destaque; `impact` leve no pouso das onomatopeias; `whoosh-lento` começando no mergulho (~66% do beat).
 - **`inserto`**. Quando: Inserto: um cartão (flashback, vídeo vertical, print, recorte de jornal) flutuando sobre uma cópia desfocada e escurecida da própria mídia; o cartão entra com antecipação, projeta sombra, balança em 2.5D e a câmera empurra devagar. O estilo flashback usa sépia, grão e faixas de cinema; vertical mostra vídeo de celular em pé. Props: `midia`, `rotulo`, `estilo`, `inicio`, `giro`, `fundo`, `tom`. Som: `whoosh-curto-sintetico` na entrada do cartão.
 
-### Personagem (PNG livre e Nox) (13)
+### Personagem (PNG livre e personagem do projeto) (13)
 
 Personagem do projeto (`character_import`) em poses, ou PNG livre de personagem citado. Sem o pacote importado, não use as cenas de personagem nem `aparte`.
 

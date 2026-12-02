@@ -17,7 +17,7 @@ O som cai no quadro do evento, não no começo do beat por hábito. Não sonoriz
 | Explosão, revelação enorme | `explosao` | no quadro do estouro; abaixar a trilha junto |
 | Piada física, "toma!", correção seca, meme | `tapa` (seco) ou `tapa-eco` (o tapa de meme, com eco) | na palavra da piada; `tapa-eco` no máximo uma vez a cada 1–2 minutos |
 | Palavra gigante, título, virada | `impact` (+ `sub` só nas viradas fortes) | no quadro em que a palavra bate |
-| Nox entra no aparte, balão estala, caixinha ou recorte aparece | `pop` | no quadro do estalo |
+| O personagem entra no aparte, balão estala, caixinha ou recorte aparece | `pop` | no quadro do estalo |
 | Número subindo | `tick` em cada degrau e `ding` no valor final | acompanha o contador |
 | Texto sendo digitado | `type` | enquanto as letras aparecem |
 | Painel da HQ, frame da obra | `camera` | quando o painel entra |

@@ -1,6 +1,6 @@
 # Montagens e transições 2D do Diazverso
 
-Consultar `motion_kit` para o contrato vigente, exemplos e SFX. O Content Lab usa nomes genéricos de personagem; no canal, importar o pacote do Nox por `character_import` antes de usar as três cenas de personagem. Estas cenas usam corte, escala, máscara, cor e PNGs prontos. Não articulam, deformam, redesenham ou interpolam membros do Nox; a pose muda inteira por corte seco. As aproximações são sobre imagens planas, sem reconstrução 3D da obra.
+Consultar `motion_kit` para o contrato vigente, exemplos e SFX. O Content Lab usa nomes genéricos de personagem; no canal, importar o pacote do personagem por `character_import` antes de usar as três cenas de personagem. Estas cenas usam corte, escala, máscara, cor e PNGs prontos. Não articulam, deformam, redesenham ou interpolam membros do personagem; a pose muda inteira por corte seco. As aproximações são sobre imagens planas, sem reconstrução 3D da obra.
 
 ## Escolher pelo argumento
 
@@ -12,9 +12,9 @@ Consultar `motion_kit` para o contrato vigente, exemplos e SFX. O Content Lab us
 | `faixasSequenciais` | Acompanhar até três ações; escolher trechos em que o recorte preserve a ação e o rosto. |
 | `anotacaoCena` | Apontar algo de fato visível na obra; conferir a marca no frame congelado, sem inventar detalhes. |
 | `palavraProfunda` | Destacar um conceito por trás do personagem da obra (palavra entre a obra e o recorte; `girar: false` sem órbita); recorte deve ter transparência verdadeira e direitos conferidos. |
-| `personagemPrimeiroPlano` | Nox comenta enquanto a evidência continua visível; importar o pacote e alternar poses por sentido. |
-| `personagemReacao` | Nox reage depois de um acontecimento; entrada e saída por corte, sem animar o corpo ou os membros. |
-| `personagemAlternado` | Nox apresenta uma observação, a obra demonstra, Nox conclui em outra pose; reservar cada corte à fala correspondente. |
+| `personagemPrimeiroPlano` | O personagem comenta enquanto a evidência continua visível; importar o pacote e alternar poses por sentido. |
+| `personagemReacao` | O personagem reage depois de um acontecimento; entrada e saída por corte, sem animar o corpo ou os membros. |
+| `personagemAlternado` | O personagem apresenta uma observação, a obra demonstra, o personagem conclui em outra pose; reservar cada corte à fala correspondente. |
 | `legendaVirada` | Reformular uma impressão ou opinião; o texto é comentário editorial e não deve parecer fala canônica. |
 | `divisaoResolvida` | Comparar duas situações e aprofundar uma; expandir não significa declarar um vencedor. |
 
@@ -33,11 +33,11 @@ Cada fonte é um objeto `{ midia: "media:<id>", inicio, titulo?, fonte?, foco?, 
 **`anotacaoCena` — Cena com anotação pontual.** Vídeo pausa em um frame escolhido, recebe marca localizada e retoma do mesmo frame. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `em`: fração do beat, padrão 0,32; `pausa`: fração do beat, padrão 0,35; não é segundo; `ponto`: { x, y, w?, h? } em frações 0–1 do quadro já recortado, conferido no frame da pausa; `marca`: circulo (padrão) | seta | sublinhado; `texto`: observação curta opcional.
 
 
-**`personagemPrimeiroPlano` — Nox em primeiro plano.** PNG grande de um lado e obra do outro, separados por divisória inclinada; troca de poses a cada 0,8 s. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `poses`: nomes do pacote importado, alternados a cada 0,8 s; `humor`: humor para seleção de pose se poses não for informado; `texto`: frase curta opcional; exige character_import.
+**`personagemPrimeiroPlano` — personagem em primeiro plano.** PNG grande de um lado e obra do outro, separados por divisória inclinada; troca de poses a cada 0,8 s. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `poses`: nomes do pacote importado, alternados a cada 0,8 s; `humor`: humor para seleção de pose se poses não for informado; `texto`: frase curta opcional; exige character_import.
 
-**`personagemReacao` — Nox com reação atrasada.** O personagem entra e sai por corte, depois do acontecimento; troca de PNG no meio da reação. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `poses`: dois nomes do pacote importado; `humor`: padrão surpreso; `texto`: comentário curto opcional; `em`: entrada como fração do beat, padrão 0,28; `ate`: saída como fração do beat, padrão 0,83; exige character_import.
+**`personagemReacao` — personagem com reação atrasada.** O personagem entra e sai por corte, depois do acontecimento; troca de PNG no meio da reação. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `poses`: dois nomes do pacote importado; `humor`: padrão surpreso; `texto`: comentário curto opcional; `em`: entrada como fração do beat, padrão 0,28; `ate`: saída como fração do beat, padrão 0,83; exige character_import.
 
-**`personagemAlternado` — Nox e evidência alternados.** Personagem em destaque, corte para obra em tela cheia, retorno em outra posição e pose. Sem transição de corpo. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `poses`: nomes do pacote importado para troca seca a cada 0,8 s; `humor`: padrão determinado; `texto`: frase curta opcional; exige character_import.
+**`personagemAlternado` — personagem e evidência alternados.** Personagem em destaque, corte para obra em tela cheia, retorno em outra posição e pose. Sem transição de corpo. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `poses`: nomes do pacote importado para troca seca a cada 0,8 s; `humor`: padrão determinado; `texto`: frase curta opcional; exige character_import.
 
 **`legendaVirada` — Legenda que muda de sentido.** Mesma mídia, expressão curta com palavra riscada e substituída no instante da virada. `cena`: { midia: media:<id>, titulo?, fonte?, inicio?: segundos, foco?: object-position, zoom?: número }; `prefixo`: início da frase, opcional; `antes`: palavra ou expressão inicial; `depois`: substituição; `sufixo`: fim da frase, opcional; `virada`: fração do beat, padrão 0,42; reservar ao menos 18% para mostrar a correção.
 
@@ -52,9 +52,9 @@ Cada fonte é um objeto `{ midia: "media:<id>", inicio, titulo?, fonte?, foco?, 
 - `evidencia.camera`: `rosto` em frações do quadro da mídia; `zoomRosto` segura o rosto ~0,35 s e abre em 1,2–2 s com ease-out; `fecharRosto` acelera até o rosto nos últimos 1,2–2 s. Com `fala`, a âncora das palavras segue a câmera.
 - `faixasSequenciais`: cada faixa tem um intervalo igual. Antes de ativar, exibe o frame inicial; depois do seu intervalo, fica congelada no último frame exibido. As faixas mudam de largura no horizontal e de altura no vertical.
 - `anotacaoCena`: `em` e `pausa` são frações do beat. A fonte congela no instante `em`, a marca aparece e, ao terminar a pausa, a reprodução retoma desse mesmo frame. `ponto` usa o quadro já recortado: conferir posição antes de editar o resto.
-- `personagemPrimeiroPlano`: Nox troca PNG a cada 0,8 s, sem mover partes do desenho. A cena da obra segue ao lado; os olhos e a ação devem continuar legíveis.
-- `personagemReacao`: Nox aparece em `em` (padrão 28%), troca para o segundo PNG no meio do intervalo e sai em `ate` (padrão 83%). Sem tween de entrada, saída ou corpo. Duas poses precisam representar a reação da fala.
-- `personagemAlternado`: Nox entre 0% e 25%, evidência entre 25% e 62%, Nox novamente entre 62% e 100%. Durante a evidência a fonte começa em seu `inicio`; nos intervalos do Nox os PNGs trocam a cada 0,8 s. Ajustar duração do beat para as falas coincidirem com os cortes.
+- `personagemPrimeiroPlano`: o personagem troca PNG a cada 0,8 s, sem mover partes do desenho. A cena da obra segue ao lado; os olhos e a ação devem continuar legíveis.
+- `personagemReacao`: o personagem aparece em `em` (padrão 28%), troca para o segundo PNG no meio do intervalo e sai em `ate` (padrão 83%). Sem tween de entrada, saída ou corpo. Duas poses precisam representar a reação da fala.
+- `personagemAlternado`: o personagem entre 0% e 25%, evidência entre 25% e 62%, personagem novamente entre 62% e 100%. Durante a evidência a fonte começa em seu `inicio`; nos intervalos do personagem os PNGs trocam a cada 0,8 s. Ajustar duração do beat para as falas coincidirem com os cortes.
 - `legendaVirada`: `virada` padrão em 42%; durante os próximos 18% o texto anterior aparece riscado junto à substituição. Depois fica só a frase corrigida. Preferir uma palavra ou expressão curta em cada campo.
 - `divisaoResolvida`: padrão começa a expansão em 33% e termina em 78%. As duas fontes avançam desde o início do beat. Para continuar a escolhida, somar a duração inteira do beat ao `inicio` dela.
 
@@ -64,8 +64,8 @@ Antes de usar uma transição, conferir o último frame da origem e o primeiro d
 
 ## Revisão do canal
 
-Usar Anton, contorno de tinta discreto, estrelas, meio-tom e as cores do kit. Evitar sobreposição decorativa, textos longos e repetição da mesma transição. O Nox do plugin permanece com olhos amarelos sólidos, sem pupilas ou íris; qualquer mudança de expressão vem do PNG escolhido. Os recortes das obras também precisam corresponder ao argumento.
+Usar Anton, contorno de tinta discreto, estrelas, meio-tom e as cores do kit. Evitar sobreposição decorativa, textos longos e repetição da mesma transição. O personagem do canal (Nox) permanece com olhos amarelos sólidos, sem pupilas ou íris; qualquer mudança de expressão vem do PNG escolhido. Os recortes das obras também precisam corresponder ao argumento.
 
-Ler `som.eventos` no catálogo e recalcular os eventos com `narrativeEvents` conforme duração, props e fps reais. Gravar a saída no `sfx` do beat: `camera` para entrada de fonte, `swish`/`whoosh` para troca, `pop` para entrada do Nox, `tick` na anotação e `type` na correção de texto. Não há áudio original embutido nessas cenas; a pausa de vídeo de `anotacaoCena` não pausa a narração. Um trecho com som original continua seguindo o fluxo de `evidencia` + pausa de narração.
+Ler `som.eventos` no catálogo e recalcular os eventos com `narrativeEvents` conforme duração, props e fps reais. Gravar a saída no `sfx` do beat: `camera` para entrada de fonte, `swish`/`whoosh` para troca, `pop` para entrada do personagem, `tick` na anotação e `type` na correção de texto. Não há áudio original embutido nessas cenas; a pausa de vídeo de `anotacaoCena` não pausa a narração. Um trecho com som original continua seguindo o fluxo de `evidencia` + pausa de narração.
 
-No longo, usar legenda em comentários falados do Nox e no gancho; nos Shorts, o tempo todo. Conferir 16:9 e 9:16: olhos, marcações, texto e ação dentro das áreas úteis. O corpo pode ser cortado pela borda; não cortar o rosto para encaixar um texto. Para passagens temporais, conferir o frame de saída e de retorno, não apenas uma imagem representativa.
+No longo, usar legenda em comentários falados do personagem e no gancho; nos Shorts, o tempo todo. Conferir 16:9 e 9:16: olhos, marcações, texto e ação dentro das áreas úteis. O corpo pode ser cortado pela borda; não cortar o rosto para encaixar um texto. Para passagens temporais, conferir o frame de saída e de retorno, não apenas uma imagem representativa.

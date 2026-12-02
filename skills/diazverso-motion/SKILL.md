@@ -1,6 +1,6 @@
 ---
 name: diazverso-motion
-description: "Use para montar o vídeo Diazverso como uma composição única de motion design no Content Lab (roteiro em beats, cenas HQ do kit do Content Lab, Nox em poses, cenas das obras, som com função narrativa), no ritmo das referências do canal, a partir de roteiro aprovado e narração ou sem narração."
+description: "Use para montar o vídeo Diazverso como uma composição única de motion design no Content Lab (roteiro em beats, cenas HQ do kit do Content Lab, personagem em poses, cenas das obras, som com função narrativa), no ritmo das referências do canal, a partir de roteiro aprovado e narração ou sem narração."
 ---
 
 # Motion: o vídeo como composição única
@@ -10,7 +10,7 @@ O vídeo do canal é **uma composição Remotion** escrita como **roteiro em bea
 - enquadramento e movimento de câmera quando ajudam a revelar ou orientar; plano estável quando a evidência precisa respirar;
 - grão, linhas de scan e vinheta;
 - palavras gigantes com aberração cromática;
-- o Nox, importado no projeto como personagem (`character_import`), em poses de stop motion;
+- o personagem do projeto, importado com `character_import`, em poses de stop motion (no canal Diazverso, o personagem do projeto é o Nox: pacote importado de [diazverso-nox](../diazverso-nox/SKILL.md));
 - painéis HQ, meio-tom e linhas de velocidade;
 - tremor, clarão e efeitos somente quando reforçam um acontecimento.
 
@@ -20,20 +20,20 @@ O roteiro em beats diz **o que** aparece, **quando** e **com qual som**.
 
 ## Fluxo
 
-1. Partir do roteiro aprovado, do [padrão de edição](references/padrao-de-edicao.md) (o nível que todo vídeo e todo Short precisa ter: abertura, ritmo, Nox, imagens, áudio da obra, som, tela final) e do [padrão visual](../diazverso-core/references/padrao-visual.md). Para decisões de corte, composição, luz e movimento, consultar [direção audiovisual](references/direcao-audiovisual.md); [linguagem das referências](references/linguagem.md) fornece exemplos de função.
+1. Partir do roteiro aprovado, do [padrão de edição](references/padrao-de-edicao.md) (o nível que todo vídeo e todo Short precisa ter: abertura, ritmo, personagem, imagens, áudio da obra, som, tela final) e do [padrão visual](../diazverso-core/references/padrao-visual.md). Para decisões de corte, composição, luz e movimento, consultar [direção audiovisual](references/direcao-audiovisual.md); [linguagem das referências](references/linguagem.md) fornece exemplos de função.
 2. Reunir as **cenas das obras** citadas: imagens e trechos curtos, com direitos conferidos ([imagens e direitos](../diazverso-core/references/imagens-e-direitos.md)). Nomes de arquivo descritivos (`batman-1940.jpg`) ajudam a casar mídia e fala.
 3. Com narração: gerar ou gravar a narração, depois **transcrever com tempos por palavra**. Ancorar cada beat no ponto da fala a que a informação visual corresponde, pelos tempos reais das palavras; não obrigar início/fim de frase como limite. Sem narração: o texto na tela conduz, e os tempos seguem a música (tempos de 0,5 s a 120 BPM).
 4. Escrever os beats com as cenas de `motion_kit`: trocas de informação guiadas pela função; 1,5–3 s é referência diagnóstica, não limite. Sustentar a prova ou o respiro enquanto necessário e justificar períodos sem avanço.
    - **Gancho:** `titulo`. **Evidência:** `evidencia`, `pagina` e `comparacao`.
    - **Opinião, piada ou dúvida:** `aparte` sobre a cena, com poses; `personagem` com `poses` só às vezes. **Princípio:** `formula`. **Aplicação:** `lista`. **Dado:** `numero` (neon gigante com push-in e soco de câmera; não é mais gráfico de linha).
    - **Respiro e payoff:** `frase`. **Encerramento:** `cta`.
-   - **Passagem entre beats** (`transicao` do beat que entra): `fluida` é a base; **`empurrar`** (wipe: a cena nova empurra a anterior no mesmo plano, com `direcao`) é a passagem preferida do canal entre beats de tipos diferentes, porque mantém a sensação de mesmo plano com beat novo; `janela` no gancho (a palavra do título vira a janela para a primeira cena da obra); `glitch` nas cores do Nox em erro, desmentido ou virada; `corte` com `flash` só como golpe. Quando usar cada uma: [transições e movimento](references/transicoes-e-movimento.md).
+   - **Passagem entre beats** (`transicao` do beat que entra): `fluida` é a base; **`empurrar`** (wipe: a cena nova empurra a anterior no mesmo plano, com `direcao`) é a passagem preferida do canal entre beats de tipos diferentes, porque mantém a sensação de mesmo plano com beat novo; `janela` no gancho (a palavra do título vira a janela para a primeira cena da obra); `glitch` nas cores do personagem em erro, desmentido ou virada; `corte` com `flash` só como golpe. Quando usar cada uma: [transições e movimento](references/transicoes-e-movimento.md).
    - **Variar a forma, não só o cartão:** quando o vídeo começar a repetir painel, cartão e conexão, usar as cenas de profundidade (`carrossel3d` para comparar, `tunelQuadros` para descer por etapas, `cuboRevelacao` para ideias em giro, `paginaDeitada` para páginas e capturas, `titulo` com `modo: "empilhar"` para ganchos com fundo que muda, `palavraProfunda` para o clímax, `capaQuadrinho` para personagem ou edição em moldura de HQ, `mesaPolaroid` para reunir suspeitos ou vilões e `mesaQuadrinhos` para uma sequência de painéis de HQ caindo na mesa) e `evidencia` com `tela: "forte"` para trechos de filme. Ver [cenas narrativas](references/cenas-narrativas.md).
 5. Selecionar eventos relevantes para o som, no quadro certo, e uma trilha **licenciada** abaixando sob a voz. Onde entra cada som, como criar um som novo e como buscar sons prontos no Openverse: [som](references/som.md). Música: [música](../diazverso-decupagem/references/musica.md).
 6. Revisar frames de prévia antes do render: o assunto aparece? O texto é legível? Há sobreposição? A prova fica visível tempo suficiente? O movimento e a transição preservam o foco? Corrigir um achado por vez.
 7. Enviar o render final à fila e encerrar o turno, conforme a [regra principal](../diazverso/SKILL.md#regras-inegociáveis). Quando o criador voltar e o render estiver concluído, conferir o vídeo, escuta completa e o kit de publicação (`../diazverso-criacao-video/SKILL.md`).
 
-Para investigação, ramificações, revelações, mudança de vínculo (`vinculo`), lembrança e retorno (`memoria`), alternância entre responsabilidades (`duplaVida`), linha do tempo navegável por capítulos (`trilhaViva`), Nox em close (`personagemClose`) e pensamentos em balões (`pensamentoVivo`), consultar [uso narrativo das cenas do kit](references/cenas-narrativas.md). A implementação e os exemplos executáveis ficam exclusivamente no Content Lab; a lista de nomes válidos está no [catálogo do kit](references/catalogo-kit.md). Para encaixes, comparação alinhada, detalhe/contexto, faixas, anotações, retorno de imagem, texto com recorte, reações do Nox e transições 2D, ler [montagens e transições 2D](references/montagens-2d.md).
+Para investigação, ramificações, revelações, mudança de vínculo (`vinculo`), lembrança e retorno (`memoria`), alternância entre responsabilidades (`duplaVida`), linha do tempo navegável por capítulos (`trilhaViva`), personagem em close (`personagemClose`) e pensamentos em balões (`pensamentoVivo`), consultar [uso narrativo das cenas do kit](references/cenas-narrativas.md). A implementação e os exemplos executáveis ficam exclusivamente no Content Lab; a lista de nomes válidos está no [catálogo do kit](references/catalogo-kit.md). Para encaixes, comparação alinhada, detalhe/contexto, faixas, anotações, retorno de imagem, texto com recorte, reações do personagem e transições 2D, ler [montagens e transições 2D](references/montagens-2d.md).
 
 ## Contrato
 
@@ -47,7 +47,7 @@ Cada beat segue o contrato `contentlab-motion-v1` do Content Lab:
 
 - Os beats ficam **em ordem e contíguos**.
 - As mídias aparecem como `media:<id>`. O editor resolve esse id e copia para a pasta pública só os arquivos citados.
-- A composição também recebe os tempos das palavras, para a legenda palavra a palavra e para abaixar a trilha sob a voz. A legenda fica o tempo todo nos Shorts; no vídeo longo, só no gancho e nos apartes do Nox (`legenda: false` nos outros beats).
+- A composição também recebe os tempos das palavras, para a legenda palavra a palavra e para abaixar a trilha sob a voz. A legenda fica o tempo todo nos Shorts; no vídeo longo, só no gancho e nos apartes do personagem (`legenda: false` nos outros beats).
 - O `cta` não tem nome de canal fixo: pôr `titulo: "DIAZVERSO"` nas props.
 
 ## Tradução das cenas com som original
@@ -64,9 +64,9 @@ Aplicar a [regra de seleção e idioma](../diazverso/SKILL.md#regras-inegociáve
 
 - **A cena da obra é a base.** Em muitos beats ela fica sozinha, em tela cheia (`evidencia` com `cheia: true`), sem motion design por cima. Nos outros, ela ganha painel, rótulo, legenda e fundo.
 - **Variar com propósito.** Manter fundo, cor, enquadramento ou composição se isso ajuda a continuidade; variar quando muda a informação, emoção ou foco. Preferir Half-Tone (`halftone`) e meio-tom (`meio-tom`), alternando com estrelas, cores sólidas (`solido`) e espirais hipnóticas nas três cores de destaque. O Half-Tone é o antigo fundo pontilhado chamado papel; os IDs `papel` e `papel-dobras` são fundos distintos de papel amassado, disponíveis no kit, mas não são a base estética do canal. Não usar página decorativa como estética; páginas reais de HQ são conteúdo. Em `evidencia`, definir `fundo` explicitamente; na `telafinal`, usar `pagina: false`.
-- **O Nox entra quando tem função:** opinião, dúvida, explicação, reação ou humor, em aparte ou cena `personagem`, sem quota de frequência. Ele só aparece se o pacote dele foi importado no projeto (`../diazverso-contentlab/SKILL.md`, passo 3); sem ele, o Content Lab não gera `aparte` nem a cena `personagem`:
-  - **Aparte (`aparte`):** a cena da obra desfoca e o Nox aparece **inteiro**, subindo pela borda de baixo, com as pernas fora do quadro. Trocar a pose em stop motion quando muda a intenção ou gesto: corte seco do PNG, sem deformar membros; tremor só quando útil. Ele gesticula com as mãos (pensando com a mão na frente do rosto, arminha, apontando, dando de ombros, facepalm…), com um balão de ícone ou texto acima. No fim ele sai de uma vez e o fundo volta nítido.
-  - **Variações de aparte:** `personagemClose` amplia o Nox e alterna ideias em balões; `pensamentoVivo` mantém até três pensamentos ao redor dele. Importar o personagem, escolher poses pelo sentido e conferir os olhos e as áreas seguras. Consultar o guia narrativo acima para props, tempos, som e continuidade.
+- **O personagem do projeto entra quando tem função:** opinião, dúvida, explicação, reação ou humor, em aparte ou cena `personagem`, sem quota de frequência. Ele só aparece se o pacote dele foi importado no projeto (`../diazverso-contentlab/SKILL.md`, passo 3); sem ele, o Content Lab não gera `aparte` nem a cena `personagem`:
+  - **Aparte (`aparte`):** a cena da obra desfoca e o personagem aparece **inteiro**, subindo pela borda de baixo, com as pernas fora do quadro. Trocar a pose em stop motion quando muda a intenção ou gesto: corte seco do PNG, sem deformar membros; tremor só quando útil. Ele gesticula com as mãos (pensando com a mão na frente do rosto, arminha, apontando, dando de ombros, facepalm…), com um balão de ícone ou texto acima. No fim ele sai de uma vez e o fundo volta nítido.
+  - **Variações de aparte:** `personagemClose` amplia o personagem e alterna ideias em balões; `pensamentoVivo` mantém até três pensamentos ao redor dele. Importar o personagem, escolher poses pelo sentido e conferir os olhos e as áreas seguras. Consultar o guia narrativo acima para props, tempos, som e continuidade.
   - **Cena `personagem` com `poses`:** a mesma troca de poses em cena própria, com texto curto de impacto ao lado.
   - **Reação no canto** (`humor` em `evidencia`): rara.
   - **Poses:** um PNG pronto por pose (gesto e olhos desenhados), com variantes sorteadas, em cada fala, escolhidos pelo tom: pergunta pensa, opinião aponta, erro é facepalm, piada é arminha ou rindo ([poses](../diazverso-nox/references/poses.md)). Manter ou trocar a pose conforme o sentido, sem rodízio obrigatório. A expressão vem do desenho da pose; `humor` só escolhe a pose pelo tom.
@@ -78,7 +78,7 @@ Aplicar a [regra de seleção e idioma](../diazverso/SKILL.md#regras-inegociáve
 
 ### Obras de filme, desenho e série (regra fixa)
 
-- **Mídia de obra de filme, desenho ou série sai sempre ESPELHADA** (flip horizontal) em qualquer cena, extra ou thumbnail do kit: evidência, capas, polaroides, mesas, recortes, elenco, cartaz, painéis 3D, carrossel, túnel, cubo. Jogo e HQ não espelham. Marcar o tipo na importação (`media_import_files` com `obra: filme|desenho|serie|jogo|hq|outro`) ou no beat (`obra`); `espelhar: false` no beat desliga. Só a mídia espelha: texto, legenda, logo e o Nox nunca.
+- **Mídia de obra de filme, desenho ou série sai sempre ESPELHADA** (flip horizontal) em qualquer cena, extra ou thumbnail do kit: evidência, capas, polaroides, mesas, recortes, elenco, cartaz, painéis 3D, carrossel, túnel, cubo. Jogo e HQ não espelham. Marcar o tipo na importação (`media_import_files` com `obra: filme|desenho|serie|jogo|hq|outro`) ou no beat (`obra`); `espelhar: false` no beat desliga. Só a mídia espelha: texto, legenda, logo e o personagem nunca.
 - **Filtro de TV forte** nas cenas de filme, desenho e série: a `evidencia` já usa `tela: "forte"` por padrão quando a obra é desse tipo (linhas suaves, máscara RGB, borda curva, banda e ruído, proporcionais à menor dimensão, iguais no 16:9 e no 9:16). `tela` aceita `leve`, `forte` ou número 0–1.
 - **Moldura em cena crua:** sempre que a cena da obra aparece sozinha, em tela cheia e na íntegra (`evidencia` com `cheia`, sem `camera`, sem fala flutuante e sem reação), entra a moldura: marca d'água DIAZVERSO no topo e, embaixo, a caixinha que abre do meio com o nome da obra (`moldura: { obra, subtitulo, estilo: "hq" | "cinema" | "cantos" }` no beat; sem nome, usa o `rotulo`). Mídia dentro de cena do kit (cartaz, capa, polaroide, elenco, evidência com câmera) não leva moldura; `moldura: false` desliga. Moldura + espelhamento + TV forte juntos descaracterizam o trecho.
 
@@ -98,11 +98,11 @@ A base é a cena da obra em tela cheia, com cortes de 1 a 3 s; o motion entra em
   - `confronto`: campo e contracampo de cinema entre dois PNGs (`a`, `b`, `falas: [{ de: "a"|"b", texto }]`, `titulo`, `fechamento`): plano dos dois com luz dividida, um plano sobre o ombro por fala (troca em chicote), palavras acendendo junto da cabeça. Falas parafraseadas, nunca inventadas como canônicas.
   - `ranking`: contagem regressiva de top 3 a 10 (`itens` na ordem do ranking, o primeiro é o nº 1): a câmera viaja do último ao primeiro, número gigante aceso atrás do painel, o nº 1 com raios, clarão e tremor.
   - `capitulo`: abertura de capítulo (`numero`, `titulo`, `subtitulo`, `total`, `midia` para a tira de filme): número gigante em contorno com meio-tom, CAPÍTULO N em neon, título caindo, trilha de capítulos e mergulho no número. Variante `capitulo:semMidia`.
-  - `vozNarrador`: a voz em destaque, com o Nox (ou um PNG) à frente e a onda sonora quadrada gigante atrás reagindo à narração; `estilo` `espelhada` (padrão), `barras`, `blocos`, `degraus` (variantes com esses nomes). Para trechos de fala sem imagem forte, abertura com a voz do narrador, opinião e chamada direta.
+  - `vozNarrador`: a voz em destaque, com o personagem (ou um PNG) à frente e a onda sonora quadrada gigante atrás reagindo à narração; `estilo` `espelhada` (padrão), `barras`, `blocos`, `degraus` (variantes com esses nomes). Para trechos de fala sem imagem forte, abertura com a voz do narrador, opinião e chamada direta.
   - `inserto` (cartão de flashback, print ou vídeo vertical sobre a própria mídia desfocada; `estilo` `cartao`, `flashback` ou `vertical`).
   - **Luz e sombra** (`lanterna`, `revelacao`, `silhueta`, `persianas`): o preto em volta e a luz revelando, sem escurecer nem tingir a mídia da obra; vinheta mais suave em desenho (`obra: "desenho"`). `persianas` nunca leva mídia de obra. Quando usar cada uma: [cenas narrativas](references/cenas-narrativas.md#luz-e-sombra).
   - `elencoCinema` aceita `fundoTroca: { midia, at }`: o fundo dissolve na foto do lugar e os recortes ficam (variante `elencoCinema:fundoTroca`).
-- **Câmera nas cenas narrativas e de personagem:** as mesas narrativas (dossie, bifurcacao, vinculo…) têm câmera de cinema (entrada com estouro, dolly, inclinação, soco nos impactos), fundo `quadrinhos` desfocado por padrão, título neon e cards em 2.5D; o palco editorial (personagemPrimeiroPlano, personagemAlternado, enquadramentoAlternado…) também. `personagemClose` corta entre três enquadramentos a cada balão (close, plano médio do outro lado, super close em contra-plongée); `personagemReacao` dá um soco de câmera na cena quando o Nox entra. A cena `personagem` não tem mais caixa preta: texto de HQ com contorno em fundo claro (espiral) e neon em fundo escuro.
+- **Câmera nas cenas narrativas e de personagem:** as mesas narrativas (dossie, bifurcacao, vinculo…) têm câmera de cinema (entrada com estouro, dolly, inclinação, soco nos impactos), fundo `quadrinhos` desfocado por padrão, título neon e cards em 2.5D; o palco editorial (personagemPrimeiroPlano, personagemAlternado, enquadramentoAlternado…) também. `personagemClose` corta entre três enquadramentos a cada balão (close, plano médio do outro lado, super close em contra-plongée); `personagemReacao` dá um soco de câmera na cena quando o personagem entra. A cena `personagem` não tem mais caixa preta: texto de HQ com contorno em fundo claro (espiral) e neon em fundo escuro.
 - **`paginaDeitada`** foi refeita: a página fica numa mesa escura sob uma luminária, a câmera desliza e se ergue, e `marca: { x, y, w, h }` pinta um trecho com marca-texto e aproxima; a palavra final é neon.
 - **Faixas:** campo `faixas` do beat: `cinema` (letterbox preto) em momentos dramáticos, `ornamento` (faixas finas decoradas) em trechos de filme.
 - **Fundos de ilha:** `gradiente` (vermelho → preto por padrão; `tom` muda a cor do alto) e `grade-neon` (piso neon estilo Tron) para títulos de capítulo.
@@ -125,7 +125,7 @@ Todas as cenas do kit são diagramadas para 1080×1920:
 - a legenda fica acima da interface do Shorts;
 - os painéis empilham, a comparação vira em cima e embaixo e a fórmula vira coluna.
 
-O Short segue o mesmo [padrão de edição](references/padrao-de-edicao.md) do vídeo longo, no mesmo nível: cadência pela informação, abertura forte, Nox quando acrescenta função, legenda o tempo todo, trilha audível e um trecho com o áudio da obra quando houver fala marcante.
+O Short segue o mesmo [padrão de edição](references/padrao-de-edicao.md) do vídeo longo, no mesmo nível: cadência pela informação, abertura forte, personagem quando acrescenta função, legenda o tempo todo, trilha audível e um trecho com o áudio da obra quando houver fala marcante.
 
 ## 3D
 
@@ -135,7 +135,7 @@ A cena `paineis3d` do kit é aquela em que a câmera voa por painéis HQ no espa
 
 A thumbnail sai do mesmo kit do Content Lab: a composição `KitThumb` renderiza um still de 1280×720. O contrato está em `motion_kit` (`thumbnail`):
 
-- **modelo do canal (`layout: "palavra"` quando compatível):** composição limpa sem moldura nem colagem de quadrinhos por padrão, recorte emocional, palavra complementar à promessa e Nox sem competir; consultar [modelo](../diazverso-thumbnail/references/modelo-palavra.md) e confirmar parâmetros no catálogo;
+- **modelo do canal (`layout: "palavra"` quando compatível):** composição limpa sem moldura nem colagem de quadrinhos por padrão, recorte emocional, palavra complementar à promessa e personagem sem competir; consultar [modelo](../diazverso-thumbnail/references/modelo-palavra.md) e confirmar parâmetros no catálogo;
 - `layout: "centro"` (rosto grande no meio, palavra embaixo), `layout: "lado"`, `fundo: "cena"` e o VS com duas mídias ficam para casos específicos;
 - um selo curto opcional.
 
@@ -143,7 +143,7 @@ Pelo Content Lab: `thumbnails_generate`. A direção e a revisão ficam em `../d
 
 ## Assets
 
-- **Nox:** o pacote fica em `assets/brand/nox/` (o `Nox.png` canônico e `poses/` com os PNGs e o `catalogo.json`). Ele entra em cada projeto do Content Lab por `character_import` ([Nox](../diazverso-nox/SKILL.md)).
+- **Nox (o personagem do projeto no canal):** o pacote fica em `assets/brand/nox/` (o `Nox.png` canônico e `poses/` com os PNGs e o `catalogo.json`). Ele entra em cada projeto do Content Lab por `character_import` ([personagem do canal (Nox)](../diazverso-nox/SKILL.md)).
 - **SFX:** os do Content Lab valem no plano (`motion_kit`). As gravações e licenças vigentes são as do aplicativo; arquivos e receitas locais do plugin são referências, não substitutos automáticos dos sons do kit. Onde cada som entra: [som](references/som.md).
 - **Fonte:** Anton, em `assets/brand/fonts/anton/`.
 

@@ -22,7 +22,7 @@ Vídeos: [FALL](https://www.youtube.com/watch?v=Km8uHqIjNzA), [RunnyIA](https://
 | --- | --- |
 | Palavras gigantes em cortes secos, com bordas vermelha e azul, e zoom contínuo (RunnyIA) | `titulo` |
 | Frases "pensadas" em fonte arredondada sobre fundo de estrelas, como respiro (RunnyIA) | `frase` |
-| Avatar âncora cuja expressão está nos olhos (RunnyIA) | Nox em poses (personagem do projeto no Content Lab) em `aparte`, `personagem`, `evidencia`, `lista`, `numero` e `cta` |
+| Avatar âncora cuja expressão está nos olhos (RunnyIA) | personagem do projeto em poses em `aparte`, `personagem`, `evidencia`, `lista`, `numero` e `cta` |
 | Interface recriada como prova: painel, número, seta (RunnyIA) | `numero`, `ficha` |
 | Lista como objeto: fichas em perspectiva às quais o vídeo volta (RunnyIA) | `lista` |
 | Mangá e HQ com linhas de velocidade atrás (RunnyIA) | Fundo `espiral`, `pagina` com onomatopeia |
@@ -41,7 +41,7 @@ Vídeos: [FALL](https://www.youtube.com/watch?v=Km8uHqIjNzA), [RunnyIA](https://
 
 ## Escolher por beat
 
-- **Humor e reação:** corte rápido e Nox.
+- **Humor e reação:** corte rápido e personagem.
 - **Ensino:** demonstração e progresso, com `formula` e `lista`.
 - **Argumento:** a imagem da obra sustentada por 3–5 s com câmera lenta.
 

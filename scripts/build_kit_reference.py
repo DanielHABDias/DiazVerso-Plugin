@@ -36,7 +36,7 @@ GRUPOS = [
         'titulo']),
     ('Evidência da obra', 'Cena da obra (`media:<id>`) como base visual; a fala decide o recorte e o tempo.', [
         'evidencia', 'paginaDeitada', 'lupaEvidencia', 'anotacaoCena', 'capaQuadrinho', 'mesaPolaroid', 'mesaQuadrinhos', 'inserto']),
-    ('Personagem (PNG livre e Nox)', 'Personagem do projeto (`character_import`) em poses, ou PNG livre de personagem citado. Sem o pacote importado, não use as cenas de personagem nem `aparte`.', [
+    ('Personagem (PNG livre e personagem do projeto)', 'Personagem do projeto (`character_import`) em poses, ou PNG livre de personagem citado. Sem o pacote importado, não use as cenas de personagem nem `aparte`.', [
         'personagem', 'aparte', 'personagemClose', 'pensamentoVivo', 'personagemPrimeiroPlano',
         'personagemReacao', 'personagemAlternado', 'personagemDestaque',
         'elencoCinema', 'apresentacaoPersonagem', 'confronto', 'vozNarrador', 'cta']),
