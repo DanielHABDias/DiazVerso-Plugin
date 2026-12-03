@@ -29,3 +29,9 @@ Uma revisão de voz só fica concluída quando o texto revisado preserva **fatos
 ## Experiência pessoal
 
 Não escrever primeira pessoa de experiência ("quando eu joguei", "na minha primeira leitura", "eu senti") sem confirmação do criador. Sem ela, usar formulação neutra, como "a obra mostra…".
+
+## Vícios a barrar na revisão (regras do criador)
+
+- **Fonte na fala:** nenhuma menção a sinopse, resenha, "segundo", "as fontes divergem", "até onde a HQ mostra" ou "eu li". A narração conta o fato direto; a prova fica em `script.sources` e nas notas de direção.
+- **Texto de IA:** "não é X, é Y", frase-fecho que repete, aforismo solene, tríade por reflexo, pergunta retórica vazia (lista completa em [escrever o roteiro](../../diazverso-roteiro/references/escrita.md#texto-que-não-soa-como-ia)).
+- **Humor de tiozão:** trocadilho e jogo de palavras forçado. Piada boa é seca, específica e curta, no máximo uma por capítulo, nunca em cena grave ([humor](../../diazverso-roteiro/references/escrita.md#humor)).
