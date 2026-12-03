@@ -18,11 +18,11 @@
   "variants": {
     "A": {
       "angle": "COMPARISON",
-      "visual_metaphor": "Duas silhuetas separadas por uma linha vertical",
-      "layout": "SPLIT",
+      "visual_metaphor": "Dois heróis em uma única capa, com a frase sólida na base",
+      "layout": "SOLID_FRONT",
       "on_image_text": "DOIS LEGADOS",
-      "focus": "Contraste central entre as silhuetas",
-      "contrast_plan": "Fundo escuro com detalhes iluminados e texto claro",
+      "focus": "Expressões visíveis acima do texto frontal",
+      "contrast_plan": "Anton branco com sombra e LED baixo na cor violeta da capa",
       "nox": "NONE",
       "assets_used": [
         "background"
@@ -31,11 +31,11 @@
     },
     "B": {
       "angle": "CONSEQUENCE",
-      "visual_metaphor": "Uma única sombra atravessa duas portas opostas",
-      "layout": "FOCAL_RIGHT",
+      "visual_metaphor": "Uma silhueta recortada cruza a frase iluminada, com o contorno à frente",
+      "layout": "LAYERED_OUTLINE",
       "on_image_text": "QUAL O PREÇO?",
-      "focus": "Sombra e portas no lado direito; texto no espaço negativo",
-      "contrast_plan": "Foco luminoso na porta, texto claro sobre área escura",
+      "focus": "Silhueta central, expressão livre do contorno",
+      "contrast_plan": "Fundo escuro, palavra luminosa com contorno fino branco e LED baixo na cor do personagem",
       "nox": "NONE",
       "assets_used": [
         "background"

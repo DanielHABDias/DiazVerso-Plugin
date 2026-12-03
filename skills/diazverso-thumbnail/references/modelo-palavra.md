@@ -1,57 +1,77 @@
-# Thumbnail: quadrinhos, palavra e recorte emocional
+# Composições de thumbnail do Diazverso
 
-## Escolha da arte
+## Escolher e preparar a arte
 
-Priorizar artes de **quadrinhos e desenhos**, com expressão ou postura que transmita a emoção da promessa: tensão, tristeza, raiva, espanto, culpa ou determinação. Não usar PNG, foto, ator, frame ou pôster de filme/live-action por iniciativa própria. Usar arte de filme somente quando o criador pedir explicitamente. Essa regra é da thumbnail; as cenas dos vídeos continuam seguindo as necessidades do roteiro.
+Use arte 2D de quadrinhos ou desenho em que a expressão, a pose ou a ação sustente a promessa do vídeo. A arte pode ocupar o quadro inteiro, como uma capa de HQ, ou entrar como PNG recortado com transparência real. Em B, mesmo partindo de uma capa inteira, extraia o personagem como PNG separado para posicioná-lo entre as duas camadas do texto. Se reaproveitar a capa como fundo, reenquadre e alinhe o recorte com ela ou use outra área da capa para evitar rosto duplicado.
 
-Pesquisar a cena e o estado narrativo que a tese pede (medo, derrota, luto), não só o personagem: um quadro famoso de outro momento pode enganar, e a thumbnail não sugere morte, dano ou derrota que a cena não mostra. Verificar se é o personagem correto e se a imagem comunica a emoção de verdade; não chamar uma expressão neutra de choro. Preferir originais com pelo menos 1800 px de altura quando o rosto ocupar grande parte da tela. Conferir resolução nativa: exportar em Full HD não cria detalhes que faltam na fonte. Buscar outra fonte quando o recorte depender de ampliar demais uma miniatura.
+Conserve cabelo, capuz, mãos e outros elementos importantes no recorte. Prefira originais com resolução suficiente para o tamanho do rosto na composição e verifique o alpha sobre um fundo contrastante. Use filme ou live-action só a pedido do criador. Importe a arte conferida no Content Lab e registre origem e direitos. Uma arte editorial recriada precisa ser identificada como tal.
 
-Separar o personagem em PNG com **alpha real**, sem pedaços de cenário, balões, títulos ou masthead da revista. Preservar cabeça, cabelo, touca, orelhas e mãos relevantes; não usar polígonos grosseiros atravessando a arte. Conferir sobre fundo contrastante. Quando autorizado pelo host e criador, ferramentas de recorte como BiRefNet/rembg podem ajudar; não instalar modelos por suposição. Se uma recriação for necessária e solicitada, usar ferramenta de imagem autorizada e registrar como arte editorial, sem apresentá-la como painel canônico. Fan art não implica licença do titular nem elimina direitos autorais.
+## Montar A e B no Content Lab
 
-Importar cada PNG no Content Lab assim que ficar pronto, registrar fonte e situação de direitos, abrir e conferir a mídia importada. O plugin fornece o Nox canônico; nunca redesenhá-lo.
+Use `thumbnails_generate` com `style: "kit"` e envie `variants` explicitamente. As duas usam `layout: "palavra"`, Anton e `texture: "nenhuma"`. Escreva o texto em `text`, usando `/` para quebrar em até duas linhas. Ajuste `textY`, tamanho e espaçamento em `textStyle`, e o recorte em `subject: {x,y,width,height}`, com medidas relativas a 1280×720. Preserve o rosto e mantenha até quatro palavras. Escolha as cores de acordo com o contraste e a arte. Omitir `border` e selo. Se o Nox contribuir para a ideia, use `humor`, `pose` e `characterPlacement` com o pacote canônico importado.
 
-## Camadas, de trás para a frente
+### A · Texto sólido na frente
 
-1. **Fundo limpo:** cor, luz ou textura discreta que separe o assunto. Não usar colagem de quadrinhos nem moldura como padrão; escolher opção suportada pelo catálogo.
-2. **Textura opcional:** meio-tom ou vinheta discreta só se não poluir ou reduzir leitura.
-3. **Palavra principal** sólida, grande e brilhante em Anton, atrás do recorte.
-4. **Personagem da obra**, grande e com halo preto. O rosto e a emoção precisam se ler no celular. Preservar a identidade e os elementos aprovados.
-5. **Contorno fino da palavra principal**, alinhado com o preenchimento, na mesma cor e com brilho, na frente do recorte. Conferir que parte suficiente da palavra sólida continua visível.
-6. **Palavra complementar opcional**, sólida em Anton, somente na frente. Sem borda pesada ou deformação arbitrária. Até quatro palavras somando os dois textos; complementar o título.
-7. **Sem moldura por padrão.** Só usar se o criador solicitar outra direção.
-8. **Nox canônico quando útil:** posição e escala subordinadas ao assunto e texto; pode ficar fora quando prejudicar o foco, conforme contrato e aprovação.
+Use `solidText: true`. A frase aparece inteira sobre a arte, com sombra discreta. Comece pelo terço inferior e ajuste para preservar os olhos e a expressão. Use `tone: "branco"` como ponto de partida e aumente a separação entre texto e arte quando necessário.
 
-As cores das palavras podem variar conforme o conceito. Não inserir assinatura, nome do canal ou selo por padrão. Fundo claro ou escuro conforme contraste e promessa. A capa de referência preferida do criador é a do vídeo do **KNULL** (palavra "FRAUDE"): palavra gigante em Anton, vermelha com brilho, atrás do protagonista; contorno fino branco da mesma palavra na frente; fundo escuro e desfocado, sem colagem de quadrinhos; protagonista colorido e nítido no centro, ocupando a altura; Nox pequeno no canto inferior, sem competir. Estudar proporção, recorte, contraste e leitura em miniatura, sem copiar a arte nem tratá-la como template obrigatório.
+- **Capa ou quadro inteiro:** ponha a mesma mídia em `mediaId` e `backgroundMediaId`, use `background: "cena"` e retire a camada de recorte da área visível com `subject: {x: -1280, y: 0, width: 100, height: 100}`. Use `backgroundEffects` com `blur: 0` para manter a arte nítida.
+- **PNG recortado:** ponha o PNG em `mediaId`, deixe `subject` dentro do quadro e escolha um fundo limpo ou uma arte de apoio com `backgroundMediaId`. O texto continua na frente.
 
-## Receita do Content Lab
+Base para uma capa inteira, substituindo o ID, o texto e a cor pelo conteúdo da produção:
 
-Usar **`thumbnails_generate`**, `style: "kit"`, `layout: "palavra"`. O Content Lab fornece o fundo, as camadas, as fontes e o contorno; o plugin define a direção e os parâmetros. Não escrever TSX específico do projeto nem alterar o app para cada thumbnail. Consultar `motion_kit` para o contrato atual. As medidas de estilo usam uma tela de referência 1280×720 e são escaladas pelo app; o longo é exportado em 1920×1080, com prévia de 320 px. No Short, somente A,9:16; adaptar o enquadramento e o texto para o vertical.
+```json
+{
+  "label": "A",
+  "layout": "palavra",
+  "text": "A CONTA/CHEGOU",
+  "solidText": true,
+  "tone": "branco",
+  "textY": 0.72,
+  "textStyle": {"size": 165, "letterSpacing": 2},
+  "mediaId": "<id-da-capa>",
+  "backgroundMediaId": "<id-da-capa>",
+  "background": "cena",
+  "focus": "50% 42%",
+  "zoom": 1,
+  "backgroundEffects": {"blur": 0, "brightness": 0.82, "saturation": 1.1, "vignette": 0.7},
+  "subject": {"x": -1280, "y": 0, "width": 100, "height": 100},
+  "texture": "nenhuma",
+  "baseNeon": {"color": "#53FFA0", "intensity": 0.77, "height": 0.045, "curve": 0.76}
+}
+```
 
-Direção de configuração: conferir `motion_kit` e a versão do aplicativo. Na implementação auditada do Content Lab, `background: "preto"` ou `"branco"` e `texture: "nenhuma"` são opções suportadas; omitir `border` na variante completa nova, ou desmarcar **Borda colorida** na interface. A implementação de `ThumbnailBorder` não desenha borda sem largura; não inventar flags. A configuração de uma variante deve preservar a outra e receitas aprovadas. Para deixar o Nox fora do layout palavra, omitir `humor` e `pose` em uma variante explicitamente enviada; não usar a geração automática sem variantes como garantia de ausência. Se o catálogo/versão instalada divergir, conferir o resultado e registrar a lacuna. A partir da implementação no app em 279c336, `characterPlacement: {x,y,height}` no layout palavra controla posição e altura em frações da tela. Confirmar no catálogo da versão instalada; se não houver suporte, usar controles existentes, sem inventar props. Confirmar sempre no arquivo gerado.
+### B · Personagem entre o preenchimento e o contorno
 
-Completar cada variante com `label`, `mediaId` do PNG transparente, `text`, `tone`, `textY`, `humor`, `pose`, `side`, `focus` e `zoom`. O pacote do Nox precisa estar importado no projeto (`character_import`). Quando necessário:
+Use `solidText: false` e `outline: "branco"`. O kit desenha o preenchimento luminoso atrás do PNG e o contorno fino da mesma frase na frente. Encaixe o personagem no texto e preserve área visível do preenchimento em cada palavra. O contorno em cima da silhueta mantém a leitura. Posicione a frase sem riscar os olhos. O personagem fica grande e nítido sobre um fundo que sustente o contraste.
 
-- `subject: {x,y,width,height}` posiciona e dimensiona somente o recorte; ajustar para dar espaço à palavra e preservar os rostos. As medidas são relativas à tela 1280×720.
-- `textStyle: {size,letterSpacing}` ajusta Anton sem trocar a fonte.
-- `foregroundText: {text,x,y,width,size,letterSpacing,stretch,tone}` cria a palavra complementar frontal. Referência de escala para um longo: `{"text":"AMIGO","x":330,"y":500,"width":560,"size":165,"letterSpacing":1.65,"stretch":1.15,"tone":"verde"}`. Ajustar à imagem e à leitura; não impor essa posição a todos os vídeos.
-- `backgroundMediaId` só quando o criador escolher outro fundo; o catálogo `quadrinhos` dispensa importar um arquivo.
+Base para PNG sobre fundo escuro, adaptando escala, cor e posição à arte:
 
-O app salva a receita em `creative.packaging.thumbnailVariants`. Sem `variants`, `thumbnails_generate` reutiliza os parâmetros salvos. Para revisar somente B, enviar só B: o app preserva A e os demais metadados. Na interface, os mesmos controles ficam em **Título e thumbnail → Ajustar composição da thumbnail**. Não editar `project.json` diretamente.
+```json
+{
+  "label": "B",
+  "layout": "palavra",
+  "text": "SEM GUERRAS",
+  "solidText": false,
+  "outline": "branco",
+  "tone": "verde",
+  "textY": 0.24,
+  "textStyle": {"size": 215, "letterSpacing": 2},
+  "mediaId": "<id-do-png-recortado>",
+  "background": "preto",
+  "focus": "50% 0%",
+  "zoom": 1.7,
+  "subject": {"x": 280, "y": 40, "width": 720, "height": 720},
+  "texture": "nenhuma",
+  "baseNeon": {"color": "#53FFA0", "intensity": 0.77, "height": 0.045, "curve": 0.76}
+}
+```
 
-## Conferência e entrega
+### LED inferior nas duas
 
-Abrir a imagem inteira e a prévia de 320 px. Conferir o personagem e a emoção, qualidade do recorte e alpha, rosto e touca íntegros, palavra legível com preenchimento suficiente, fundo limpo, textura discreta se usada, ausência de moldura por padrão e Nox sem competir com o foco. Conferir cores e espessura no arquivo real; ajustar e gerar novamente se necessário.
+Inclua `baseNeon` em A e B. Escolha `color` em hexadecimal a partir do personagem, dos poderes ou da atmosfera da obra. Use o verde do exemplo para uma leitura de energia verde como a do Destino. Parta de `intensity: 0.77`, `height: 0.045` e `curve: 0.76`. A base fica claramente brilhante, sobe pouco e desaparece rápido em transparência. O ponto mais alto fica no centro e diminui para os lados, com curvatura sutil. O kit dá textura fina à própria faixa. Ajuste a intensidade conforme a arte sem ampliar a área iluminada se a base só precisar de mais brilho.
 
-Ler de volta a receita e os vínculos A/B gravados. Atualizar o kit com `deliverable_build`; não declarar aprovação humana sem o ok do criador. Publicação é manual.
+## Conferir e salvar
 
-## Referências de estilo aprovadas pelo criador (dez/2026)
+No longo, renderize A e B. Para Short, envie só A e componha para 9:16. Em revisão de uma variante, envie só a variante que mudou. Omitir a lista inteira reutiliza receitas salvas, por isso, ao aplicar este padrão a uma produção existente, envie os parâmetros atualizados explicitamente. Se a versão do Content Lab não aceitar um campo, confira `motion_kit` e informe a lacuna.
 
-Canais estudados: **Bart Geek** (@bartgeek) e **Aranha humana** (@LiwAranha). O que aproveitar:
-
-- Uma única palavra grande, branca, em Anton, ocupando a largura. Tom `branco` é válido e forte; neon colorido não é obrigatório.
-- Personagem em **arte 2D de quadrinho ou desenho**, colorido, grande, na frente do texto ou ocupando o quadro todo. **Nunca render 3D, modelo de jogo ou PNG de galeria** (o criador recusou o Destino 3D).
-- Fundo na cor do personagem ou capa de HQ em cena cheia, sem cinza e sem preto vazio.
-- **Sem meio-tom** na thumbnail (`texture: "nenhuma"`), salvo pedido do criador.
-- Personagem **centralizado** quando sozinho; o rosto nunca coberto pelo texto.
-- Capa de HQ inteira como arte: usar a capa como **fundo** (`background: "cena"` e `backgroundMediaId`), com `backgroundEffects` leves (sem blur) e a palavra do `text` desenhada por cima, **uma vez só**. Como `subject` é obrigatório no layout `palavra`, mandar o recorte para fora do quadro (`subject: {x: -1280, y: 0, width: 100, height: 100}`) e `solidText: true`. Nunca repetir a mesma palavra em `text` e em `foregroundText`: a de trás aparece como contorno fantasma sobre o rosto. Conferir a imagem grande, não só a prévia de 320 px.
-- Balões pequenos e inclinados com uma dúvida perto do rosto (estilo Aranha humana) são opcionais; checar se o kit atual suporta antes de prometer.
+Abra os PNGs em `output/thumbnails/` e as prévias de 320 px de `output/previas/`. Verifique se rosto e texto se leem de relance, se o preenchimento em B ainda aparece, se o contorno está alinhado e se o LED fica na base. Leia de volta os vínculos A/B e `creative.packaging.thumbnailVariants`. As versões renderizadas e vinculadas aparecem na aba **Título e thumbnail**.

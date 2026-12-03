@@ -16,7 +16,7 @@ ROOT = re.compile(r"(VD|SH)_\d{4,}\Z")
 WORD = re.compile(r"\S+")
 ANGLES = {"CONTRADICTION", "COMPARISON", "CONSEQUENCE", "REVELATION",
           "QUESTION", "TRANSFORMATION"}
-LAYOUTS = {"SPLIT", "FOCAL_LEFT", "FOCAL_RIGHT", "CENTER_FOCUS", "DIAGONAL"}
+LAYOUTS = {"A": "SOLID_FRONT", "B": "LAYERED_OUTLINE"}
 STATUS = {"APPROVED", "PENDING", "REJECTED"}
 
 
@@ -70,8 +70,10 @@ def validate(data: dict) -> dict:
                     "focus", "contrast_plan", "nox", "assets_used", "rationale"}
         if not isinstance(variant, dict) or set(variant) != required:
             raise ValueError(f"Variant {name} fields invalid")
-        if variant["angle"] not in ANGLES or variant["layout"] not in LAYOUTS:
-            raise ValueError("Unknown editorial angle/layout")
+        if variant["angle"] not in ANGLES:
+            raise ValueError("Unknown editorial angle")
+        if variant["layout"] != LAYOUTS[name]:
+            raise ValueError(f"Variant {name} requires layout {LAYOUTS[name]}")
         for key in ("visual_metaphor", "focus", "contrast_plan", "rationale"):
             _required_text(variant[key], f"{name}.{key}")
         text = variant["on_image_text"]
@@ -105,13 +107,10 @@ def validate(data: dict) -> dict:
             elif assets["nox"]["source"] != "assets/brand/nox/Nox.png":
                 issues.append({"code": "NOX_SOURCE_NOT_CANONICAL", "variant": name,
                                "detail": "Use assets/brand/nox/Nox.png"})
-        signatures[name] = (variant["angle"], variant["layout"],
-                            " ".join(variant["visual_metaphor"].casefold().split()))
-    if len(labels) == 2 and (signatures["A"] == signatures["B"] or (
-            variants["A"]["angle"] == variants["B"]["angle"]
-            and variants["A"]["layout"] == variants["B"]["layout"])):
+        signatures[name] = (variant["angle"], " ".join(variant["visual_metaphor"].casefold().split()))
+    if len(labels) == 2 and any(a == b for a, b in zip(signatures["A"], signatures["B"])):
         issues.append({"code": "AB_VARIANTS_TOO_SIMILAR", "variant": None,
-                       "detail": "Change editorial angle and layout, not only colors"})
+                       "detail": "Use different editorial angles and visual metaphors for A and B"})
     if not data["script_approved"]:
         issues.append({"code": "SCRIPT_NOT_APPROVED", "variant": None,
                        "detail": "Concepts must remain preliminary"})

@@ -20,7 +20,7 @@ Short (SH_): criar e revisar somente a variante A, vertical 9:16. Não criar B n
 ## Duas propostas A/B para vídeos longos
 
 1. Reduzir a tese a **uma pergunta/tensão visual** diretamente respondida no roteiro. Não acrescentar conflito, fato, resultado ou personagem inexistente apenas para gerar curiosidade.
-2. **A** usa um ângulo dominante, por exemplo contradição/comparação; **B** usa outro enquadramento narrativo, por exemplo consequência/revelação. Não chamar de teste A/B apenas duas cores ou dois recortes da mesma imagem. O revisor `scripts/validate_thumbnail_brief.py` exige `angle`, `visual_metaphor` e `layout` distintos em A e B.
+2. **A** usa texto sólido na frente da arte. **B** usa preenchimento brilhante atrás do personagem e contorno fino à frente. As duas levam um LED baixo na cor do conteúdo e cada uma explora um ângulo editorial próprio. No brief use `SOLID_FRONT` para A e `LAYERED_OUTLINE` para B.
 3. Aplicar o [modelo do canal](references/modelo-palavra.md): composição limpa, sem moldura nem colagem de quadrinhos como padrão, foco em expressão, ação ou evidência que se entende de relance; texto e Nox complementam sem competir. A cada pesquisa, descobrir referências pertinentes brasileiras e estrangeiras seguindo a janela e o piso da [pesquisa comparativa de longos](../diazverso-pesquisa/references/pautas-comparativas.md).
 4. Escolher artes de quadrinhos/desenhos com emoção clara; filme/live-action somente a pedido explícito do criador, conforme o [modelo](references/modelo-palavra.md). Texto **curto e forte**: uma palavra ou uma frase de até quatro palavras que zomba, provoca ou instiga ("FRAUDE", "VIROU PILHA"), grande na imagem. Não repete o título; cria contraste ou completa a promessa, e o vídeo cumpre o que ela diz. Usar Anton de `assets/brand/fonts/anton/` (SIL OFL) ou outra fonte licenciada.
 5. Usar o Nox canônico de `assets/brand/nox/Nox.png` e suas poses, quando acrescentar identidade ou comentário sem competir com assunto; não redesenhar. Preservar posição, escala e pose aprovadas ao revisar. Pose nova exige Character Lock e revisão real.
@@ -31,23 +31,7 @@ Short (SH_): criar e revisar somente a variante A, vertical 9:16. Não criar B n
 
 ## Gerar a imagem com o kit
 
-A composição final usa o kit; recorte ou transformação da arte pode exigir uma ferramenta de imagem autorizada. O kit de motion do Content Lab renderiza a thumbnail (`thumbnails_generate`, composição `KitThumb`); o Nox aparece se o pacote dele foi importado no projeto (`character_import`). Cada conceito vira:
-
-| Conceito | Campo de `thumbnails_generate` |
-| --- | --- |
-| Modelo do canal | `layout: "palavra"` |
-| Personagem da obra dentro da palavra (recorte PNG inteiro, alta resolução) | `mediaId` |
-| Fundo limpo | `background: "preto"` ou `"branco"`, conforme catálogo vigente; evitar `quadrinhos` por padrão |
-| Fundo claro (branco com leve tom da cor e meio-tom suave) | `background: "branco"` |
-| Contorno da frente | na cor da palavra (padrão); `outline: "branco"` só a pedido |
-| Palavra ou frase (até 2 linhas com `/`) | `text` |
-| Cor da palavra (o fundo escuro contrasta sozinho) | `tone`: `vermelho`, `amarelo`, `branco`, `azul`, `verde` |
-| Textura e moldura | `texture: "nenhuma"` como ponto de partida; omitir `border` em variante nova completa ou desmarcar Borda colorida na interface; conferir resultado |
-| Emoção (Nox) e canto | `pose` (`rindo`, `facepalm`…) com `humor`, e `side` |
-| Enquadramento do personagem | `focus` e `zoom` conforme a pose e a leitura no celular; pode mostrar mais corpo |
-| Altura da palavra | `textY` (0,5 = meio); subir para 0,26–0,36 quando o Nox ficar no lado do começo da palavra |
-
-Pelo Content Lab, `thumbnails_generate` recebe as variantes A e B com esses campos; fora do modelo continuam `layout: "centro"`, `background`, `mediaIdB` (VS) e `badge`. As duas também ficam em `output/thumbnails/` do projeto. Ele grava as variantes na embalagem e devolve versões de 320 px em `output/previas/`. Para palavra complementar frontal, enquadramento e revisão de uma única variante, usar `foregroundText`, `subject` e a receita salva conforme o [modelo](references/modelo-palavra.md), sem TSX adicional. **Abrir a imagem inteira e as versões de celular** e responder: o recorte está íntegro, com separação suficiente do fundo e rosto/ação reconhecíveis? O texto se lê, sem o Nox por cima? O contorno da frente está fino, na cor da palavra e legível sobre o personagem? O fundo é limpo, com contraste e sem competir com o assunto? O que a imagem diz complementa o título? Ajustar e gerar de novo até passar.
+Use as [receitas completas de A e B](references/modelo-palavra.md) em `thumbnails_generate` com `style: "kit"`. Escolha capa inteira ou PNG pelo enquadramento. Em B, um recorte separado é necessário para montar texto, personagem e contorno em camadas. Abra as artes e as prévias de celular e confirme que as duas versões ficaram vinculadas na aba **Título e thumbnail**.
 
 ## Contrato e validador offline
 
