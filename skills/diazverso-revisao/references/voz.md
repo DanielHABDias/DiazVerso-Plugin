@@ -35,3 +35,7 @@ Não escrever primeira pessoa de experiência ("quando eu joguei", "na minha pri
 - **Fonte na fala:** nenhuma menção a sinopse, resenha, "segundo", "as fontes divergem", "até onde a HQ mostra" ou "eu li". A narração conta o fato direto; a prova fica em `script.sources` e nas notas de direção.
 - **Texto de IA:** "não é X, é Y", frase-fecho que repete, aforismo solene, tríade por reflexo, pergunta retórica vazia (lista completa em [escrever o roteiro](../../diazverso-roteiro/references/escrita.md#texto-que-não-soa-como-ia)).
 - **Humor de tiozão:** trocadilho e jogo de palavras forçado. Piada boa é seca, específica e curta, no máximo uma por capítulo, nunca em cena grave ([humor](../../diazverso-roteiro/references/escrita.md#humor)).
+- **Palavra que o criador não usa:** regionalismo ou gíria que ele não fala ("pender pra", "pendeu") sai. Escrever do jeito que ele fala no dia a dia, em português comum.
+- **Nome de filme na fala:** usar o nome pelo qual o criador o chama, e não a tradução oficial quando ele prefere outra. Para o filme dos Russo: "Vingadores Doomsday".
+- **Brincadeira falada de propósito:** quando o criador pronuncia um nome errado de brincadeira (ex.: "Kevin Fight" para Kevin Feige), escrever como ele fala e pedir na direção um meme curto na tela (imagem de luta de karatê que pula e some), sem explicar a piada.
+- **Logo do filme:** ao citar o filme, mostrar logo, banner ou trecho do trailer por um instante.
