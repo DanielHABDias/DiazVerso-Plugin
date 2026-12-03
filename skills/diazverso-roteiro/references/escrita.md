@@ -119,3 +119,16 @@ Quando há filme, série ou jogo relevante em cartaz, abrir o vídeo com essa li
 ## Direção visual com várias mídias
 
 Em personagem que existe em quadrinhos, animação e cinema, usar os três: capas e painéis sob a narração, trechos de animação como respiros ou provas curtas e trailers oficiais como material promocional. Trechos de vídeo são **candidatos até importar, abrir e escutar**; preferir dublagem em português do Brasil e, sem ela, áudio original com caixinhas traduzidas. Cenas do kit ajudam o ritmo (`revelacao` na abertura, `lanterna` na descoberta, `comparacao` entre as versões do personagem).
+
+## Fontes fora da fala
+
+A narração conta o fato como quem conhece a obra. **Nunca** citar o caminho da informação: nada de "segundo as resenhas", "pela sinopse da Panini", "as fontes divergem", "até onde a HQ mostra", "eu li". O público não precisa saber se a pessoa leu a edição inteira ou conferiu em resenha. A prova mora em `script.sources` e nas notas de `direction` (com "conferir na edição" para fonte única), nunca na voz. O fato de fonte única só vai para a fala depois de o criador conferi-lo ou aceitá-lo; sem isso, trocar por uma frase que a fonte sustente com segurança.
+
+## Humor
+
+O humor do canal é seco, específico e curto, de gente que vive na internet. Referência de método: princípios de joke-engineering (jwynia, MIT): detalhe específico em vez de genérico, setup enxuto, punchline não explicado e voz própria.
+
+- Trocadilho, jogo de palavras e piada de "tiozão" ("CNPJ", "dono da mangueira", "amigo secreto da firma") não funcionam. Evitar.
+- Funciona: comparação do cotidiano exata e curta ("como emprestar carregador"), observação irônica de uma situação ("a única propaganda que ninguém conseguiu pular"), exagero seco ("a discussão fica pra segunda-feira"), referência de internet que a plateia reconhece.
+- No máximo uma por capítulo, só onde nasce do assunto, nunca em cena grave (vítimas, crianças, repressão) e sem explicar depois.
+- Se a piada precisa de explicação ou soa "bordão de palestra", cortar.
