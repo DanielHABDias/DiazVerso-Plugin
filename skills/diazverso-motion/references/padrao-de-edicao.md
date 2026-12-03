@@ -7,8 +7,8 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 - **Primeira imagem:** assunto reconhecível, ação/expressão ou prova que confirma a promessa, em alta resolução; enquadrar para o foco, não ampliar miniatura de baixa resolução.
 - **Primeiros 5 s:** entregar informação visual relevante e orientar o olhar; alternar planos, texto ou manter a imagem conforme a ideia. Não impor número de cortes, flash ou som por corte.
 - **Primeiros 30 s:** entregar prova e promessa cedo; contadores e listas só quando correspondem à estrutura real.
-- Legenda palavra a palavra em todo o gancho.
-- **Som da abertura:** a trilha começa na primeira nota, no quadro 0, e a narração com a legenda entra em 0,5 s, com a trilha já no volume de fundo ([abertura da trilha](../../diazverso-decupagem/references/musica.md#abertura)).
+- Legenda palavra a palavra no gancho, até a palavra de impacto escrita aparecer na tela.
+- **Som da abertura:** a trilha começa na primeira nota, no quadro 0, e a narração com a legenda entra em 0,5 s, com a trilha já no volume de fundo ([abertura da trilha](../../diazverso-decupagem/references/musica.md#abertura); música mais alta nos primeiros 0,5 s e descida gradual depois).
 - **Prévia dos primeiros 30 s com narração e som:** promessa visível cedo, primeira prova legível, holds suficientes para a leitura e a cena seguinte sem queda de energia. Se falhar, corrigir só os beats afetados.
 
 ## Ritmo e variedade (vídeo inteiro)
@@ -29,7 +29,7 @@ O nível que o canal exige em todo vídeo, longo (16:9) ou Short (9:16). Os núm
 ## Vídeos da obra
 
 - `inicio` no segundo exato do plano: trailer começa com logos e corta rápido. Antes de escolher, montar uma folha de contato do trailer (um quadro a cada 2 s) e conferir o quadro no `inicio` escolhido; plano mais curto que o beat não serve.
-- **Trechos com o áudio da obra:** 2 ou 3 por vídeo longo, 1 por Short, em fala marcante ou piada da obra que reforça o argumento. A duração acompanha a fala ou a ação. Entram pelo campo `pausas` do plano (a narração para) e `evidencia` com `som: true`, com a obra numa caixinha no canto. A trilha fica quase muda por baixo (`music.pausa` ≈ 0,08). Conferir a fala exata do trecho com Whisper antes e no render. Não usar trecho com canção licenciada (risco de Content ID).
+- **Trechos com o áudio da obra:** 2 ou 3 por vídeo longo, 1 por Short, em fala marcante ou piada da obra que reforça o argumento. A duração acompanha a fala ou a ação. Entram pelo campo `pausas` do plano (a narração para) e `evidencia` com `som: true`, com a obra numa caixinha no canto. A trilha fica quase muda por baixo (`music.pausa` ≈ 0,08). O áudio da obra entra e sai em fade, seguindo [Fades de som](../../diazverso-decupagem/references/musica.md#fades-de-som). Conferir a fala exata do trecho com Whisper antes e no render. Não usar trecho com canção licenciada (risco de Content ID).
 - Esses intervalos obedecem à [regra de cena / som original](../../diazverso/SKILL.md#regras-inegociáveis): conferir que o asset é vídeo real da obra, a ação se move e o áudio pertence à cena. Fotos, painéis, slideshow e zoom/parallax com música/SFX não atendem, mesmo exportados como MP4. HQs/imagens ficam sob a narração; vídeos de apoio sob a voz ficam mudos. Na revisão, assistir e escutar cada intervalo, conferindo também a volta da narração e a identificação de adaptação/continuidade.
 
 ## Som

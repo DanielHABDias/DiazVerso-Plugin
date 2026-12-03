@@ -26,9 +26,10 @@ Tom por função: mistério crescente pede clima próprio, não jazz leve; bruta
 
 ## Abertura
 
-- A trilha começa na primeira nota da faixa, no quadro 0, em primeiro plano e sozinha com a imagem de abertura já em movimento.
-- A narração e a legenda entram em 0,5 s (`pausas` com `em: 0` e `duracao: 0.5`). A trilha chega ao volume de fundo na entrada da narração, descendo em cerca de 0,2 s antes dela, e segue sem interrupção.
-- Se o começo da faixa for suave demais para ficar em primeiro plano, aplicar ganho só no arquivo da trilha entre 0 e 0,3 s, voltando ao ganho normal em 0,5 s. Conferir o áudio do arquivo exportado nesse trecho.
+- A trilha começa na primeira nota da faixa, no quadro 0, bem mais alta que no resto do vídeo e sozinha com a imagem de abertura já em movimento.
+- A narração e a legenda entram em 0,5 s (`pausas` com `em: 0` e `duracao: 0.5`). Quando a narração começa, a trilha desce de forma gradual até o volume de fundo, numa rampa de cerca de 1,5 s (`music.rampa`), sem degrau.
+- Se o começo da faixa for suave demais para ficar em primeiro plano, aplicar ganho no arquivo da trilha de 0 a 0,5 s, voltando ao ganho normal ao fim da rampa. Conferir o áudio do arquivo exportado nesse trecho.
+- A legenda da abertura termina quando a palavra de impacto escrita (como o texto de um beat de título) aparece na tela: `legenda: false` nesse beat e nos seguintes que já mostram o texto.
 
 ## Troca de faixas
 
@@ -39,6 +40,15 @@ Esta é a única regra de troca de faixas do plugin.
 - O fade cruzado cai na entrada do capítulo ou do bloco em que a função emocional muda, nunca no meio de uma frase nem durante um trecho com o áudio da obra.
 - Montar a faixa que entra a partir do primeiro som real dela e medir o arquivo final: duração, ausência de silêncio na emenda e nível das duas faixas.
 - Cada faixa usada recebe crédito na descrição.
+
+## Fades de som
+
+Esta é a única regra de fades de som do plugin. Toda mudança de volume é gradual, em curva suave: a trilha sobe e desce, o áudio original entra e sai, e nada muda de uma vez.
+
+- **Áudio original de uma cena** (`evidencia` com `som: true` dentro de uma `pausa` da narração): entra em fade-in e sai em fade-out de cerca de 0,6 s cada. O fade-in começa cerca de 0,25 s antes de a narração acabar e o fade-out termina cerca de 0,15 s depois de a narração voltar, então a voz ainda está no início do fade-in e já retornou no fim do fade-out.
+- **Montagem no plano:** o beat do clipe começa 0,25 s antes da pausa e termina 0,15 s depois dela. A pausa da narração não muda. Os beats vizinhos encurtam o mesmo tanto e o campo `inicio` do clipe recua 0,25 s, mantendo a fala do clipe no mesmo ponto. Os beats seguem contíguos e a duração total não muda.
+- **Trilha nas pausas:** desce até o volume de pausa e volta em fade ao redor das bordas da pausa, junto com o fade do clipe.
+- **Trilha antes da faixa começar:** antes de usar uma faixa, passar o detector de fala (`whisper-vad-speech-segments`) e começar depois de vocais ou vozes que ela tenha.
 
 ## Uso
 
