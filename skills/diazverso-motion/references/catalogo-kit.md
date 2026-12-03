@@ -3,7 +3,7 @@
 
 # Catálogo do kit de motion (Content Lab)
 
-Lista completa de cenas, fundos e sons do kit de motion que o Content Lab entrega ao Diazverso. A fonte da verdade é o próprio kit: `motion_kit` (catálogo e regras) e `kit_docs` (prévias). Quando este arquivo e o catálogo divergirem, vale o catálogo. Contagem: 65 cenas, 10 fundos, 42 sons. Orientação editorial de quando usar cada cena está em [cenas narrativas](cenas-narrativas.md) e [montagens e transições 2D](montagens-2d.md).
+Lista completa de cenas, fundos e sons do kit de motion que o Content Lab entrega ao Diazverso. A fonte da verdade é o próprio kit: `motion_kit` (catálogo e regras) e `kit_docs` (prévias). Quando este arquivo e o catálogo divergirem, vale o catálogo. Contagem: 65 cenas, 10 fundos, 37 sons. Orientação editorial de quando usar cada cena está em [cenas narrativas](cenas-narrativas.md) e [montagens e transições 2D](montagens-2d.md).
 
 ## Cenas
 
@@ -166,14 +166,9 @@ Nomes válidos em `beat.sfx[].name`. Origem como registrada em brand-docs.js: CC
 - **`whoosh-longo-sintetico`**. Quando: Passagem longa sintetizada (~1,2 s) para transição de câmera, outro timbre além do whoosh-lento.. Origem: Original (procedural).
 - **`whoosh-curto-sintetico`**. Quando: Passagem curta sintetizada (~0,28 s) para corte seco, outro timbre além do whoosh.. Origem: Original (procedural).
 - **`impacto-grave-eco`**. Quando: Impacto de cinema com eco longo (~2,4 s) na revelação ou virada máxima. Sintetizado; no máximo 1 a cada 1–2 min.. Origem: Original (procedural).
-- **`queda-grave`**. Quando: Reação de desânimo, voz grave descendente (~1,25 s), em piada de decepção. Meme: no máximo 1 a cada 1–2 min.. Origem: Original (procedural).
-- **`erro-duplo`**. Quando: Dois bipes de erro de sistema (~0,62 s) para “errado”, “não é bem assim”. Outro timbre além do error.. Origem: Original (procedural).
 - **`arranhao-disco`**. Quando: Arranhão de disco que para (~1,1 s): interrupção, “pera aí”, mudança brusca de assunto.. Origem: Original (procedural).
-- **`trombone-triste`**. Quando: Wah-wah descendente (~2,45 s) para fracasso cômico. Meme: no máximo 1 a cada 1–2 min.. Origem: Original (procedural).
-- **`buzina-tripla`**. Quando: Buzina de ar em três toques (~1,85 s) para comemoração exagerada. Meme: no máximo 1 a cada 1–2 min.. Origem: Original (procedural).
 - **`boing-elastico`**. Quando: Mola de desenho (~0,95 s): pulo, quique, objeto ou personagem que salta.. Origem: Original (procedural).
 - **`grilos`**. Quando: Silêncio constrangedor (~2,5 s, estéreo), depois de piada sem graça ou pergunta sem resposta.. Origem: Original (procedural).
-- **`fanfarra-curta`**. Quando: Tá-dá curto (~1,45 s) para revelação, conquista ou apresentação.. Origem: Original (procedural).
 - **`bip-censura`**. Quando: Bip de 1 kHz (0,8 s) cobrindo palavrão ou spoiler; corte o comprimento conforme a palavra.. Origem: Original (procedural).
 - **`clang-metal`**. Quando: Pancada metálica (~1,8 s): espada, armadura, objeto de metal ou golpe seco de efeito.. Origem: Original (procedural).
 - **`registradora`**. Quando: Caixa registradora (~1,25 s) para dinheiro, bilheteria, orçamento ou lucro.. Origem: Original (procedural).

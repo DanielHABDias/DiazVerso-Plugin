@@ -73,14 +73,9 @@ Consultar histórico Git e catálogo do Content Lab para identificar versão, ar
 Recriações originais por síntese procedural (sem amostras de terceiros) dos timbres mais reconhecíveis de edição, memes e jogos. Estão no kit do Content Lab e em `assets/sfx/motion/`; a escuta está pendente. Regerar com `python3 scripts/gerar-sons-famosos.py --force` no repositório do Content Lab. Os de humor seguem a regra dos memes: no máximo um a cada 1–2 minutos, um por Short.
 
 - `impacto-grave-eco` (~2,40 s): revelação ou virada máxima, com eco longo; não em cortes comuns nem sob fala contínua (a cauda cobre a voz).
-- `queda-grave` (~1,25 s): decepção cômica, “bruh”, depois da fala; não em tema sério nem sobre a voz.
-- `erro-duplo` (~0,62 s): “errado”, “não é bem assim”, alternativa ao `error`; não para erro dramático (usar `glitch` ou `stinger-suspense`).
 - `arranhao-disco` (~1,10 s): interrupção, “pera aí”, virada brusca de assunto; não em transição suave nem com a trilha seguindo (a trilha deve parar junto).
-- `trombone-triste` (~2,45 s): fracasso cômico, plano que deu errado; não em perda real, morte ou tema sensível.
-- `buzina-tripla` (~1,85 s): comemoração exagerada, ironia de “vitória”; não junto de outro som alto nem perto da fala.
 - `boing-elastico` (~0,95 s): pulo, quique, algo que salta na tela; não em impacto pesado.
 - `grilos` (~2,50 s, estéreo): silêncio constrangedor depois de piada ou pergunta sem resposta; não com trilha alta por cima (abaixar a trilha).
-- `fanfarra-curta` (~1,45 s): revelação, conquista, “apresentando”; não em revelação sombria (usar `stinger-suspense`).
 - `bip-censura` (0,80 s, 1 kHz constante): cobrir palavrão ou spoiler, cortado no tamanho da palavra; não como efeito de transição.
 - `clang-metal` (~1,80 s): espada, armadura, objeto de metal, golpe seco; não em golpe de soco (usar `impact`).
 - `registradora` (~1,25 s): dinheiro, bilheteria, orçamento, lucro; não em número que não seja valor em dinheiro (usar `tick` + `ding`).
