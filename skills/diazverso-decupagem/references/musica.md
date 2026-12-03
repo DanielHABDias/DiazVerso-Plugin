@@ -24,9 +24,25 @@ Mapear clima por trecho (descoberta, tensão, impacto, humor, respiro); buscar f
 
 Tom por função: mistério crescente pede clima próprio, não jazz leve; brutalidade vem de textura e graves; esperança depois de uma crise pede emoção contida. Só trocar de faixa quando a função emocional muda, e lembrar que o silêncio antes do payoff pode valer mais que uma troca.
 
+## Abertura
+
+- A trilha começa na primeira nota da faixa, no quadro 0, em primeiro plano e sozinha com a imagem de abertura já em movimento.
+- A narração e a legenda entram em 0,5 s (`pausas` com `em: 0` e `duracao: 0.5`). A trilha chega ao volume de fundo na entrada da narração, descendo em cerca de 0,2 s antes dela, e segue sem interrupção.
+- Se o começo da faixa for suave demais para ficar em primeiro plano, aplicar ganho só no arquivo da trilha entre 0 e 0,3 s, voltando ao ganho normal em 0,5 s. Conferir o áudio do arquivo exportado nesse trecho.
+
+## Troca de faixas
+
+Esta é a única regra de troca de faixas do plugin.
+
+- Uma trilha contínua é um único arquivo montado antes do plano (`media_import_files` com `role: "music"`), porque o plano aceita uma faixa por vez.
+- A faixa que sai e a que entra se sobrepõem: o fade-out de uma acontece junto com o fade-in da outra, em fade cruzado de potência constante (`acrossfade` com curva `qsin`), de cerca de 6 s, sem silêncio entre elas.
+- O fade cruzado cai na entrada do capítulo ou do bloco em que a função emocional muda, nunca no meio de uma frase nem durante um trecho com o áudio da obra.
+- Montar a faixa que entra a partir do primeiro som real dela e medir o arquivo final: duração, ausência de silêncio na emenda e nível das duas faixas.
+- Cada faixa usada recebe crédito na descrição.
+
 ## Uso
 
-- Uma faixa pode cobrir o vídeo inteiro em trechos (`music.trechos` no Content Lab): um trecho forte da própria faixa no gancho, a troca de trecho só onde a trilha está quase muda (um trecho com o áudio da obra) e o final natural da faixa sobre a tela final. Trocar de faixa, quando houver, também só nesses pontos ou entre blocos, nunca no meio de uma frase.
+- Uma faixa pode cobrir o vídeo inteiro em trechos (`music.trechos` no Content Lab): um trecho forte da própria faixa no gancho, a troca de trecho só onde a trilha está quase muda (um trecho com o áudio da obra) e o final natural da faixa sobre a tela final. Trocar de faixa segue [Troca de faixas](#troca-de-faixas).
 - Medir a faixa antes de planejar: muitas terminam em silêncio antes do fim do arquivo. Nos longos, a trilha toca até o último quadro e sai em fade de ~4 s; o Short termina até 1,00 s depois da última fala (ver [Shorts](../../diazverso-shorts/SKILL.md)).
 - A trilha abaixa sob a voz (o kit faz isso pelos tempos das palavras), mas continua audível: cerca de 15–20 dB abaixo da voz (`music.volume` ≈ 0,8, `music.duck` ≈ 0,55). Fica constante durante toda a narração, sem subir nos respiros entre frases; só volta ao volume cheio depois da última fala (tela final). Silêncio de até 0,3 s antes de uma revelação, quando ajudar.
 - **Mix preferido do criador (referência única de nível):** voz bem presente, com ganho de **+4 dB**, e trilha em **−11 dB** no mixer, com ducking moderado (limiar 0,045, razão 2, ataque 45 ms, liberação 400 ms). Foi o mix aprovado no VD_0007: cerca de −17 LUFS integrado e pico perto de −4,6 dBTP. Ajustar pelo ganho do mixer, sem regravar `narration.wav` nem renormalizar voz já tratada. Os valores são ponto de partida confirmado por escuta; medir a prévia e o render, e conferir em `kit_docs` como `music.volume` e `music.duck` se traduzem em dB.
