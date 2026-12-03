@@ -132,3 +132,11 @@ O humor do canal é seco, específico e curto, de gente que vive na internet. Re
 - Funciona: comparação do cotidiano exata e curta ("como emprestar carregador"), observação irônica de uma situação ("a única propaganda que ninguém conseguiu pular"), exagero seco ("a discussão fica pra segunda-feira"), referência de internet que a plateia reconhece.
 - No máximo uma por capítulo, só onde nasce do assunto, nunca em cena grave (vítimas, crianças, repressão) e sem explicar depois.
 - Se a piada precisa de explicação ou soa "bordão de palestra", cortar.
+
+## Duração das cenas com áudio original
+
+Não existe regra de segundos. Quando a cena tem algo que vale (um discurso do vilão numa tela, uma fala marcante, uma ação clara), ela corre inteira e corta quando esse momento acaba. O que se evita é prolongar trecho sem ação, sem diálogo e sem imagem forte, e cena só com áudio sobre tela parada. A direção descreve o que mostrar e onde cortar, não uma duração.
+
+## Conferir fato é trabalho da IA
+
+Antes de pedir ao criador que confira, pesquisar em fontes abertas (resenha de edição, matéria de veículo grande, página oficial, lista de episódios) e registrar em `script.sources` o que ficou confirmado, o que é fonte única e o que não foi achado. Só o que continuar sem fonte vai para a lista de "conferir na edição". Teoria de fã só entra na fala dita como teoria e sem imagem que a afirme.
