@@ -43,3 +43,15 @@ O app salva a receita em `creative.packaging.thumbnailVariants`. Sem `variants`,
 Abrir a imagem inteira e a prévia de 320 px. Conferir o personagem e a emoção, qualidade do recorte e alpha, rosto e touca íntegros, palavra legível com preenchimento suficiente, fundo limpo, textura discreta se usada, ausência de moldura por padrão e Nox sem competir com o foco. Conferir cores e espessura no arquivo real; ajustar e gerar novamente se necessário.
 
 Ler de volta a receita e os vínculos A/B gravados. Atualizar o kit com `deliverable_build`; não declarar aprovação humana sem o ok do criador. Publicação é manual.
+
+## Referências de estilo aprovadas pelo criador (dez/2026)
+
+Canais estudados: **Bart Geek** (@bartgeek) e **Aranha humana** (@LiwAranha). O que aproveitar:
+
+- Uma única palavra grande, branca, em Anton, ocupando a largura. Tom `branco` é válido e forte; neon colorido não é obrigatório.
+- Personagem em **arte 2D de quadrinho ou desenho**, colorido, grande, na frente do texto ou ocupando o quadro todo. **Nunca render 3D, modelo de jogo ou PNG de galeria** (o criador recusou o Destino 3D).
+- Fundo na cor do personagem ou capa de HQ em cena cheia, sem cinza e sem preto vazio.
+- **Sem meio-tom** na thumbnail (`texture: "nenhuma"`), salvo pedido do criador.
+- Personagem **centralizado** quando sozinho; o rosto nunca coberto pelo texto.
+- Capa de HQ inteira como arte: usar a capa como `mediaId` em tela cheia (`subject` com largura 1280 e altura proporcional, recortando o logotipo da capa com `y` negativo) e a palavra em `foregroundText` na frente, porque o texto principal fica atrás da arte e some. Subir ou descer a capa até o rosto ficar livre acima do texto.
+- Balões pequenos e inclinados com uma dúvida perto do rosto (estilo Aranha humana) são opcionais; checar se o kit atual suporta antes de prometer.
