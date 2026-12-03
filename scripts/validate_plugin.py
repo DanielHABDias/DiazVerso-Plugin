@@ -57,7 +57,7 @@ def transparent_rgba(path:Path)->bool:
                 estimate=left+up-corner;a=abs(estimate-left);b=abs(estimate-up);c=abs(estimate-corner)
                 predict=left if a<=b and a<=c else up if b<=c else corner
             alpha=(raw[start+1+x*4+3]+predict)&255;current.append(alpha)
-            transparent|=alpha==0;opaque|=alpha==255
+            transparent|=alpha==0;opaque|=alpha>=254
         previous=current
     return transparent and opaque
 

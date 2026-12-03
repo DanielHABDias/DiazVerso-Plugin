@@ -8,17 +8,17 @@
       "kind": "mascot-reference",
       "path": "assets/brand/nox/Nox.png",
       "mime_type": "image/png",
-      "size_bytes": 415179,
+      "size_bytes": 1428228,
       "dimensions": {
-        "width": 1408,
-        "height": 768
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-      "source": "creator-provided Google Drive asset",
+      "git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
       "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CANONICAL_REFERENCE",
-      "notes": "Use unchanged as the baseline; review variants visually. Do not infer redistribution permission for third-party media."
+      "notes": "Pose neutra do pacote vigente, usada como referência para novas poses."
     },
     {
       "id": "brand.background.comic-page",
@@ -285,15 +285,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/explicando.png",
       "mime_type": "image/png",
-      "size_bytes": 1036852,
+      "size_bytes": 1450659,
       "dimensions": {
-        "width": 1025,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "0dcb24e5ac61a9e0b045c061c30cfea65640645a",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Uma mão aberta para o lado com a palma para cima. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "40fb7e3e1344131ab6baabcd4c5bb6d98f9ce039",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -303,15 +303,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/pensando.png",
       "mime_type": "image/png",
-      "size_bytes": 982123,
+      "size_bytes": 1374272,
       "dimensions": {
-        "width": 816,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "830e482a486173b3f161436ca7bbea7c513f728d",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Mão no queixo; olhos assimétricos de dúvida, um aberto e outro apertado. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "b47817f37f232c58a879249a2f550ea87f9200d7",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -321,15 +321,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/mao-na-cabeca.png",
       "mime_type": "image/png",
-      "size_bytes": 1022717,
+      "size_bytes": 1431006,
       "dimensions": {
-        "width": 856,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "0df51df67c45ddfabd7453640232bb8963520e1a",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Mão no alto do capuz, olhar constrangido com fendas neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "d4c2d743dfb2d56f6067dc7a7013c16c2a07320d",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -339,15 +339,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/high-five.png",
       "mime_type": "image/png",
-      "size_bytes": 1150940,
+      "size_bytes": 1103422,
       "dimensions": {
-        "width": 1044,
-        "height": 1400
+        "width": 1076,
+        "height": 1462
       },
       "alpha_supported": true,
-      "git_blob_sha1": "07193927de0b9983c95bd6adeac6ef9f25405dff",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Palma aberta para o público; olhos felizes em arcos neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "63e6f89b31eedd0e5a55d0f106f2de78f95ed4e9",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -357,15 +357,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/explicando-centro.png",
       "mime_type": "image/png",
-      "size_bytes": 1008074,
+      "size_bytes": 1444384,
       "dimensions": {
-        "width": 800,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "252d076b4d78d54c36f3439eb1523f2ffd2b5c02",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Duas mãos abertas ao centro em alturas diferentes; olhos ovais atentos neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "0f2d3a8bd75b9c157fd860bc222d2eecb4ce99e2",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -375,15 +375,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/ombros.png",
       "mime_type": "image/png",
-      "size_bytes": 1083381,
+      "size_bytes": 1473941,
       "dimensions": {
-        "width": 1006,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "e6fd41ad18fbb8b426074b4a7fb393dcfc142be4",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Palmas abertas para cima e ombros erguidos; olhos de tédio neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "9734fd768807d2ed4701e4f9ca574befb6980694",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -393,15 +393,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/joinha.png",
       "mime_type": "image/png",
-      "size_bytes": 1014710,
+      "size_bytes": 1467642,
       "dimensions": {
-        "width": 778,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "fe87070b44e8b7b0a85ee14fa3db084e9f28a4d2",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Polegar para cima, mão na cintura; piscada feliz neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "8055985140a3f40aa4f02a4b7e1132006d3930e8",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -411,15 +411,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/assustado.png",
       "mime_type": "image/png",
-      "size_bytes": 1111181,
+      "size_bytes": 1618364,
       "dimensions": {
-        "width": 883,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "85e5537207b3d441ab03923329ab193700d92512",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Mãos abertas perto do rosto, corpo recuando; olhos grandes de espanto neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "27bb7b5924de14a0ee4e8fe99f590a9fb5762b3e",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -429,15 +429,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/comemorando.png",
       "mime_type": "image/png",
-      "size_bytes": 1142602,
+      "size_bytes": 1544648,
       "dimensions": {
-        "width": 941,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "8cbb1e644d47b72e721b9cc510e3331ad4cd3352",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Dois punhos erguidos; olhos fechados de alegria em arcos neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "2c11863456cbc92504b916effd99fba3f6919072",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -447,15 +447,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/rindo.png",
       "mime_type": "image/png",
-      "size_bytes": 1009603,
+      "size_bytes": 1265485,
       "dimensions": {
-        "width": 829,
-        "height": 1400
+        "width": 966,
+        "height": 1629
       },
       "alpha_supported": true,
-      "git_blob_sha1": "38c7d0dacd4dfda83caefd15018bcf90e34a0c64",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Mãos na barriga, tronco para trás; olhos apertados de gargalhada neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "bc85f3617bdee366fdff52c001977aafda85cb47",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -465,15 +465,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/facepalm.png",
       "mime_type": "image/png",
-      "size_bytes": 915008,
+      "size_bytes": 1390743,
       "dimensions": {
-        "width": 791,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "36997019165ece511bfd3d32aecf828151956a08",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Mão cobrindo testa e um olho; olho visível caído e decepcionado, neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "e12d4e2568da09fee64f0bef4c862c21f851941e",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -483,15 +483,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/bracos-cruzados.png",
       "mime_type": "image/png",
-      "size_bytes": 913296,
+      "size_bytes": 1404127,
       "dimensions": {
-        "width": 788,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "550750ce2f08314b663f409e501d0c1996661703",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Braços cruzados no peito; olhos estreitos assimétricos e céticos neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "0d95da96e02473c66a90e2a12aa9014f1a9319ef",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -501,15 +501,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/acenando.png",
       "mime_type": "image/png",
-      "size_bytes": 1116065,
+      "size_bytes": 1452824,
       "dimensions": {
-        "width": 943,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "be4269b40e19ecff74d100c9bb98b1a80177a3b4",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Mão erguida acenando; olhos em pequenos arcos simpáticos neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "a4e8f76e7e19909f54e159bafa58ad822c64b963",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -519,15 +519,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/apontando.png",
       "mime_type": "image/png",
-      "size_bytes": 1156197,
+      "size_bytes": 1432042,
       "dimensions": {
-        "width": 1102,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "4a378b51298b6359b04a4c359041f33c06f6da19",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Indicador apontando para o lado; olhar estreito determinado neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "2c02eb441c7d330b19752241b7a027e886a75032",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -537,15 +537,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/apontando-b.png",
       "mime_type": "image/png",
-      "size_bytes": 995510,
+      "size_bytes": 1426826,
       "dimensions": {
-        "width": 777,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "8835efce7a3ef4f6bf170aed855e1a739dd84a87",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Indicador para o público; olhos cúmplices em arco e meia-lua neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "857e9431490b2f2cb526b69e4e772837d2139659",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -555,15 +555,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/arminha.png",
       "mime_type": "image/png",
-      "size_bytes": 975251,
+      "size_bytes": 1430830,
       "dimensions": {
-        "width": 800,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "ab0cfb33fbe8f69c770c3c51ec9e168f777fd3ba",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Arminha de dedos, mão na cintura; piscada marota neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "6c39e52fe5dfc878b09722f4d26debbf41b24d2b",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -573,15 +573,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/maos-na-cintura.png",
       "mime_type": "image/png",
-      "size_bytes": 990967,
+      "size_bytes": 1432659,
       "dimensions": {
-        "width": 777,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "9de8853cefe889d79a054eec4a6debc3d36c12b5",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Duas mãos na cintura; olhos em meias-luas confiantes neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "0d3cef64742360c778fb9b5a6bb433e99c00c7b8",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -591,15 +591,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/cochichando.png",
       "mime_type": "image/png",
-      "size_bytes": 1030957,
+      "size_bytes": 1419227,
       "dimensions": {
-        "width": 869,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "c6245880c576ccd706d4d2b5dc7c0054a1da9826",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Mão em concha ao lado do rosto, corpo inclinado; piscada cúmplice neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "dd3486523811896bf1cfa824b22d140d251cd286",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -609,15 +609,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/pensando-b.png",
       "mime_type": "image/png",
-      "size_bytes": 931560,
+      "size_bytes": 1381581,
       "dimensions": {
-        "width": 803,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "7cd817d076293dd3b9c36e14cc3889bb8597b269",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Mão fechada apoiada no rosto inclinado; olhos contemplativos semicerrados neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "6fa8154813377fbfd201240e207c2fdb4ec28285",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -627,15 +627,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/explicando-b.png",
       "mime_type": "image/png",
-      "size_bytes": 1008881,
+      "size_bytes": 1451390,
       "dimensions": {
-        "width": 810,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "3b7bc9d39d6839b50b6eea18aeb0477e90026bfb",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Duas mãos medindo caixa invisível; olhos ovais inclinados de interesse neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "839ce10a327b9423855a44430459aa7da132273c",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -645,15 +645,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/parado.png",
       "mime_type": "image/png",
-      "size_bytes": 1043449,
+      "size_bytes": 1428228,
       "dimensions": {
-        "width": 837,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "f73fff801de4a7b42827b9052a6bcc44c0013299",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Braços relaxados; olhos neutros arredondados neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -663,15 +663,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/calma.png",
       "mime_type": "image/png",
-      "size_bytes": 1086399,
+      "size_bytes": 1470408,
       "dimensions": {
-        "width": 831,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "20c4a22b42f2134c6645651d0fcbf755c052dac2",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Palma à frente pedindo calma; olhos fechados em curvas serenas neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "f03fdaf3688732212549a96d3e4a9929639d5899",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -681,15 +681,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/triste.png",
       "mime_type": "image/png",
-      "size_bytes": 929710,
+      "size_bytes": 1369176,
       "dimensions": {
-        "width": 797,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "6b3b34fa4310f94e043287bc46b97eed0eb0f94d",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Mãos unidas baixas e ombros caídos; olhos tristes neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "651802aa037e349e2765695fb64542b8b090457d",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -699,15 +699,15 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/ideia.png",
       "mime_type": "image/png",
-      "size_bytes": 1078228,
+      "size_bytes": 1503240,
       "dimensions": {
-        "width": 835,
-        "height": 1400
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "320a5e97a91cbb1dcf57065238f6c0812da44ee5",
-      "source": "OpenAI image_gen.imagegen, referência única assets/brand/nox/Nox.png. Pose completa com olhos. Gesto: Indicador erguido; olhos abertos assimétricos de descoberta neon. Recorte rente e escala uniforme para 1400 px.",
-      "rights": "Uso comercial permitido pelos Terms of Use da OpenAI, seção Content / Ownership of content (https://openai.com/policies/terms-of-use/): o usuário mantém os direitos da referência e é titular do output perante a OpenAI, sujeito aos termos e direitos aplicáveis. Referência Nox fornecida e autorizada pelo criador para o Diazverso; derivado gerado por IA.",
+      "git_blob_sha1": "3e1760777b4f8d022f2ab0dda3e14275d4fbd1b4",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "GENERATED_POSE_REVIEW_PENDING",
       "notes": "Pose completa: corpo, gesto e olhos na mesma imagem. Inspeção visual pelo assistente; revisão final do criador pendente."
     },
@@ -815,20 +815,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/investigativo.png",
       "mime_type": "image/png",
-      "size_bytes": 1312234,
+      "size_bytes": 1134015,
       "dimensions": {
-        "width": 970,
-        "height": 1622
+        "width": 1023,
+        "height": 1538
       },
       "alpha_supported": true,
-      "git_blob_sha1": "b2afdd7df3cbf79ddb9ec600ba6c12959736bc26",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "f63304453d61abbdccae87b16076b6a36421225d",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -845,20 +845,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/cabeca-quente.png",
       "mime_type": "image/png",
-      "size_bytes": 1443666,
+      "size_bytes": 1608214,
       "dimensions": {
-        "width": 970,
-        "height": 1622
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "1dfaa265262defc1e8e7c38a4bd01b9050d4e6ae",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "d4e41a9e8c78ef4e7aff28b8f4be5088dd1272a5",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -875,20 +875,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/desconfiado.png",
       "mime_type": "image/png",
-      "size_bytes": 1133233,
+      "size_bytes": 1052389,
       "dimensions": {
         "width": 970,
         "height": 1622
       },
       "alpha_supported": true,
-      "git_blob_sha1": "95fb90f6095fab60c8caa130593dce5adb864e1b",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "026fe1abef4c497cf70418e6d1d6e618fc71ebc9",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -905,20 +905,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/analisando-provas.png",
       "mime_type": "image/png",
-      "size_bytes": 1237952,
+      "size_bytes": 1194128,
       "dimensions": {
-        "width": 970,
-        "height": 1622
+        "width": 1009,
+        "height": 1559
       },
       "alpha_supported": true,
-      "git_blob_sha1": "0556c84f661581da79b81695b339e84bc08b3cea",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "309a8b9a3892c8c2eb86cbaa07af0a1c199d4c6a",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -935,20 +935,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/chocado-silencio.png",
       "mime_type": "image/png",
-      "size_bytes": 1201415,
+      "size_bytes": 1137082,
       "dimensions": {
         "width": 969,
-        "height": 1623
+        "height": 1622
       },
       "alpha_supported": true,
-      "git_blob_sha1": "290e612f30da3afcd9c835aad2d085e3a92dedf1",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "b1f3c0453425c78e5c705eea78189e91815c0cd2",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -965,20 +965,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/julgando.png",
       "mime_type": "image/png",
-      "size_bytes": 1247549,
+      "size_bytes": 1491873,
       "dimensions": {
-        "width": 970,
-        "height": 1622
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "8144ea29d67d39cc85e4ce990c3538b7e40c11e9",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "e69fce22230d64ba578bceba09a83b00ad2211ae",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -995,20 +995,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/emocionado.png",
       "mime_type": "image/png",
-      "size_bytes": 1223448,
+      "size_bytes": 1111503,
       "dimensions": {
         "width": 970,
         "height": 1622
       },
       "alpha_supported": true,
-      "git_blob_sha1": "e184bf863fefed83b6afbaee14b73a4f94a651fb",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "350a93dcaac3d39a6b0c8fcdac23ce0696b7913e",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -1025,20 +1025,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/esgotado.png",
       "mime_type": "image/png",
-      "size_bytes": 1145303,
+      "size_bytes": 1369289,
       "dimensions": {
-        "width": 970,
-        "height": 1622
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "d522995fc2001c6b75c10bed5e133c820fb82056",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "241a66f7ef9242da90a80831644bee87e015bfc9",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -1055,20 +1055,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/detetive-chapeu.png",
       "mime_type": "image/png",
-      "size_bytes": 1240766,
+      "size_bytes": 1179127,
       "dimensions": {
         "width": 1036,
-        "height": 1518
+        "height": 1519
       },
       "alpha_supported": true,
-      "git_blob_sha1": "c1c23a99fe360c3232be4e7d60b7960d9010e91c",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "16069d38f09a5cdcf0b9450771eb366afccfcf10",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -1085,20 +1085,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/detetive-pista.png",
       "mime_type": "image/png",
-      "size_bytes": 1337330,
+      "size_bytes": 1236374,
       "dimensions": {
         "width": 970,
         "height": 1622
       },
       "alpha_supported": true,
-      "git_blob_sha1": "1a795dccb9efa050a18cccf5de785f1de1b5ca89",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "270acb1f7b3f58e6f5abcb14b44367993e4f9a66",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -1115,20 +1115,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/contando-historia.png",
       "mime_type": "image/png",
-      "size_bytes": 1235355,
+      "size_bytes": 1491904,
       "dimensions": {
-        "width": 1036,
-        "height": 1518
+        "width": 1024,
+        "height": 1536
       },
       "alpha_supported": true,
-      "git_blob_sha1": "6c46243e1834cb131910d506e9057c405bccffdc",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "56860eb54737dfc75bb434017af615a81a39d061",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,
@@ -1145,20 +1145,20 @@
       "kind": "mascot-pose",
       "path": "assets/brand/nox/poses/segurando-emocao.png",
       "mime_type": "image/png",
-      "size_bytes": 1356393,
+      "size_bytes": 1208890,
       "dimensions": {
-        "width": 970,
+        "width": 969,
         "height": 1622
       },
       "alpha_supported": true,
-      "git_blob_sha1": "e703f22c9797b608bd76a03ad586b6d140a865fc",
-      "source": "OpenAI image_gen; identity-preserve with canonical Nox.png and parado.png references",
-      "rights": "creator-authorized derivative of creator-provided Nox; generated using OpenAI image_gen",
+      "git_blob_sha1": "2aec45ec79b045b9eb4a9c52d7568e643ba5da41",
+      "source": "Pacote Nox atualizado pelo criador no Google Drive (NOX/Imagens)",
+      "rights": "creator-provided-for-Diazverso-plugin",
       "status": "APPROVED_CHARACTER_LOCK",
-      "notes": "Comparação visual lado a lado à mesma altura: capuz/corpo, roupa, olhos amarelos, paleta e traço preservados; sem boca/nariz. PNG com transparência real. Aprovação visual pelo agente, não reconhecimento automático de identidade.",
+      "notes": "Pose conferida visualmente ao lado da referência atual, na mesma altura.",
       "character_lock": {
-        "canonical_git_blob_sha1": "776d1b26983e6f9095178881c83b44f114a40336",
-        "reviewer": "Codex: comparação visual direta lado a lado à mesma altura; não é autenticação humana automática",
+        "canonical_git_blob_sha1": "b73784755e35136367801d6665099b17aa87803e",
+        "reviewer": "Codex, comparação visual com a pose neutra do pacote vigente",
         "checks": {
           "proportions": true,
           "silhouette": true,

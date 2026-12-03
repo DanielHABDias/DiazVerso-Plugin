@@ -5,7 +5,7 @@ description: "Use para pôr o Nox no vídeo ou na thumbnail, escolher poses do c
 
 # Nox
 
-**Fonte única:** `assets/brand/nox/Nox.png` (PNG 1408×768, integridade no `assets/manifest.json`). Nunca editar, substituir nem redesenhar. Pose nova não é automática. Acessórios pedidos pelo criador, como chapéu sobre o capuz e óculos transparentes, são permitidos sem trocar o traje, esconder os olhos ou descaracterizar o Nox.
+**Fonte única:** `assets/brand/nox/Nox.png` (PNG 1024×1536, integridade no `assets/manifest.json`). Preservar a imagem de referência aprovada. Pose nova não é automática. Acessórios pedidos pelo criador, como chapéu sobre o capuz e óculos transparentes, são permitidos sem trocar o traje, esconder os olhos ou descaracterizar o Nox.
 
 ## Na edição
 

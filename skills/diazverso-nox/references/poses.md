@@ -23,9 +23,9 @@ assets/brand/nox/poses/
 - **Figura:** o Nox **inteiro**, do capuz às botas, recortado rente, com os pés junto à base da imagem, admitindo apenas margem transparente mínima. Ele entra subindo pela borda de baixo com o corpo inteiro.
 - **Tamanho:** preferencialmente entre 1200 e 1800 px de altura (o validador aceita de 600 a 2400).
 - **Traço:** o mesmo do `Nox.png`, com as mesmas proporções e cores:
-  - capuz preto com ponta;
+  - capuz roxo com ponta;
   - rosto escuro, só com os olhos amarelos neon brilhantes na expressão da pose, com halo dourado dentro do capuz;
-  - sobretudo, punhos dourados e emblema;
+  - sobretudo roxo, punhos dourados e emblema triangular;
   - luvas e botas;
   - contorno de tinta e o deslocamento vermelho/azul nas bordas.
 - **Proibido:**
