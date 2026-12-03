@@ -38,9 +38,9 @@ No cliente com interface de plugins, adicione o marketplace pelo link https://gi
 
 No ChatGPT com importação de workspace, um administrador usa Plugins → Adicionar → Importar marketplace, informa o mesmo repositório e deixa o caminho vazio. A disponibilidade desse fluxo depende da conta/cliente; colar um link na conversa não instala automaticamente.
 
-Referências oficiais: [empacotamento e marketplaces](https://developers.openai.com/plugins/build/plugins) · [importação GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github). O onboarding confere as capacidades presentes. No Codex e no ChatGPT, as instruções valem quando o Diazverso é acionado; no Claude Code, o gancho de início de sessão as carrega sempre.
+Referências oficiais: [empacotamento e marketplaces](https://developers.openai.com/plugins/build/plugins) · [importação GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github). O onboarding confere as capacidades presentes. No Codex e no ChatGPT, a skill de entrada orienta o trabalho quando acionada. No Claude Code, o gancho de sessão aponta para ela e o agente `diazverso-producao` a carrega ao receber uma delegação.
 
-Para uso obrigatório no repositório aberto no Codex, `AGENTS.md` contém o ponto de entrada. Em outro workspace, a política desse workspace precisa acionar o Diazverso. O plugin não controla cache interno, raciocínio oculto ou métricas que o host não exponha.
+Na pasta de produção, configure uma instrução persistente no `AGENTS.md` (Codex) ou `CLAUDE.md` (Claude Code) para acionar a skill de entrada, consultar o projeto no Content Lab e ler a rota da ação. Mantenha o estado da produção no Content Lab. Em edição do plugin, siga a [manutenção](skills/diazverso-manutencao/SKILL.md) até a sincronização das versões.
 
 `scripts/validate_plugin.py` confere estrutura, referências, assets, sintaxe e mapa. `scripts/build_plugin.py --output /caminho/fora/do/repositorio/diazverso.zip` gera o pacote. Essas ferramentas de manutenção não integram o ZIP instalado.
 

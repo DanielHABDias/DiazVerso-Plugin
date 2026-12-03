@@ -24,6 +24,8 @@ Prévia dos primeiros 30 s com narração e som. Conferir promessa visível cedo
 
 Por cena, conferir entrada, pico, hold e saída: um foco por beat, legibilidade em tela de celular, legenda e área segura, continuidade de olhar e de cor entre cenas, mídia que prova o que é dito e direitos ([padrão visual](../diazverso-core/references/padrao-visual.md), [montagens 2D](../diazverso-motion/references/montagens-2d.md)). Movimento e efeito sem função são achado; plano estável é válido.
 
+No Content Lab, obtenha `motion_plan_get` e use os tempos reais de `narration_transcript`. Para cada beat, registre **tempo, trecho da fala, função e o que aparece**. Em cenas de prova, abra a mídia e confira obra, personagem e momento citados. Se a cena servir de ambientação, opinião ou transição, registre o que ela faz naquele ponto. Se trocar a cena por outra genérica não mudar a compreensão, procure uma imagem mais pertinente ou simplifique. Corrija o beat no app, leia o plano salvo e abra uma prévia dele e das passagens vizinhas. `motion_plan_auto` é ponto de partida.
+
 ## Passe 3: áudio e sincronia
 
 Por som, conferir a janela do SFX dentro do movimento, a voz sobre a trilha, o silêncio como decisão registrada, o áudio original da obra quando é evidência e o término do Short (até 1,00 s depois da última fala) ([som](../diazverso-motion/references/som.md), [música](../diazverso-decupagem/references/musica.md)). Medir loudness e pico do render; sincronia só vale com o MP4 ouvido.

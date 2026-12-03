@@ -1,11 +1,11 @@
 ---
 name: diazverso-decupagem
-description: "Use para decupar um roteiro aprovado em beats de motion (fala, evidência da obra, cena do kit, som), escolher as mídias e revisar o vídeo renderizado: frames, áudio, ritmo, direitos e correções."
+description: "Use para decupar um roteiro aprovado em beats de motion (fala, evidência da obra, cena do kit, som) e definir a mídia, o som e a função narrativa de cada cena antes da montagem."
 ---
 
-# Decupagem e revisão
+# Decupagem
 
-A montagem é a composição de motion do kit (`../diazverso-motion/SKILL.md`); pelo Content Lab, é `motion_plan_auto` seguido de ajustes com `motion_plan_set`. Esta skill cuida do que vem antes e depois: decidir o que cada beat mostra e revisar o resultado.
+A montagem é a composição de motion do kit (`../diazverso-motion/SKILL.md`); pelo Content Lab, é `motion_plan_auto` seguido de ajustes com `motion_plan_set`. Esta skill decide o que cada beat mostra. A conferência das prévias e do MP4 fica em [revisão de edição](../diazverso-revisao-edicao/SKILL.md).
 
 ## Decupar
 
@@ -22,14 +22,6 @@ A montagem é a composição de motion do kit (`../diazverso-motion/SKILL.md`); 
 7. Para cada mídia da obra, registrar o tipo (`filme`, `desenho`, `serie`, `jogo`, `hq`) na importação (`obra`) ou no beat. Mídia de filme, desenho ou série sai **sempre espelhada** em qualquer cena do kit (jogo e HQ não) e, na `evidencia`, com filtro de TV forte. Cena da obra **crua em tela cheia** (sem cena do kit em volta) leva a **moldura**: marca d'água do canal e caixinha com o nome da obra (`moldura: { obra, subtitulo }`). Detalhes em [motion](../diazverso-motion/SKILL.md).
 8. Caixinhas de CTA (inscrição, Instagram, like, sininho, produto/curso na descrição, comenta) entram como lembretes discretos ao longo do vídeo, espaçadas e fora de rostos, legendas e falas importantes ([motion](../diazverso-motion/SKILL.md)).
 
-
-## Revisar
-
-1. Antes do render: prévias de frames (`motion_preview` no Content Lab), conferidas beat a beat.
-2. Na retomada solicitada pelo criador após o render: frames e áudio reais, com os utilitários de [QA e correções](references/qa.md). Um achado por vez; enviar o novo render à fila e encerrar o turno. Revisar o mesmo achado quando o criador voltar, conforme a [regra de render](../diazverso/SKILL.md#regras-inegociáveis).
-3. Vertical: `../diazverso-shorts/SKILL.md`.
-4. Conferir que a mídia de filme, desenho ou série está espelhada, com TV forte e moldura quando for cena crua; texto e logos legíveis (não espelhados).
-5. Assistir e escutar cada intervalo de áudio original do começo ao fim: vídeo real em movimento, som da obra audível, narrador ausente e retorno sincronizado. Reprovar imagem/painel com trilha no lugar de cena original, mesmo que o arquivo seja MP4; registrar a correção antes de concluir o QA.
 
 ## Som
 

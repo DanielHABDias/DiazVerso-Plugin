@@ -25,7 +25,7 @@ def require(ok:bool,message:str)->None:
 
 def resource_files(root:Path=ROOT)->list[Path]:
     files=[root/'plugin.json',root/'THIRD_PARTY_NOTICES.md',root/'.claude-plugin/plugin.json',root/'.claude-plugin/marketplace.json']
-    for name in ('skills','assets','schemas','templates','hooks'):
+    for name in ('skills','assets','schemas','templates','hooks','agents'):
         files.extend(p for p in (root/name).rglob('*') if p.is_file()
                      and not any(part in SKIP for part in p.relative_to(root).parts))
     return sorted(set(files))
@@ -82,7 +82,7 @@ def validate()->dict:
     cmarket=json.loads((ROOT/'.claude-plugin/marketplace.json').read_text())
     require(cmarket['name']=='diazverso' and [e['name'] for e in cmarket['plugins']]==['diazverso'] and cmarket['plugins'][0]['source']=='./','Invalid Claude marketplace')
     hook=json.loads((ROOT/'hooks/hooks.json').read_text())['hooks']['SessionStart'][0]['hooks'][0]['command']
-    require('skills/diazverso/SKILL.md' in hook and (ROOT/'skills/diazverso/SKILL.md').is_file(),'SessionStart hook must inject the entry skill')
+    require('skills/diazverso/SKILL.md' in hook and (ROOT/'skills/diazverso/SKILL.md').is_file(),'SessionStart must point to the entry skill')
     files=resource_files()+[ROOT/'README.md',ROOT/'AGENTS.md'];skill_count=0;python_count=0;js_count=0
     for file in files:
         rel=file.relative_to(ROOT).as_posix()

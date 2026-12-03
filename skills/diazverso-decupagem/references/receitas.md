@@ -14,7 +14,7 @@ Mapas de bloco → cenas do kit de motion (`../../diazverso-motion/SKILL.md`) pa
 | Contraponto | 6:00–8:00 | Limite da tese | `comparacao` com as duas leituras | 2 imagens em oposição |
 | Payoff | final − 1:30 | Compreensão ou aplicação | `lista` da aplicação → `frase` com a síntese sobre a imagem mais forte | A imagem mais forte, guardada para aqui |
 | CTA | última fala | Comentário e inscrição | `aparte` provocando → `cta` com `titulo: "DIAZVERSO"` e caixinhas | — |
-| Tela final | 15–20 s depois da fala | Elementos finais do YouTube | `telafinal` com dois vídeos do canal; só a trilha | 2 vídeos publicados do canal |
+| Tela final | 15–20 s depois da fala | Elementos finais do YouTube | `telafinal` para vídeos relacionados; tela de inscrição sem espaços de vídeo quando não houver relacionados; só a trilha | Indicações reais, se houver |
 
 Renovar curiosidade quando a narrativa pedir, por pergunta, dado ou contraste; Nox quando útil. Preservar os 2–3 trechos com áudio da obra em falas marcantes, conforme a regra principal.
 
