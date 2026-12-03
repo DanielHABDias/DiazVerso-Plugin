@@ -97,3 +97,25 @@ Antes de entregar o roteiro, conferir todos os blocos `scene`: existe um candida
 - O payoff responde exatamente o que o título e o gancho prometeram?
 - As CTAs e a despedida atendem à regra da skill principal, com outros vídeos reais indicados no longo e "falou" como última palavra narrada?
 - O texto soa conversado? Quando houver gravação/leitura real, conferir respiração, pausas e ênfase; sem áudio, registrar somente avaliação textual.
+
+## Texto que não soa como IA
+
+Checklist de revisão antes de aprovar o roteiro (baseada em padrões públicos de texto gerado, como os do projeto blader/humanizer, adaptados ao português falado). Cortar ou reescrever com o dado concreto:
+
+- **"Não é X, é Y"** e variações ("não só… mas também", "isso não significa X, significa Y"). Dizer a afirmação direto; manter o contraste só quando X é algo que o público realmente acha.
+- **Frase-fecho que repete o parágrafo** ("e é isso que muda tudo", "isso diz muito sobre"). Se não acrescenta fato nem consequência, cortar.
+- **Aforismos solenes** ("o verdadeiro custo é…", "no fundo, a pergunta é…") e fragmentos em fila ("Sem exército. Sem aviso. Sem volta.").
+- **Tríades por reflexo.** Três itens só quando existirem três coisas; senão, dois ou um.
+- **Perguntas retóricas sem função**, travessões e negrito em toda parte, "Repara", "Pensa nisso" repetidos.
+- **Inflar o fato banal** como momento decisivo. Preferir o detalhe específico (edição, cena, número) ao adjetivo.
+- Ritmo desigual de propósito: frases curtas e longas misturadas, uma opinião marcada ("pra mim"), uma piada que nasce do assunto e some sem aviso. Nada de piada obrigatória por capítulo.
+
+Nenhum detector de IA dá garantia; o critério é naturalidade e clareza, lido em voz alta.
+
+## Ligar o vídeo ao lançamento em alta
+
+Quando há filme, série ou jogo relevante em cartaz, abrir o vídeo com essa ligação e voltar a ela no payoff, **sem afirmar adaptação que não existe**: dizer o que a fonte oficial afirma (elenco, direção, data, inspiração declarada) e tratar o resto como paralelo editorial do canal. Conferir cada fato do filme em fonte oficial ou veículo grande antes de falar e marcar "conferir" na direção quando for fonte única. Não usar rumor de fã, spoiler de rosto ou cameo não confirmado.
+
+## Direção visual com várias mídias
+
+Em personagem que existe em quadrinhos, animação e cinema, usar os três: capas e painéis sob a narração, trechos de animação como respiros ou provas curtas e trailers oficiais como material promocional. Trechos de vídeo são **candidatos até importar, abrir e escutar**; preferir dublagem em português do Brasil e, sem ela, áudio original com caixinhas traduzidas. Cenas do kit ajudam o ritmo (`revelacao` na abertura, `lanterna` na descoberta, `comparacao` entre as versões do personagem).
