@@ -53,5 +53,5 @@ Canais estudados: **Bart Geek** (@bartgeek) e **Aranha humana** (@LiwAranha). O 
 - Fundo na cor do personagem ou capa de HQ em cena cheia, sem cinza e sem preto vazio.
 - **Sem meio-tom** na thumbnail (`texture: "nenhuma"`), salvo pedido do criador.
 - Personagem **centralizado** quando sozinho; o rosto nunca coberto pelo texto.
-- Capa de HQ inteira como arte: usar a capa como `mediaId` em tela cheia (`subject` com largura 1280 e altura proporcional, recortando o logotipo da capa com `y` negativo) e a palavra em `foregroundText` na frente, porque o texto principal fica atrás da arte e some. Subir ou descer a capa até o rosto ficar livre acima do texto.
+- Capa de HQ inteira como arte: usar a capa como **fundo** (`background: "cena"` e `backgroundMediaId`), com `backgroundEffects` leves (sem blur) e a palavra do `text` desenhada por cima, **uma vez só**. Como `subject` é obrigatório no layout `palavra`, mandar o recorte para fora do quadro (`subject: {x: -1280, y: 0, width: 100, height: 100}`) e `solidText: true`. Nunca repetir a mesma palavra em `text` e em `foregroundText`: a de trás aparece como contorno fantasma sobre o rosto. Conferir a imagem grande, não só a prévia de 320 px.
 - Balões pequenos e inclinados com uma dúvida perto do rosto (estilo Aranha humana) são opcionais; checar se o kit atual suporta antes de prometer.
