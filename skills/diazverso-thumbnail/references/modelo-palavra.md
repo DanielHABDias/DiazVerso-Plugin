@@ -53,11 +53,11 @@ Se usar LED inferior, escolha a cor pelo personagem ou atmosfera, com arco sutil
 
 Caixas no canto inferior esquerdo: afirmação amarela com texto preto, meio-tom fino, borda preta, inclinação discreta e sombra dura; pergunta menor vermelha com texto branco, abaixo e deslocada. Anton, caixa-alta e frases curtas. Até dez palavras somando `text` e `question`, sem repetir o título. Preserve o rosto.
 
-`hqBoxes` ajusta `statement`, `question` e `dots`; cada caixa aceita `{x,y,width,size,rotate}` em 1280×720. No editor, caixas podem ser arrastadas. A composição deve continuar clara com Nox em qualquer canto, reposicionando caixas quando necessário.
+`hqBoxes` ajusta `statement`, `question` e `dots`; cada caixa aceita `{x,y,width,size,rotate}` em 1280×720. No editor, caixas podem ser arrastadas. Se o Nox estiver no canto inferior esquerdo, mantenha-o atrás das caixinhas na ordem de camadas (Z). Ajuste sua altura no quadro (Y) e sua escala para que a cabeça e, se a pose permitir, a mão apareçam acima da borda superior das caixas, sem cobrir o texto. As caixas ocultam o corpo na sobreposição; não coloque a mão numa camada à frente delas. Confira a posição final na prévia.
 
 ## Nox opcional nos três modelos
 
-Importe o pacote canônico antes de usar. Nox no **canto esquerdo ou direito**, olhando para dentro da cena, com espanto/reação pertinente. Mostre a cabeça e, no máximo, as mãos; o corpo fica abaixo do quadro. Use `humor: "surpreso"`, a pose canônica adequada (por exemplo `pose: "assustado"`) e `characterCorner: "esquerda"` ou `"direita"`. Espelhe quando necessário para olhar para a composição. Não redesenhe o personagem e não o acrescente automaticamente a uma peça aprovada.
+Importe o pacote canônico antes de usar. Nox no **canto esquerdo ou direito**, olhando para dentro da cena, com espanto/reação pertinente. Mostre a cabeça e, no máximo, as mãos, com o corpo oculto. Confira em tamanho de celular que a reação está legível: se o Nox ficar pequeno demais, aumente a escala e ajuste o recorte, sem competir com o foco. Use `humor: "surpreso"`, a pose canônica adequada (por exemplo `pose: "assustado"`) e `characterCorner: "esquerda"` ou `"direita"`. Espelhe quando necessário para olhar para a composição. Não redesenhe o personagem e não o acrescente automaticamente a uma peça aprovada.
 
 ## Editar, conferir e salvar
 
