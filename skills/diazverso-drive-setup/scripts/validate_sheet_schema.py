@@ -11,6 +11,12 @@ import argparse
 import json
 from pathlib import Path
 
+# STATUS permitidos em Produções. AGENDADO = o criador já agendou a publicação
+# no YouTube (PUBLICADO EM com data futura); o plugin só registra, nunca agenda.
+PRODUCTION_STATUSES = ["PLANEJADO", "PESQUISA", "ROTEIRO", "REVISÃO DE ROTEIRO",
+                       "ASSETS", "EDIÇÃO", "REVISÃO FINAL", "PRONTO", "AGENDADO",
+                       "PUBLICADO", "PAUSADO", "CANCELADO"]
+
 HEADERS = {
     "Produções": ["ID","TIPO","TEMA / CONTEXTO","STATUS","PRIORIDADE","TÍTULO A","TÍTULO B","THUMBNAIL A","THUMBNAIL B","ROTEIRO","VÍDEO RELACIONADO","PLANEJADO PARA","PUBLICADO EM","LINK YOUTUBE","REVISÃO","OBSERVAÇÕES","KIT PUBLICAÇÃO"],
     "Ideias": ["ID","TEMA","TESE / CONTEXTO","TÍTULO PROVISÓRIO","IDEIA DE THUMB","POR QUE VALE","PRIORIDADE","TIMING / CONTEXTO","ORIGEM","STATUS","PRODUÇÃO VINCULADA","OBSERVAÇÕES"],

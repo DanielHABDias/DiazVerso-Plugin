@@ -16,7 +16,7 @@ O Content Lab é o app local do criador que produz o vídeo inteiro. É uma ferr
 - thumbnail;
 - kit de entrega.
 
-O agente opera o app pelo MCP. Tudo o que o agente faz aparece no app, e o que o criador aprova no app o agente enxerga. O Content Lab nunca publica.
+O agente opera o app pelo MCP. Tudo o que o agente faz aparece no app, e o que o criador aprova no app o agente enxerga. O Content Lab nunca publica. O app atribui o ID de produção (`productionId`, em `project_list` e `project_get`): é único entre longos e Shorts e prevalece sobre qualquer numeração local. Usar esse ID em planilha, Drive, roteiro e thumbnails e nunca inventar outro; se faltar, usar o rótulo provisório e o criador confirma.
 
 ## 1. Conferir a conexão
 

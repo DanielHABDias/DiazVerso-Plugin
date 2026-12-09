@@ -16,7 +16,7 @@ Na primeira etapa que gravaria no Drive ou na planilha, conferir se as ferrament
 
 - O Content Lab guarda o trabalho (roteiro, títulos, thumbnail, render). Sem o Content Lab, os arquivos ficam numa pasta local que o criador escolher.
 - Cada etapa que gravaria no Drive fica anotada como `SINCRONIZAÇÃO PENDENTE` no checkpoint.
-- IDs `TF_`/`VD_`/`SH_` não são reservados sem a planilha. Usar o rótulo provisório `VD_????` e deixar o criador pôr o próximo número livre.
+- Sem a planilha, o plugin não reserva IDs. Se o projeto do Content Lab tem `productionId`, usá-lo em todos os nomes. Sem ele, usar o rótulo provisório `VD_????` (ou `SH_????`) e o criador confirma o número: o próximo da sequência única, o maior já usado em VD ou SH mais 1.
 
 ## Entregar no fim: o pacote de registro manual
 
@@ -28,7 +28,7 @@ Junto com o kit de publicação, entregar uma seção **Registro manual (Drive e
 2. **Linha da aba Produções** pronta para colar, na ordem exata das colunas:
    `ID | TIPO | TEMA / CONTEXTO | STATUS | PRIORIDADE | TÍTULO A | TÍTULO B | THUMBNAIL A | THUMBNAIL B | ROTEIRO | VÍDEO RELACIONADO | PLANEJADO PARA | PUBLICADO EM | LINK YOUTUBE | REVISÃO | OBSERVAÇÕES | KIT PUBLICAÇÃO`
    - Os links (thumbnails, roteiro) ficam como `[colar o link depois de subir]`.
-   - `PUBLICADO EM`, `LINK YOUTUBE` e `REVISÃO` ficam vazios: só o criador preenche, depois de aprovar e publicar.
+   - `PUBLICADO EM`, `LINK YOUTUBE` e `REVISÃO` ficam vazios: só o criador preenche. Se ele agendou a publicação no YouTube, registrar STATUS `AGENDADO` e `PUBLICADO EM` com a data futura (link opcional); quando a data chegar, STATUS `PUBLICADO` com o link real.
 3. **Linha da aba Ideias**, se a pauta veio de uma ideia nova, com `PRODUÇÃO VINCULADA` apontando para o ID da produção.
 4. **Checklist curto:** subir os arquivos, colar a linha, trocar os links pendentes, conferir o ID e apagar a ideia de origem se ela foi promovida.
 

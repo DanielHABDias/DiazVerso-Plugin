@@ -9,7 +9,7 @@ description: "Use para criar ou atualizar o Google Doc nativo formatado de rotei
 
 ## Pré-condições
 
-1. Consultar a linha da produção em `Produções`: ID estável `VD_####` ou `SH_####`, tipo LONGO/SHORT, tese/contexto e links atuais. Se a produção ainda não existir, **não criar silenciosamente** uma linha; ativar a etapa de promoção de ideia apropriada.
+1. Consultar a linha da produção em `Produções`: ID estável `VD_####` ou `SH_####` (o `productionId` do Content Lab; sequência única, nunca inventado), tipo LONGO/SHORT, tese/contexto e links atuais. Se a produção ainda não existir, **não criar silenciosamente** uma linha; ativar a etapa de promoção de ideia apropriada.
 2. Verificar conta conectada, permissões, raiz `Diazverso`, `Roteiros`, ID da planilha e aba real. **Nenhum ID de Drive/Sheets é universal**.
 3. Descobrir se a linha já tem roteiro ou há Doc com o ID na pasta. Se houver, **reutilizar/editar de forma controlada** após ler sua estrutura. Não duplicar por repetição.
 4. Carregar `templates/roteiro-longo-v1.json` ou `templates/roteiro-short-v1.json` a partir do pacote. Não depender da conta Google do autor para obter o template.

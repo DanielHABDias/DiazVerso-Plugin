@@ -1,23 +1,25 @@
 """upsert: pure, side-effect-free planner for one existing Produções row.
 
-Publication is exclusively manual by the channel creator. Any PUBLICADO data
-is post-publication recordkeeping, never a request or instruction to upload,
-schedule or post a video. No publishing integration is permitted.
+Publishing and scheduling are done exclusively by the channel creator on
+YouTube. The plugin never publishes or schedules; it only records what the
+creator reports: AGENDADO (PUBLICADO EM = future date, link optional) and
+PUBLICADO (non-future date + real link). No publishing integration is permitted.
 
 A Sheets-capable caller performs the authorized write, then re-reads the target
 by stable ID; this module neither connects to Google nor changes stored data.
 """
 from __future__ import annotations
 import re
+from datetime import date
 
 HEADERS = ["ID","TIPO","TEMA / CONTEXTO","STATUS","PRIORIDADE","TÍTULO A","TÍTULO B","THUMBNAIL A","THUMBNAIL B","ROTEIRO","VÍDEO RELACIONADO","PLANEJADO PARA","PUBLICADO EM","LINK YOUTUBE","REVISÃO","OBSERVAÇÕES","KIT PUBLICAÇÃO"]
 EDITABLE = {"TÍTULO A", "TÍTULO B", "THUMBNAIL A", "THUMBNAIL B",
             "ROTEIRO", "STATUS", "PUBLICADO EM", "LINK YOUTUBE", "REVISÃO",
             "KIT PUBLICAÇÃO"}
 VALID_IDS = re.compile(r"(?:VD|SH)_\d{4,}$")
-VALID_STATUSES = {"PLANEJADO","PESQUISA","ROTEIRO","REVISÃO DE ROTEIRO",
-                  "ASSETS","EDIÇÃO","REVISÃO FINAL","PRONTO","AGENDADO",
-                  "PUBLICADO","PAUSADO","CANCELADO"}
+from validate_sheet_schema import PRODUCTION_STATUSES
+
+VALID_STATUSES = set(PRODUCTION_STATUSES)
 DOC = re.compile(r"https://docs\.google\.com/document/d/[A-Za-z0-9_-]+(?:[/?#].*)?$")
 DRIVE_FILE = re.compile(r"https://drive\.google\.com/file/d/[A-Za-z0-9_-]+(?:[/?#].*)?$")
 YOUTUBE = re.compile(r"https://(?:www\.)?youtube\.com/(?:watch\?v=|shorts/)[A-Za-z0-9_-]{6,}(?:[&#?].*)?$|https://youtu\.be/[A-Za-z0-9_-]{6,}(?:[?&#].*)?$")
@@ -27,7 +29,8 @@ def plan_upsert(rows: list[list], production_id: str, patch: dict[str, str],
                 *, expected: dict[str, str] | None = None,
                 allow_replace: bool = False,
                 publication_verified: bool = False,
-                review_approved: bool = False) -> dict:
+                review_approved: bool = False,
+                today: date | None = None) -> dict:
     """Plan a cell-level update, never an insert or destructive overwrite.
 
     The caller must check this plan against a fresh spreadsheet read immediately
@@ -70,17 +73,25 @@ def plan_upsert(rows: list[list], production_id: str, patch: dict[str, str],
             raise ValueError("Revisão aprovada requer decisão realmente verificada")
     future = {**current, **patch}
     publication_fields = {"STATUS", "PUBLICADO EM", "LINK YOUTUBE"} & patch.keys()
-    if patch.get("PUBLICADO EM") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", patch["PUBLICADO EM"]):
-        raise ValueError("PUBLICADO EM deve ser data YYYY-MM-DD")
-    if patch.get("PUBLICADO EM"):
-        from datetime import date
-        date.fromisoformat(patch["PUBLICADO EM"])
-    if publication_fields and future["STATUS"] == "PUBLICADO":
-        if not publication_verified or not future["PUBLICADO EM"] or not YOUTUBE.fullmatch(future["LINK YOUTUBE"]):
-            raise ValueError("PUBLICADO requer confirmação real, data e link do vídeo")
+    published_on = future["PUBLICADO EM"]
+    if published_on:
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", published_on):
+            raise ValueError("PUBLICADO EM deve ser data YYYY-MM-DD")
+        on_date = date.fromisoformat(published_on)
+    is_future = bool(published_on) and on_date > (today or date.today())
+    if publication_fields and future["STATUS"] == "AGENDADO":
+        if not publication_verified or not published_on or not is_future:
+            raise ValueError("AGENDADO requer data futura (YYYY-MM-DD) em PUBLICADO EM e confirmação do criador")
+        if future["LINK YOUTUBE"] and not YOUTUBE.fullmatch(future["LINK YOUTUBE"]):
+            raise ValueError("Link YouTube inválido")
+    elif publication_fields and future["STATUS"] == "PUBLICADO":
+        if not publication_verified or not published_on or is_future or not YOUTUBE.fullmatch(future["LINK YOUTUBE"]):
+            raise ValueError("PUBLICADO requer confirmação real, data não futura e link do vídeo")
     elif ("LINK YOUTUBE" in patch and patch["LINK YOUTUBE"]) or ("PUBLICADO EM" in patch and patch["PUBLICADO EM"]):
         if not publication_verified:
             raise ValueError("Link/data de publicação requer confirmação real")
+        if is_future:
+            raise ValueError("Data futura em PUBLICADO EM só com STATUS = AGENDADO")
     updates = []
     for field, value in patch.items():
         old = current[field]

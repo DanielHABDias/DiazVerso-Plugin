@@ -45,12 +45,17 @@ def _origin(row: dict[str, str]) -> str | None:
 def plan_promotion(ideas_rows: list[list], production_rows: list[list],
                    idea_id: str, kind: str, *,
                    historical_production_ids: list[str],
+                   production_id: str | None = None,
                    doc_verified: bool = False) -> dict[str, Any]:
     """One phase at a time; destructive deletion NEVER occurs here.
 
     Output actions are advisory; only perform after authorization and fresh
     readback. For removal, first confirm production ID+origin+native Doc URL
     and that the production fields match the source idea.
+
+    `production_id` é o productionId atribuído pelo Content Lab e prevalece
+    sobre o alocador local; sem ele, o próximo número é o maior já usado em
+    qualquer prefixo VD/SH (linhas atuais + histórico) mais 1.
     """
     if not VALID_IDEA.fullmatch(idea_id):
         raise ValueError("ID de ideia inválido")
@@ -100,11 +105,19 @@ def plan_promotion(ideas_rows: list[list], production_rows: list[list],
         return {"status": "BLOCKED_MISSING_CONTENT", "writes_performed": False}
     prefix = "VD" if kind == "LONGO" else "SH"
     ids = {x["ID"] for x in productions} | set(historical_production_ids)
-    current = [int(x.split("_")[1]) for x in ids if x.split("_")[0] in {"VD", "SH"}]
-    number = max(current, default=0) + 1
-    if number > 9999:
-        return {"status": "BLOCKED_ID_SPACE", "writes_performed": False}
-    new_id = f"{prefix}_{number:04d}"
+    if production_id is not None:
+        if not isinstance(production_id, str) or not re.fullmatch(r"(?:VD|SH)_\d{4}", production_id) \
+                or not production_id.startswith(prefix + "_"):
+            raise ValueError("productionId do Content Lab inválido ou incompatível com o tipo")
+        if production_id in ids:
+            return {"status": "BLOCKED_ID_TAKEN", "id": production_id, "writes_performed": False}
+        new_id = production_id
+    else:
+        current = [int(x.split("_")[1]) for x in ids if x.split("_")[0] in {"VD", "SH"}]
+        number = max(current, default=0) + 1
+        if number > 9999:
+            return {"status": "BLOCKED_ID_SPACE", "writes_performed": False}
+        new_id = f"{prefix}_{number:04d}"
     record = {
         "ID": new_id, "TIPO": kind,
         "TEMA / CONTEXTO": f"{idea['TEMA']} — {idea['TESE / CONTEXTO']}",

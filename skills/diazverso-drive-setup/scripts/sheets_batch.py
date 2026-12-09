@@ -98,11 +98,12 @@ def reserve_insert(snapshot: dict, prefix: str, operation_id: str, fields: dict,
             return {**plan, "requests": []}
         row = plan["values"]
     else:
-        if set(fields) != {"idea_id"}:
-            raise ValueError("Promotion accepts only idea_id")
+        if not set(fields) <= {"idea_id", "production_id"} or "idea_id" not in fields:
+            raise ValueError("Promotion accepts only idea_id and the Content Lab production_id")
         plan = plan_promotion(sheets["Ideias"]["rows"], target["rows"], fields["idea_id"],
                               "LONGO" if prefix == "VD" else "SHORT",
-                              historical_production_ids=history)
+                              historical_production_ids=history,
+                              production_id=fields.get("production_id"))
         if plan["status"] != "CREATE_PRODUCTION":
             return {**plan, "requests": []}
         row = plan["row"]
@@ -118,11 +119,13 @@ def reserve_insert(snapshot: dict, prefix: str, operation_id: str, fields: dict,
                 for paste in ("PASTE_FORMAT", "PASTE_DATA_VALIDATION")]
     requests.append(cells(target["sheet_id"], row_index, row))
     config_next = max((i for i, r in enumerate(config["rows"]) if any(str(v).strip() for v in r)), default=0) + 1
+    # O contador é marca-d'água: um productionId do app menor que ele nunca o reduz.
+    high_water = max(int(new_id[3:]), int(counter[1]) if counter else 0)
     if counter:
-        requests.append(cells(config["sheet_id"], counter[0], [str(int(new_id[3:]))], 1))
+        requests.append(cells(config["sheet_id"], counter[0], [str(high_water)], 1))
     else:
         requests.append(cells(config["sheet_id"], config_next,
-                              [counter_key, str(int(new_id[3:])), "ID high-water; never decrement"]))
+                              [counter_key, str(high_water), "ID high-water; never decrement"]))
         config_next += 1
     if config_next >= config["grid_rows"]:
         raise ValueError("Config grid full; no partial write permitted")

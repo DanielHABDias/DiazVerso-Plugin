@@ -1,7 +1,9 @@
 """publication-kit: assemble a copy-ready kit for MANUAL publication by the creator.
 
 Uses only creator-approved input; never uploads, schedules, publishes, or
-pretends files were rendered or inspected. No Google API calls.
+pretends files were rendered or inspected. If the creator schedules the post on
+YouTube, the kit tells the caller to record AGENDADO (future date) via the Drive
+skill. No Google API calls.
 """
 from __future__ import annotations
 import argparse
@@ -170,6 +172,7 @@ def build_kit(data: dict) -> dict:
         "pinned_comment": data.get("pinned_comment", ""),
         "video_file": data["video_file"], "thumbnail_file": data["thumbnail_file"],
         "pending": pending, "posting_mode": "MANUAL_BY_CREATOR",
+        "after_posting": "Criador publica ou agenda no YouTube; registrar na planilha AGENDADO (PUBLICADO EM = data futura, link opcional) ou PUBLICADO (data não futura + link real), com confirmação dele",
         "publishing_performed": False, "writes_performed": False,
     }
 

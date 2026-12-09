@@ -24,12 +24,12 @@ Se as ferramentas Google não responderem, perguntar uma vez se o criador quer c
 Usar `scripts/sheets_batch.py` (`reserve_insert`) com:
 - snapshot completo e recém-lido, `spreadsheet_id`, `complete_fresh_read=true`;
 - `sheets.{Ideias,Produções,Config}` com `sheet_id`, `grid_rows` e `rows`, cabeçalho primeiro;
-- prefixo TF/VD/SH, `operation_id` estável e campos da intenção;
+- prefixo TF/VD/SH, `operation_id` estável e campos da intenção; na promoção, `production_id` com o `productionId` do Content Lab quando existir (prevalece sobre o alocador, que só o usa se estiver livre);
 - histórico completo de IDs emitidos no bootstrap, inclusive removidos/promovidos.
 
 **Exigir escritor único coordenado pelo host.** Não existe lock distribuído nem compare-and-swap do Sheets neste módulo. Sem coordenação, não executar a escrita.
 
-Conferir CURRENT_SPREADSHEET_ID contra o ID real. Preservar LAST_ID_TF e um contador único de produção (longos e Shorts, a mesma sequência) e OP_<operation_id> em Config. O batch reúne a linha, o contador e o ledger; enviá-lo pelo conector autorizado e reler os campos gravados.
+Conferir CURRENT_SPREADSHEET_ID contra o ID real. Preservar LAST_ID_TF e um contador único de produção (longos e Shorts, a mesma sequência; marca-d'água que nunca diminui, mesmo com ID vindo do app) e OP_<operation_id> em Config. O batch reúne a linha, o contador e o ledger; enviá-lo pelo conector autorizado e reler os campos gravados.
 
 Em resposta perdida ou timeout, reler e recalcular com a mesma operação. ALREADY_COMMITTED não exige escrita. REQUIRES_RECONCILIATION exige localizar a produção/origem antes de continuar. Mesmo operation_id com conteúdo diferente é conflito. Não reenviar batch em cache nem decrementar contadores.
 
@@ -49,7 +49,7 @@ Se houver falha, preservar a origem e retomar a fase encontrada. Não criar segu
 
 `scripts/upsert_production.py` (`plan_upsert`) gera mudanças por célula a partir de cabeçalhos, ID/TIPO, valores atuais e valores esperados. Reconsultar antes da escrita, atualizar somente campos indicados e reler o resultado. Conflito exige reconciliação; nenhuma substituição silenciosa.
 
-Links de roteiro e thumbnail devem identificar os arquivos reais, com MIME/pasta/conteúdo conferidos por ferramenta. Revisão APROVADO depende de decisão real do criador. PUBLICADO exige postagem manual confirmada, data válida e URL verificada; o plugin não publica, agenda ou ensina a postar.
+Links de roteiro e thumbnail devem identificar os arquivos reais, com MIME/pasta/conteúdo conferidos por ferramenta. Revisão APROVADO depende de decisão real do criador. AGENDADO registra o agendamento feito pelo criador no YouTube: data futura em `PUBLICADO EM`, confirmação dele e link opcional. PUBLICADO exige postagem confirmada, data não futura e URL verificada; ao chegar a data, AGENDADO vira PUBLICADO. O plugin nunca publica nem agenda e não ensina a postar.
 
 Para afiliados, `scripts/affiliate_selection.py` usa apenas a leitura atual da aba e evidências pertinentes. Não presumir validade de destinos ou condições comerciais.
 

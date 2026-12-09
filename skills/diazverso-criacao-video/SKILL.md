@@ -10,7 +10,7 @@ Com o Content Lab conectado, a produção corre por `../diazverso-contentlab/SKI
 ## Iniciar ou retomar
 
 1. Aplicar o protocolo de contexto e selecionar a próxima entrega observável. Não carregar todo o pipeline.
-2. Localizar produção e fontes atuais antes de criar algo: linha em Produções, Doc e artefatos vinculados. IDs TF_#### identificam ideias; VD_#### longos; SH_#### Shorts.
+2. Localizar produção e fontes atuais antes de criar algo: linha em Produções, Doc e artefatos vinculados. IDs TF_#### identificam ideias; `VD_####` longos e `SH_####` Shorts, numa sequência única (o número nunca se repete). Usar o `productionId` do projeto no Content Lab (`project_get`) e o mesmo ID na planilha, no Drive e nas thumbnails (`TH_0001_A`/`TH_0001_B` no longo, `TH_0001` no Short).
 3. Pedir apenas a decisão editorial ausente que impeça avançar. Reutilizar respostas, revisões e links ainda válidos.
 4. Conferir ferramentas e permissões necessárias. `scripts/capability_fallback.py` classifica limitações sem inventar integração, render ou persistência.
 5. Executar a skill da etapa. Corrigir falhas antes de considerar a entrega concluída e avançar nas ações autorizadas.
@@ -51,7 +51,7 @@ Antes de entregar como final, executar `scripts/approval_gate.py <revisao.json>`
 
 Sem acesso ao Drive e à planilha, o kit ganha a seção **Registro manual**: arquivos para subir com a pasta de destino e as linhas prontas de Produções e Ideias ([modo manual](../diazverso-drive-setup/references/modo-manual.md)).
 
-O criador publica pessoalmente. Não executar nem ensinar envio, upload, agendamento ou postagem. PUBLICADO é registro posterior de URL e data reais, via skill Drive.
+O criador publica e agenda pessoalmente no YouTube. Não executar nem ensinar envio, upload, agendamento ou postagem. Se ele informar que agendou, registrar via skill Drive: STATUS AGENDADO com a data futura (e o link, se ele tiver). Ao chegar a data, PUBLICADO com a URL e a data reais. O kit traz o `posting_mode` e lembra de pedir ao criador a data e o link do agendamento.
 
 ## Corrigir e acompanhar
 

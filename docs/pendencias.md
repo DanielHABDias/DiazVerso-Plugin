@@ -25,13 +25,11 @@ Cada item sai desta lista quando for feito. Os que dependem de áudio, vídeo ou
 
 ## Cenas (decisão do criador)
 - Cortar ou manter as cenas parecidas: `memoria` × `lupaEvidencia` × `evidencia` com `camera`; `montagemEncaixe`; `bifurcacao` × `divisaoResolvida`; `duplaVida` × `comparacao` × `vinculo`; `convergencia` × `cronologiaRamos`; `dossie` × `efeitoDomino`; `personagemClose` × `aparte` × `pensamentoVivo`; `enquadramentoAlternado` × `faixasSequenciais`.
-- `lista`, `ficha` e `cta` seguem na faixa "ok-fraca" da auditoria: elevar ao nível de `numero`/`elencoCinema` ou remover.
 - Aplicar 2.5D de primeiro plano nas cenas de `scenes.tsx` (além do parallax do fundo, já universal).
 
 ## Produção e integrações
 - Base de referências: coletar de 5 a 6 controles por canal para os que ainda não têm índice relativo (Nerd All Stars, Quadrinhos na Sarjeta, Um Nerd, FALL, RunnyIA); hoje só 4 dos 52 vídeos têm.
-- Contador único de ID no conector, na planilha (`sheets_batch.py`) e no app; testar o Drive em pasta isolada (nomes `TH_####`, pastas planas).
+- Testar o Drive em pasta isolada com o ID único do app (`productionId`): planilha, Doc de roteiro e thumbnails `TH_####`, e o registro `AGENDADO` na planilha.
 - Avaliar a biblioteca builtin de 54 sons (memes e jogos) um a um, e só importar o que tiver licença clara.
-- Identificar o pacote "ClipDrop".
 - Pilotos: raea/HyperFrames, SQLite com sincronização e rollback, Graphify (grafo técnico de código, opcional), posts para Comunidade, Instagram e Facebook (falta testar `post_generate` ponta a ponta com o app e confirmar 1:1 no Facebook).
 - Etapa 7 (segundo canal): futura.
