@@ -74,11 +74,11 @@ Terceira composição operacional, em teste. Ocupa o slot de A ou de B no Conten
 - **Caixa secundária:** menor, vermelha, texto branco em Anton, encostada na principal e deslocada para baixo e à esquerda. É a pergunta ou a tensão que o vídeo responde ("UM FINAL FELIZ?"). Não repete o título.
 - As duas juntas ocupam o terço inferior esquerdo e deixam o rosto livre. Em cena escura, clareie e dê contraste ao quadro antes de montar (veja abaixo), de modo que a legenda não seja a única coisa que se lê.
 
-O kit ainda não monta caixinhas em thumbnail. Enquanto isso, a composição é montada fora do app em 1920×1080, importada com `media_import_files` (`role: "thumbnail"`, origem e direitos registrados) e vinculada à variante. Confira o PNG e a prévia de 320 px como nas demais, e registre a origem e a pendência de direitos do frame.
+Receita no kit: `layout: "hq"`, `mediaId` com o frame ou a capa (cobre o quadro), `text` com a afirmação e `question` com a pergunta (até 60 caracteres). `hqBoxes` ajusta a posição (`x`, `y`, `width`, `size`, `rotate`) de `statement` e `question` e o meio-tom em `dots`; sem ele valem os padrões do canto inferior esquerdo. O limite desse layout é 10 palavras somando afirmação e pergunta, contra 4 nos demais. Na tela **Título e thumbnail**, clicar na miniatura abre o editor em tela cheia, onde as caixas se arrastam. Confira o PNG e a prévia de 320 px como nas demais e registre a origem e os direitos do frame.
 
 #### Realce cinematográfico da arte
 
-Em frames de filme escuros ou lavados, aplique um realce de cor antes do texto: contraste em curva suave, pretos preservados, realces com leve calor, sombras puxadas para o azul-petróleo, saturação moderada, nitidez sutil e vinheta leve. O objetivo é parecer a imagem de um filme bem finalizado, sem queimar o rosto nem criar halo. Compare com o original e confirme que o rosto continua natural. O `backgroundEffects` do kit só ajusta desfoque, brilho, saturação e vinheta; curvas, color grading e nitidez dependem de uma ferramenta própria do Content Lab que ainda não existe.
+Em frames de filme escuros ou lavados, use `grade` na receita, de qualquer layout. O preset `{"preset": "cinema"}` aplica contraste em curva suave, calor nos realces, sombras em azul-petróleo, nitidez sutil e vinheta leve, e só preenche os valores que você não informou. Ajuste `contrast`, `saturation`, `brightness`, `curve`, `warmth`, `teal`, `sharpen` e `vignette` conforme a arte. O filtro atua na cena e no recorte; texto, caixinhas e borda ficam fora. Compare com o original e confirme que o rosto continua natural, sem queimar nem criar halo. No editor em tela cheia, o botão "Look cinematográfico" aplica o preset e os controles refinam o resultado.
 
 ### LED inferior nas duas
 

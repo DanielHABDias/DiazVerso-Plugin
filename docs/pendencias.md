@@ -23,7 +23,6 @@ Pendências que existiam só nos arquivos temporários do plano de evolução (n
 - Cenas WebGL/3D não verificáveis no navegador embutido: conferir no navegador do criador.
 
 ## Produção e integrações
-- Thumbnail C (caixinhas de HQ): o Content Lab ainda não monta as caixinhas nem faz realce cinematográfico (curvas, color grading, nitidez) em thumbnail; hoje a arte é feita fora do app e importada.
 - Contador único de ID no conector, na planilha (`sheets_batch.py`) e no app; testar o Drive em pasta isolada (nomes `TH_####`, pastas planas).
 - Avaliar a biblioteca builtin de 54 sons (memes e jogos) um a um, e só importar o que tiver licença clara.
 - Identificar o pacote "ClipDrop".
