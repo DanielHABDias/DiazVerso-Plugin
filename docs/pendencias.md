@@ -11,7 +11,6 @@ Pendências que existiam só nos arquivos temporários do plano de evolução (n
 ## Cenas
 - Daniel decide o corte das cenas parecidas: `memoria` × `lupaEvidencia` × `evidencia` com `camera`; `montagemEncaixe`; `bifurcacao` × `divisaoResolvida`; `duplaVida` × `comparacao` × `vinculo`; `convergencia` × `cronologiaRamos`; `dossie` × `efeitoDomino`; `personagemClose` × `aparte` × `pensamentoVivo`; `enquadramentoAlternado` × `faixasSequenciais`. (`quadrosProfundidade`, `retornoImagem` e `fotogramasMudanca` já foram removidas.)
 
-- Ainda não implementado da referência SBJRUVkdHyA: `transicao: "pixel"` (degraus de pixel entre beats).
 - `lista`, `ficha` e `cta` seguem na faixa "ok-fraca" da auditoria: elevar ao nível de `numero`/`elencoCinema` ou remover.
 - Conferir variações de câmera/enquadramento nas cenas do palco editorial e de personagem.
 
