@@ -18,11 +18,11 @@
   "variants": {
     "A": {
       "angle": "COMPARISON",
-      "visual_metaphor": "Dois heróis em uma única capa, com a frase sólida na base",
-      "layout": "SOLID_FRONT",
-      "on_image_text": "DOIS LEGADOS",
-      "focus": "Expressões visíveis acima do texto frontal",
-      "contrast_plan": "Anton branco com sombra e LED baixo na cor violeta da capa",
+      "visual_metaphor": "Uma figura à frente da palavra cenográfica",
+      "layout": "SCENIC_TYPE",
+      "on_image_text": "LEGADO",
+      "focus": "Expressão e palavra legíveis",
+      "contrast_plan": "Cor temática até perto da base branca, cenário escuro e luz no personagem",
       "nox": "NONE",
       "assets_used": [
         "background"

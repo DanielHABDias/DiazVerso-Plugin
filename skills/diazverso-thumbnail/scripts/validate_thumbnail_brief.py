@@ -16,7 +16,7 @@ ROOT = re.compile(r"(VD|SH)_\d{4,}\Z")
 WORD = re.compile(r"\S+")
 ANGLES = {"CONTRADICTION", "COMPARISON", "CONSEQUENCE", "REVELATION",
           "QUESTION", "TRANSFORMATION"}
-LAYOUTS = {"A": "SOLID_FRONT", "B": "LAYERED_OUTLINE"}
+LAYOUTS = {"LAYERED_OUTLINE", "HQ_CAPTION_BOXES", "SCENIC_TYPE"}
 STATUS = {"APPROVED", "PENDING", "REJECTED"}
 
 
@@ -72,16 +72,17 @@ def validate(data: dict) -> dict:
             raise ValueError(f"Variant {name} fields invalid")
         if variant["angle"] not in ANGLES:
             raise ValueError("Unknown editorial angle")
-        if variant["layout"] != LAYOUTS[name]:
-            raise ValueError(f"Variant {name} requires layout {LAYOUTS[name]}")
+        if variant["layout"] not in LAYOUTS:
+            raise ValueError(f"Variant {name} has unknown layout")
         for key in ("visual_metaphor", "focus", "contrast_plan", "rationale"):
             _required_text(variant[key], f"{name}.{key}")
         text = variant["on_image_text"]
         if not isinstance(text, str):
             raise ValueError("On-image text must be a string")
-        if len(WORD.findall(text.strip())) > 4:
+        max_words = 1 if variant["layout"] == "SCENIC_TYPE" else (10 if variant["layout"] == "HQ_CAPTION_BOXES" else 4)
+        if len(WORD.findall(text.strip())) > max_words:
             issues.append({"code": "LONG_THUMBNAIL_TEXT", "variant": name,
-                           "detail": "Prefer <=4 words; review mobile legibility"})
+                           "detail": f"Prefer <={max_words} words; review mobile legibility"})
         if text.strip().casefold() == data["title"].strip().casefold() and text.strip():
             issues.append({"code": "TEXT_REPEATS_TITLE", "variant": name,
                            "detail": "Consider complementary rather than identical text"})

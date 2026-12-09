@@ -15,7 +15,7 @@ Cada pose é um PNG pronto (gesto e olhos desenhados) em `assets/brand/nox/poses
 
 ## Na thumbnail
 
-O Nox pode entrar na thumbnail quando reforçar identidade ou comentário sem disputar o foco; usar posição, escala, expressão e recorte conforme a composição limpa. Aplicar o [modelo de thumbnail](../diazverso-thumbnail/references/modelo-palavra.md). Preservar posição, escala e pose aprovadas em revisões posteriores.
+O Nox pode entrar na thumbnail quando reforçar identidade ou comentário sem disputar o foco; nos três modelos, usar o canto esquerdo ou direito, olhando para dentro da cena com espanto. Mostrar a cabeça e, no máximo, as mãos; manter o corpo fora do quadro. Usar a pose canônica e `characterCorner` conforme a composição. Aplicar o [modelo de thumbnail](../diazverso-thumbnail/references/modelo-palavra.md). Preservar posição, escala e pose aprovadas em revisões posteriores.
 
 ## Pose nova
 

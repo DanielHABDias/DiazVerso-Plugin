@@ -2,90 +2,67 @@
 
 ## Escolher e preparar a arte
 
-Use arte 2D de quadrinhos ou desenho em que a expressão, a pose ou a ação sustente a promessa do vídeo. A arte pode ocupar o quadro inteiro, como uma capa de HQ, ou entrar como PNG recortado com transparência real. Em B, mesmo partindo de uma capa inteira, extraia o personagem como PNG separado para posicioná-lo entre as duas camadas do texto. Se reaproveitar a capa como fundo, reenquadre e alinhe o recorte com ela ou use outra área da capa para evitar rosto duplicado.
+Existem exatamente três modelos: **SCENIC_TYPE**, **LAYERED_OUTLINE** e **HQ_CAPTION_BOXES**. A e B são os dois slots de um vídeo longo; qualquer um dos três modelos pode ocupar cada slot. Short usa somente A em 9:16. Escolha ângulos distintos e preserve as imagens e versões aprovadas ao revisar.
 
-Conserve cabelo, capuz, mãos e outros elementos importantes no recorte. Prefira originais com resolução suficiente para o tamanho do rosto na composição e verifique o alpha sobre um fundo contrastante. Use filme ou live-action só a pedido do criador. Importe a arte conferida no Content Lab e registre origem e direitos. Uma arte editorial recriada precisa ser identificada como tal.
+Use arte de quadrinhos ou desenho com expressão e ação que sustentem a promessa. Filme ou live-action entram a pedido do criador. Importe os originais conferidos no Content Lab com origem e direitos. Nos modelos de palavra, use PNG transparente separado do cenário, conservando cabelo, mãos e silhueta e evitando rosto duplicado no fundo. Não apresente recriação editorial como frame oficial.
 
-## Montar A e B no Content Lab
+## Palavra cenográfica — SCENIC_TYPE
 
-Use `thumbnails_generate` com `style: "kit"` e envie `variants` explicitamente. As duas usam `layout: "palavra"`, Anton e `texture: "nenhuma"`. Escreva o texto em `text`, usando `/` para quebrar em até duas linhas. Ajuste `textY`, tamanho e espaçamento em `textStyle`, e o recorte em `subject: {x,y,width,height}`, com medidas relativas a 1280×720. Preserve o rosto e mantenha até quatro palavras. Escolha as cores de acordo com o contraste e a arte. Omitir `border` e selo. Se o Nox contribuir para a ideia, use `humor`, `pose` e `characterPlacement` com o pacote canônico importado.
+`layout: "cenografico"`. Uma única palavra alta e condensada atrás do personagem. Use **Saira Extra Condensed Black** (`scenicType.font: "saira"`, SIL OFL) como ponto de partida aprovado. A identificação da fonte das referências não é exata. Compare o desenho dos glifos, os espaços internos fechados, a densidade, altura, largura e espaçamento; esticar uma fonte inadequada não substitui essa comparação.
 
-### A · Texto sólido na frente
+O kit ajusta a largura pela tinta dos glifos e pela altura, com limite de compressão. Palavras longas demais pedem encurtamento, sem cortar letras. Teste BIZARRO, COVARDIA, ENLOUQUECEU, ACABOU, ESTRANHO, GUERRA, EGOISTA e uma palavra excessiva como PARALELEPIPEDO. Em quatro letras, tente 2+2. Blocos maiores podem separar-se junto ao personagem, desde que a palavra permaneça inequívoca em 160 e 320 px. Sem barra visível entre os blocos.
 
-Use `solidText: true`. A frase aparece inteira sobre a arte, com sombra discreta. Comece pelo terço inferior e ajuste para preservar os olhos e a expressão. Use `tone: "branco"` como ponto de partida e aumente a separação entre texto e arte quando necessário.
+A palavra ocupa quase toda a largura; comece com altura de 68% e base em 78% do quadro. Centralize e ajuste poucos pontos conforme a arte. Degradê vertical com a cor temática no topo, preservada por cerca de 60–70% da altura das letras, e branco perto da base. Brilho discreto na parte colorida e sombra de separação; sem contorno frontal ou LED neste modelo. Cenário escuro e desfocado, porém reconhecível. Luz e sombra destacam o personagem com rosto natural, sem halo exagerado.
 
-- **Capa ou quadro inteiro:** ponha a mesma mídia em `mediaId` e `backgroundMediaId`, use `background: "cena"` e retire a camada de recorte da área visível com `subject: {x: -1280, y: 0, width: 100, height: 100}`. Use `backgroundEffects` com `blur: 0` para manter a arte nítida.
-- **PNG recortado:** ponha o PNG em `mediaId`, deixe `subject` dentro do quadro e escolha um fundo limpo ou uma arte de apoio com `backgroundMediaId`. O texto continua na frente.
-
-Base para uma capa inteira, substituindo o ID, o texto e a cor pelo conteúdo da produção:
+O criador prefere as palavras sem acento: `omitAccents: true` modifica só a exibição; **EGOÍSTA vira EGOISTA**, sem trocar a palavra. Preserve a grafia original quando esse ajuste estiver desligado.
 
 ```json
 {
-  "label": "A",
-  "layout": "palavra",
-  "text": "A CONTA/CHEGOU",
-  "solidText": true,
-  "tone": "branco",
-  "textY": 0.72,
-  "textStyle": {"size": 165, "letterSpacing": 2},
-  "mediaId": "<id-da-capa>",
-  "backgroundMediaId": "<id-da-capa>",
-  "background": "cena",
-  "focus": "50% 42%",
-  "zoom": 1,
-  "backgroundEffects": {"blur": 0, "brightness": 0.82, "saturation": 1.1, "vignette": 0.7},
-  "subject": {"x": -1280, "y": 0, "width": 100, "height": 100},
-  "texture": "nenhuma",
-  "baseNeon": {"color": "#53FFA0", "intensity": 0.77, "height": 0.045, "curve": 0.76}
+  "label": "B", "layout": "cenografico", "text": "EGOISTA", "tone": "azul",
+  "mediaId": "<png-do-personagem>", "backgroundMediaId": "<cenario>",
+  "background": "cena", "texture": "nenhuma", "zoom": 1,
+  "scenicType": {"font": "saira", "height": 0.68, "bottom": 0.78, "splitAt": 3, "gap": 0.24, "omitAccents": true, "colorUntil": 0.63, "glow": 0.28, "shadow": true},
+  "backgroundEffects": {"blur": 6, "brightness": 0.45, "saturation": 0.7, "vignette": 0.4},
+  "subject": {"x": 90, "y": 8, "width": 950, "height": 720},
+  "subjectLighting": {"exposure": 1.1, "key": 0.75, "fill": 0.25, "rim": 0.6, "softness": 0.35}
 }
 ```
 
-### B · Personagem entre o preenchimento e o contorno
+Referências de linguagem visual: [Não Adivinho](https://www.youtube.com/watch?v=hFEq5eT_bEg), [Backup Reverso](https://www.youtube.com/@backupreverso) e [referência enviada pelo criador](https://youtu.be/Oc_drBy1wjY). Compare tipografia e profundidade sem copiar pessoas ou cenas, alegar fonte exata ou prever CTR.
 
-Use `solidText: false` e `outline: "branco"`. O kit desenha o preenchimento luminoso atrás do PNG e o contorno fino da mesma frase na frente. Encaixe o personagem no texto e preserve área visível do preenchimento em cada palavra. O contorno em cima da silhueta mantém a leitura. Posicione a frase sem riscar os olhos. O personagem fica grande e nítido sobre um fundo que sustente o contraste.
+## Palavra com contorno — LAYERED_OUTLINE
 
-Base para PNG sobre fundo escuro, adaptando escala, cor e posição à arte:
+`layout: "palavra"`, `solidText: false`, `outline: "branco"`. Preenchimento luminoso atrás do recorte, contorno fino da mesma palavra ou frase à frente. Preserve expressão e leitura sem riscar os olhos. Use Anton licenciada (SIL OFL), texto curto de até quatro palavras e `texture: "nenhuma"`. `textStyle: {size,letterSpacing}`, `textY`, `textX` e `subject: {x,y,width,height}` ajustam a composição em coordenadas de 1280×720. O caractere `/` quebra em até duas linhas.
 
 ```json
 {
-  "label": "B",
-  "layout": "palavra",
-  "text": "SEM GUERRAS",
-  "solidText": false,
-  "outline": "branco",
-  "tone": "verde",
-  "textY": 0.24,
-  "textStyle": {"size": 215, "letterSpacing": 2},
-  "mediaId": "<id-do-png-recortado>",
-  "background": "preto",
-  "focus": "50% 0%",
-  "zoom": 1.7,
+  "label": "A", "layout": "palavra", "text": "SEM GUERRAS",
+  "solidText": false, "outline": "branco", "tone": "verde",
+  "mediaId": "<png-do-personagem>", "background": "preto", "texture": "nenhuma",
+  "textY": 0.24, "textStyle": {"size": 215, "letterSpacing": 2},
   "subject": {"x": 280, "y": 40, "width": 720, "height": 720},
-  "texture": "nenhuma",
   "baseNeon": {"color": "#53FFA0", "intensity": 0.77, "height": 0.045, "curve": 0.76}
 }
 ```
 
-### C · Caixinhas de HQ no canto inferior esquerdo (alternativa em teste)
+Se usar LED inferior, escolha a cor pelo personagem ou atmosfera, com arco sutil e pouca área iluminada. Ajuste brilho sem subir a faixa sobre a arte. Não use o modelo de texto sólido frontal como opção de criação.
 
-Terceira composição operacional, em teste. Ocupa o slot de A ou de B no Content Lab, que só tem dois; registre no brief qual foi substituída e que a composição é `HQ_CAPTION_BOXES`. A cena inteira, um frame ou uma capa, fica em tela cheia, sem recorte do personagem, e o rosto é o ponto de foco. As caixinhas ficam no canto inferior esquerdo, como legenda de quadrinho sobre o quadro:
+## Caixinhas de HQ — HQ_CAPTION_BOXES
 
-- **Caixa principal:** fundo amarelo com meio-tom fino, borda preta, leve inclinação e sombra dura. Texto em Anton preto, caixa-alta, de uma linha, até quatro palavras. É a afirmação, que ancora o ângulo do vídeo ("ELE ESCOLHEU FICAR").
-- **Caixa secundária:** menor, vermelha, texto branco em Anton, encostada na principal e deslocada para baixo e à esquerda. É a pergunta ou a tensão que o vídeo responde ("UM FINAL FELIZ?"). Não repete o título.
-- As duas juntas ocupam o terço inferior esquerdo e deixam o rosto livre. Em cena escura, clareie e dê contraste ao quadro antes de montar (veja abaixo), de modo que a legenda não seja a única coisa que se lê.
+`layout: "hq"`. **Cena de apoio à esquerda**, com opacidade reduzida e máscara suave; **personagem ou cena principal à direita**, com enquadramento inteiro quando couber. Sem divisão dura. `mediaId` é a principal à direita e `mediaIdB` a cena de apoio à esquerda. Pode usar um quadro pronto quando ele já entrega essa composição.
 
-Receita no kit: `layout: "hq"`, `mediaId` com o frame ou a capa (cobre o quadro), `text` com a afirmação e `question` com a pergunta (até 60 caracteres). `hqBoxes` ajusta a posição (`x`, `y`, `width`, `size`, `rotate`) de `statement` e `question` e o meio-tom em `dots`; sem ele valem os padrões do canto inferior esquerdo. O limite desse layout é 10 palavras somando afirmação e pergunta, contra 4 nos demais. Na tela **Título e thumbnail**, clicar na miniatura abre o editor em tela cheia, onde as caixas se arrastam. Confira o PNG e a prévia de 320 px como nas demais e registre a origem e os direitos do frame.
+Caixas no canto inferior esquerdo: afirmação amarela com texto preto, meio-tom fino, borda preta, inclinação discreta e sombra dura; pergunta menor vermelha com texto branco, abaixo e deslocada. Anton, caixa-alta e frases curtas. Até dez palavras somando `text` e `question`, sem repetir o título. Preserve o rosto.
 
-#### Realce cinematográfico da arte
+`hqBoxes` ajusta `statement`, `question` e `dots`; cada caixa aceita `{x,y,width,size,rotate}` em 1280×720. No editor, caixas podem ser arrastadas. A composição deve continuar clara com Nox em qualquer canto, reposicionando caixas quando necessário.
 
-Em frames de filme escuros ou lavados, use `grade` na receita, de qualquer layout. O preset `{"preset": "cinema"}` aplica contraste em curva suave, calor nos realces, sombras em azul-petróleo, nitidez sutil e vinheta leve, e só preenche os valores que você não informou. Ajuste `contrast`, `saturation`, `brightness`, `curve`, `warmth`, `teal`, `sharpen` e `vignette` conforme a arte. O filtro atua na cena e no recorte; texto, caixinhas e borda ficam fora. Compare com o original e confirme que o rosto continua natural, sem queimar nem criar halo. No editor em tela cheia, o botão "Look cinematográfico" aplica o preset e os controles refinam o resultado.
+## Nox opcional nos três modelos
 
-### LED inferior nas duas
+Importe o pacote canônico antes de usar. Nox no **canto esquerdo ou direito**, olhando para dentro da cena, com espanto/reação pertinente. Mostre a cabeça e, no máximo, as mãos; o corpo fica abaixo do quadro. Use `humor: "surpreso"`, a pose canônica adequada (por exemplo `pose: "assustado"`) e `characterCorner: "esquerda"` ou `"direita"`. Espelhe quando necessário para olhar para a composição. Não redesenhe o personagem e não o acrescente automaticamente a uma peça aprovada.
 
-Inclua `baseNeon` em A e B. Escolha `color` em hexadecimal a partir do personagem, dos poderes ou da atmosfera da obra. Use o verde do exemplo para uma leitura de energia verde como a do Destino. Parta de `intensity: 0.77`, `height: 0.045` e `curve: 0.76`. A base fica claramente brilhante, sobe pouco e desaparece rápido em transparência. O ponto mais alto fica no centro e diminui para os lados, com curvatura sutil. O kit dá textura fina à própria faixa. Ajuste a intensidade conforme a arte sem ampliar a área iluminada se a base só precisar de mais brilho.
+## Editar, conferir e salvar
 
-## Conferir e salvar
+A abertura do editor mostra **o arquivo atualmente vinculado**, identificado como Atual, sem filtro novo. Só depois de um ajuste aparece Prévia das alterações; segurar o botão de comparação mostra a atual. Arquivo importado é editado sobre seus pixels, sem reconstruir textos ou cenas com receita antiga. Imagem ausente precisa ser identificada como indisponível, sem substituição por uma arte aleatória.
 
-No longo, renderize A e B. Para Short, envie só A e componha para 9:16. Em revisão de uma variante, envie só a variante que mudou. Omitir a lista inteira reutiliza receitas salvas, por isso, ao aplicar este padrão a uma produção existente, envie os parâmetros atualizados explicitamente. Se a versão do Content Lab não aceitar um campo, confira `motion_kit` e informe a lacuna.
+Os três modelos permitem ajustar imagens, texto/tamanho, saturação, brilho e contraste. `grade` controla a cena e o recorte, preservando texto e caixas. Compare com a atual e confira o rosto natural. No modelo cenográfico, `subjectLighting` ajusta a exposição, luz principal, preenchimento, bordas e suavidade do recorte.
 
-Abra os PNGs em `output/thumbnails/` e as prévias de 320 px de `output/previas/`. Verifique se rosto e texto se leem de relance, se o preenchimento em B ainda aparece, se o contorno está alinhado e se o LED fica na base. Leia de volta os vínculos A/B e `creative.packaging.thumbnailVariants`. As versões renderizadas e vinculadas aparecem na aba **Título e thumbnail**.
+Gere pelo kit com `thumbnails_generate`, `style: "kit"` e `variants` explícitas. Em revisão, envie somente o slot alterado. Abra os PNGs e as prévias pequenas, confira legibilidade, oclusão, camadas, recorte do Nox, sombras, origem e direitos. Leia de volta `creative.packaging.thumbnailVariants` e os vínculos A/B. Não regenere uma imagem aprovada apenas para testar o editor; cancele o rascunho. Preserve os títulos e versões anteriores.

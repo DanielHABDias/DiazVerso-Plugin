@@ -1,6 +1,6 @@
 ---
 name: diazverso-thumbnail
-description: "Use para criar, gerar com o kit e revisar as thumbnails A/B de um vídeo Diazverso: conceitos com ângulos diferentes, arte renderizada pelo kit de motion (obra, texto curto em Anton, Nox) e conferência no tamanho do celular."
+description: "Use para criar, gerar com o kit e revisar as thumbnails A/B de um vídeo Diazverso: conceitos com ângulos diferentes, arte renderizada pelo kit de motion (obra, tipografia de impacto, Nox) e conferência no tamanho do celular."
 ---
 
 # Diazverso — Direção de thumbnails (thumbnail-brief)
@@ -20,20 +20,19 @@ Short (SH_): criar e revisar somente a variante A, vertical 9:16. Não criar B n
 ## Duas propostas A/B para vídeos longos
 
 1. Reduzir a tese a **uma pergunta/tensão visual** diretamente respondida no roteiro. Não acrescentar conflito, fato, resultado ou personagem inexistente apenas para gerar curiosidade.
-2. **A** usa texto sólido na frente da arte. **B** usa preenchimento brilhante atrás do personagem e contorno fino à frente. As duas levam um LED baixo na cor do conteúdo e cada uma explora um ângulo editorial próprio. No brief use `SOLID_FRONT` para A e `LAYERED_OUTLINE` para B.
+2. As variantes A/B são slots, não modelos. Escolha exclusivamente `SCENIC_TYPE`, `LAYERED_OUTLINE` ou `HQ_CAPTION_BOXES`, conforme as [receitas](references/modelo-palavra.md). Preserve a peça aprovada e mantenha ângulos editoriais distintos.
 3. Aplicar o [modelo do canal](references/modelo-palavra.md): composição limpa, sem moldura nem colagem de quadrinhos como padrão, foco em expressão, ação ou evidência que se entende de relance; texto e Nox complementam sem competir. A cada pesquisa, descobrir referências pertinentes brasileiras e estrangeiras seguindo a janela e o piso da [pesquisa comparativa de longos](../diazverso-pesquisa/references/pautas-comparativas.md).
-4. Escolher artes de quadrinhos/desenhos com emoção clara; filme/live-action somente a pedido explícito do criador, conforme o [modelo](references/modelo-palavra.md). Texto **curto e forte**: uma palavra ou uma frase de até quatro palavras que zomba, provoca ou instiga ("FRAUDE", "VIROU PILHA"), grande na imagem. Não repete o título; cria contraste ou completa a promessa, e o vídeo cumpre o que ela diz. Usar Anton de `assets/brand/fonts/anton/` (SIL OFL) ou outra fonte licenciada.
-5. Usar o Nox canônico de `assets/brand/nox/Nox.png` e suas poses, quando acrescentar identidade ou comentário sem competir com assunto; não redesenhar. Preservar posição, escala e pose aprovadas ao revisar. Pose nova exige Character Lock e revisão real.
+4. Escolher artes de quadrinhos/desenhos com emoção clara; filme/live-action somente a pedido explícito do criador, conforme o [modelo](references/modelo-palavra.md). Texto **curto e forte**: uma palavra ou uma frase de até quatro palavras que zomba, provoca ou instiga ("FRAUDE", "VIROU PILHA"), grande na imagem. Não repete o título; cria contraste ou completa a promessa, e o vídeo cumpre o que ela diz. Use Anton licenciada nos modelos de contorno/HQ e Saira Extra Condensed Black licenciada no cenográfico; este usa uma palavra, sem acentos na exibição por preferência do criador.
+5. Usar o Nox canônico de `assets/brand/nox/Nox.png` e suas poses, quando acrescentar identidade ou comentário sem competir com assunto; não redesenhar. Nos três modelos, posicione no canto esquerdo ou direito olhando para dentro, com espanto, mostrando cabeça e no máximo mãos. Preservar posição, escala e pose aprovadas ao revisar. Pose nova exige Character Lock e revisão real.
 6. Arte HQ madura com contraste e profundidade a serviço da ideia, não painéis/balões infantis automáticos. Diretrizes de cor são hipóteses para o designer, **não validação de contraste de pixels**.
 7. Teste de leitura: conferir a arte em cerca de 160 px e borrada (assunto, expressão e palavra precisam sobreviver); sem o texto, a imagem ainda diz algo; sem o título, ainda há tensão. Interrogação na arte não melhora o clique. Pesquisar assets com prévia real, fonte, direitos e recorte verificados, apresentando uma escolha por vez entre A e B.
 8. Cada asset indicado deve registrar direitos, evidência e fonte. Ausência de material aprovado gera `PENDENTE DE DIREITOS`, não troca silenciosa por imagem de terceiros.
 9. Cada variante deve documentar `angle`, `visual_metaphor`, `layout`, `on_image_text`, `focus`, `contrast_plan`, `nox`, `assets_used`, `rationale`. Entregar dois conceitos A/B e uma recomendação editorial **sem prever CTR**.
 
-**Alternativa em teste (C):** legenda em caixinhas de HQ no canto inferior esquerdo sobre o quadro inteiro, no [modelo](references/modelo-palavra.md#c--caixinhas-de-hq-no-canto-inferior-esquerdo-alternativa-em-teste). Use quando o criador pedir ou quando o ângulo for uma afirmação com pergunta. Ela ocupa o slot de A ou B e usa `HQ_CAPTION_BOXES` no brief.
 
 ## Gerar a imagem com o kit
 
-Use as [receitas completas de A e B](references/modelo-palavra.md) em `thumbnails_generate` com `style: "kit"`. Escolha capa inteira ou PNG pelo enquadramento. Em B, um recorte separado é necessário para montar texto, personagem e contorno em camadas. Abra as artes e as prévias de celular e confirme que as duas versões ficaram vinculadas na aba **Título e thumbnail**.
+Use as [receitas dos três modelos](references/modelo-palavra.md). Renderize no kit com `thumbnails_generate` e `style: "kit"` quando houver suporte; caso contrário, importe a composição pronta. Escolha capa inteira ou PNG pelo enquadramento. O modelo com contorno requer recorte separado entre preenchimento e contorno. Abra as artes e as prévias de celular e confirme que as duas versões ficaram vinculadas na aba **Título e thumbnail**.
 
 ## Contrato e validador offline
 
