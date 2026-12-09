@@ -66,6 +66,20 @@ Base para PNG sobre fundo escuro, adaptando escala, cor e posição à arte:
 }
 ```
 
+### C · Caixinhas de HQ no canto inferior esquerdo (alternativa em teste)
+
+Terceira composição operacional, em teste. Ocupa o slot de A ou de B no Content Lab, que só tem dois; registre no brief qual foi substituída e que a composição é `HQ_CAPTION_BOXES`. A cena inteira, um frame ou uma capa, fica em tela cheia, sem recorte do personagem, e o rosto é o ponto de foco. As caixinhas ficam no canto inferior esquerdo, como legenda de quadrinho sobre o quadro:
+
+- **Caixa principal:** fundo amarelo com meio-tom fino, borda preta, leve inclinação e sombra dura. Texto em Anton preto, caixa-alta, de uma linha, até quatro palavras. É a afirmação, que ancora o ângulo do vídeo ("ELE ESCOLHEU FICAR").
+- **Caixa secundária:** menor, vermelha, texto branco em Anton, encostada na principal e deslocada para baixo e à esquerda. É a pergunta ou a tensão que o vídeo responde ("UM FINAL FELIZ?"). Não repete o título.
+- As duas juntas ocupam o terço inferior esquerdo e deixam o rosto livre. Em cena escura, clareie e dê contraste ao quadro antes de montar (veja abaixo), de modo que a legenda não seja a única coisa que se lê.
+
+O kit ainda não monta caixinhas em thumbnail. Enquanto isso, a composição é montada fora do app em 1920×1080, importada com `media_import_files` (`role: "thumbnail"`, origem e direitos registrados) e vinculada à variante. Confira o PNG e a prévia de 320 px como nas demais, e registre a origem e a pendência de direitos do frame.
+
+#### Realce cinematográfico da arte
+
+Em frames de filme escuros ou lavados, aplique um realce de cor antes do texto: contraste em curva suave, pretos preservados, realces com leve calor, sombras puxadas para o azul-petróleo, saturação moderada, nitidez sutil e vinheta leve. O objetivo é parecer a imagem de um filme bem finalizado, sem queimar o rosto nem criar halo. Compare com o original e confirme que o rosto continua natural. O `backgroundEffects` do kit só ajusta desfoque, brilho, saturação e vinheta; curvas, color grading e nitidez dependem de uma ferramenta própria do Content Lab que ainda não existe.
+
 ### LED inferior nas duas
 
 Inclua `baseNeon` em A e B. Escolha `color` em hexadecimal a partir do personagem, dos poderes ou da atmosfera da obra. Use o verde do exemplo para uma leitura de energia verde como a do Destino. Parta de `intensity: 0.77`, `height: 0.045` e `curve: 0.76`. A base fica claramente brilhante, sobe pouco e desaparece rápido em transparência. O ponto mais alto fica no centro e diminui para os lados, com curvatura sutil. O kit dá textura fina à própria faixa. Ajuste a intensidade conforme a arte sem ampliar a área iluminada se a base só precisar de mais brilho.

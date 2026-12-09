@@ -29,6 +29,8 @@ Short (SH_): criar e revisar somente a variante A, vertical 9:16. Não criar B n
 8. Cada asset indicado deve registrar direitos, evidência e fonte. Ausência de material aprovado gera `PENDENTE DE DIREITOS`, não troca silenciosa por imagem de terceiros.
 9. Cada variante deve documentar `angle`, `visual_metaphor`, `layout`, `on_image_text`, `focus`, `contrast_plan`, `nox`, `assets_used`, `rationale`. Entregar dois conceitos A/B e uma recomendação editorial **sem prever CTR**.
 
+**Alternativa em teste (C):** legenda em caixinhas de HQ no canto inferior esquerdo sobre o quadro inteiro, no [modelo](references/modelo-palavra.md#c--caixinhas-de-hq-no-canto-inferior-esquerdo-alternativa-em-teste). Use quando o criador pedir ou quando o ângulo for uma afirmação com pergunta. Ela ocupa o slot de A ou B e usa `HQ_CAPTION_BOXES` no brief.
+
 ## Gerar a imagem com o kit
 
 Use as [receitas completas de A e B](references/modelo-palavra.md) em `thumbnails_generate` com `style: "kit"`. Escolha capa inteira ou PNG pelo enquadramento. Em B, um recorte separado é necessário para montar texto, personagem e contorno em camadas. Abra as artes e as prévias de celular e confirme que as duas versões ficaram vinculadas na aba **Título e thumbnail**.
