@@ -24,7 +24,6 @@ Pendências que existiam só nos arquivos temporários do plano de evolução (n
 
 ## Produção e integrações
 - Thumbnail C (caixinhas de HQ): o Content Lab ainda não monta as caixinhas nem faz realce cinematográfico (curvas, color grading, nitidez) em thumbnail; hoje a arte é feita fora do app e importada.
-- Base de referências (`base-referencias-diazverso.json`): só 4 dos 52 vídeos têm índice relativo e mediana de controle; `ageDays`, `relativeIndex` e `baselineMedian` são texto, não número; `tags` e `controlRefs` são JSON dentro de texto; 10 vídeos de três canais (RunnyIA, Um Nerd, FALL) não têm `status`, `angle` nem controles. Normalizar e completar os controles antes de usar a base para estatística.
 - Contador único de ID no conector, na planilha (`sheets_batch.py`) e no app; testar o Drive em pasta isolada (nomes `TH_####`, pastas planas).
 - Avaliar a biblioteca builtin de 54 sons (memes e jogos) um a um, e só importar o que tiver licença clara.
 - Identificar o pacote "ClipDrop".
