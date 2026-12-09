@@ -15,6 +15,8 @@ Usar entidade reconhecível e curiosidade específica quando sustentadas pelo v�
 
 Não usar fórmulas “infalíveis”, porcentagens inventadas, promessa de viralização, quantidade arbitrária ou provocação sem evidência. O ângulo nasce da tese; não impor pergunta, negativa ou lista a todo título.
 
+Para comparar título e thumbnail em vídeos reais do mesmo formato, consulte a [base de referências do Diazverso](../../diazverso-pesquisa/references/base-referencias-diazverso.json). Compare a promessa do título com a informação que a capa acrescenta; views de uma coleta não provam causalidade.
+
 ## Formas que costumam funcionar
 
 - **Entidade + tensão:** "O Superman tem um problema que nenhum vilão resolve".

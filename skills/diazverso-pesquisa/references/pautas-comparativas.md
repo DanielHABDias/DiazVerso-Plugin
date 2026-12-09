@@ -2,6 +2,8 @@
 
 Usar quando for necessário identificar teses promissoras ou estudar referências brasileiras e estrangeiras. É uma extensão da pesquisa editorial, não uma previsão de viralização. Não abrir roteiro ou produção sem decisão editorial.
 
+Quando houver comparação de tema, título e thumbnail, consulte a [base de referências](base-referencias-diazverso.json) filtrando primeiro por formato, contexto e canal. Ela é um ponto de partida: reconfirme os dados atuais e separe pares editoriais de referências de crescimento de outros nichos.
+
 ## Escolha das referências
 
 - Começar pelos últimos 90 dias e priorizar os últimos 30 para pautas ligadas a lançamento. Buscar no Brasil e no exterior pelo personagem, pela tese e pelo assunto adjacente. Separar ensaios e análises da obra de coberturas de trailer ou notícias: ambos podem indicar interesse, mas só formatos editorialmente comparáveis orientam a duração.
