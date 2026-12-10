@@ -1,6 +1,6 @@
 ---
 name: diazverso-roteiro
-description: "Use para criar ou atualizar o Google Doc nativo formatado de roteiro longo ou Short do Diazverso, usando os templates locais e vinculando o documento à produção correta na planilha, quando o Drive estiver conectado."
+description: "Use para escrever ou editar roteiro longo ou Short na voz do Diazverso, no Content Lab ou em Google Doc nativo com template e vínculo à produção quando o Drive estiver conectado."
 ---
 
 # Diazverso — Roteiro nativo, formatado e vinculado
@@ -15,6 +15,8 @@ description: "Use para criar ou atualizar o Google Doc nativo formatado de rotei
 4. Carregar `templates/roteiro-longo-v1.json` ou `templates/roteiro-short-v1.json` a partir do pacote. Não depender da conta Google do autor para obter o template.
 
 ## Direção editorial
+
+**Obrigatório ao escrever ou editar narração:** consultar a [voz e o humor do Daniel](references/escrita.md#voz-e-humor-do-daniel). Aplicar o tom ao texto, sem cota de gírias ou piadas. Antes de entregar um roteiro completo, conferir a distribuição na [revisão de voz](../diazverso-revisao/references/voz.md); em ajuste pontual, conferir o trecho e as falas vizinhas sem reescrever o restante.
 
 O texto segue [escrever o roteiro](references/escrita.md): embalagem antes, gancho nos primeiros segundos, raciocínio ligado por relações naturais, novos ganchos quando a narrativa pedir, fala conversacional em períodos independentes das trocas visuais e direção visual separada da narração. Pelo Content Lab, o roteiro vai em `creative_write` com `script.chapters` e blocos `narration`, `scene` e `direction`, na organização audiovisual do VD_0008; ajustes pontuais usam `script_get` e `script_edit` com revisão e IDs estáveis. Só o texto de `narration` é lido pela voz; títulos, cenas, direção e fontes ficam fora. O Google Doc é opcional quando o Drive estiver conectado. Sem acesso ao Drive, o roteiro fica no Content Lab (ou num arquivo local) e entra no pacote de registro manual para o criador subir ([modo manual](../diazverso-drive-setup/references/modo-manual.md)).
 

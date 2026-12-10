@@ -12,7 +12,7 @@ Abrir só a referência da revisão pedida. Cada uma devolve achados com evidên
 | Embalagem | Título A/B, thumbnail e abertura prometem a mesma coisa | [embalagem](references/embalagem.md) |
 | Fatos | Afirmações, fontes, hipóteses e promessas | [fatos](references/fatos.md) |
 | Estrutura | Gancho, progressão, ritmo, redundância e payoff | [estrutura](references/estrutura.md) |
-| Voz | Narração PT-BR conversada, opinativa e com humor, sem voz genérica | [voz](references/voz.md) |
+| Voz | Voz do Daniel, encaixe e distribuição de piadas, sem gíria forçada | [voz](references/voz.md) |
 | Aprovação | Gate final antes de cenas, narração e motion: as quatro revisões feitas e a decisão explícita do criador | [aprovação](references/aprovacao.md) |
 
 Ordem no fluxo: embalagem → fatos → estrutura → voz → aprovação. Sem acesso à planilha, registrar o resultado na resposta e marcar `SINCRONIZAÇÃO PENDENTE`. Nunca marcar `REVISÃO=APROVADO` sem a decisão do criador.

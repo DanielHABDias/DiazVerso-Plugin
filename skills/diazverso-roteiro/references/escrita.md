@@ -124,14 +124,22 @@ Em personagem que existe em quadrinhos, animação e cinema, usar os três: capa
 
 A narração conta o fato como quem conhece a obra. **Nunca** citar o caminho da informação: nada de "segundo as resenhas", "pela sinopse da Panini", "as fontes divergem", "até onde a HQ mostra", "eu li". O público não precisa saber se a pessoa leu a edição inteira ou conferiu em resenha. A prova mora em `script.sources` e nas notas de `direction` (com "conferir na edição" para fonte única), nunca na voz. O fato de fonte única só vai para a fala depois de o criador conferi-lo ou aceitá-lo; sem isso, trocar por uma frase que a fonte sustente com segurança.
 
-## Humor
+## Voz e humor do Daniel
 
-O humor do canal é seco, específico e curto, de gente que vive na internet. Referência de método: princípios de joke-engineering (jwynia, MIT): detalhe específico em vez de genérico, setup enxuto, punchline não explicado e voz própria.
+Use esta referência obrigatória para escrever ou revisar narração. O padrão é papo entre amigos: opinião clara, palavras que o Daniel realmente usa e piada curta quando a cena der motivo. O repertório abaixo é uma referência, não uma lista de palavras a encaixar.
 
-- Trocadilho, jogo de palavras e piada de "tiozão" ("CNPJ", "dono da mangueira", "amigo secreto da firma") não funcionam. Evitar.
-- Funciona: comparação do cotidiano exata e curta ("como emprestar carregador"), observação irônica de uma situação ("a única propaganda que ninguém conseguiu pular"), exagero seco ("a discussão fica pra segunda-feira"), referência de internet que a plateia reconhece.
-- No máximo uma por capítulo, só onde nasce do assunto, nunca em cena grave (vítimas, crianças, repressão) e sem explicar depois.
-- Se a piada precisa de explicação ou soa "bordão de palestra", cortar.
+| Recurso | Repertório e uso |
+| --- | --- |
+| Reação a uma burrada | otário, fracote, idiota, burro, animal, jumento, imbecil; “aí você me quebra”; “o cara faz força pra ser idiota/burro/jumento” |
+| Zoar pose, escolha ou malandragem | folgado, metido, babaca, arrogante, vagabundo, canalha, safado, cara de pau, gado, corno. Só quando a palavra descreve a situação ou funciona como exagero evidente; “cara de pau” sem “tremendo”. |
+| Diminutivo de deboche | “o playboyzinho” tira a pose; não é para transformar todo apelido em diminutivo. |
+| Aumentativo irônico | “olha o bonzão aí”, “lá vem o cabulosão”. O que acabou de acontecer precisa mostrar que o elogio é falso. |
+| Marcas de fala | “né?”, “tipo”, “entendeu?”, “enfim”, “sei lá”. Usar quando ajudam a reação ou a transição, não para imitar hesitação a cada frase. |
+
+- Monte a piada com **detalhe visível → expectativa → quebra curta**. A imagem pode fazer a preparação: o personagem se gaba e cai; “Olha o bonzão aí” basta. Se a piada já funciona, não explicar. Se continuar funcionando igual com qualquer personagem, procure um detalhe da cena ou corte.
+- O tom pode subir num aparte sobre um personagem fictício, mas preserve o peso de cenas graves e não transforme hipótese em fato. Dá para zoar uma cara comparando a expressão com outro personagem (por exemplo, “tá com a cara do Gollum quando vê o anel”). Não faça de raça, orientação sexual, peso ou outra característica de grupo o motivo da graça. Prefira ironia, reação e exagero ao palavrão gratuito.
+- Distribua pelo ritmo, não pelo relógio: deixe a informação ser entendida antes da reação, não empilhe farpas nem repita o mesmo apelido ou cacoete em blocos vizinhos, e deixe trechos sérios respirarem. Zero piadas é válido quando nenhuma encaixa.
+- Evite “pamonha”, “bocó”, “mané”, “lesado”, “banana”, “bundão” e trocadilho de tiozão. Se o melhor argumento para manter uma expressão é que ela está na lista, corte.
 
 ## Duração das cenas com áudio original
 
