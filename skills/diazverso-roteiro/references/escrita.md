@@ -134,7 +134,7 @@ Use esta referência obrigatória para escrever ou revisar narração. O padrão
 | Zoar pose, escolha ou malandragem | folgado, metido, babaca, arrogante, vagabundo, canalha, safado, cara de pau, gado, corno. Só quando a palavra descreve a situação ou funciona como exagero evidente; “cara de pau” sem “tremendo”. |
 | Diminutivo de deboche | “o playboyzinho” tira a pose; não é para transformar todo apelido em diminutivo. |
 | Aumentativo irônico | “olha o bonzão aí”, “lá vem o cabulosão”. O que acabou de acontecer precisa mostrar que o elogio é falso. |
-| Marcas de fala | “né?”, “tipo”, “entendeu?”, “enfim”, “sei lá”. Usar quando ajudam a reação ou a transição, não para imitar hesitação a cada frase. |
+| Marcas de fala | “né?”, “tipo”, “entendeu?”, “enfim”, “sei lá”, “tá ligado?”, “mano”, “zé”. “Tá ligado?” aproxima o público depois de uma ideia; “mano” e “zé” cabem em reação ou espanto. Usar quando soar natural, sem acumular na mesma fala nem forçar o jeito mineiro. |
 
 - Monte a piada com **detalhe visível → expectativa → quebra curta**. A imagem pode fazer a preparação: o personagem se gaba e cai; “Olha o bonzão aí” basta. Se a piada já funciona, não explicar. Se continuar funcionando igual com qualquer personagem, procure um detalhe da cena ou corte.
 - O tom pode subir num aparte sobre um personagem fictício, mas preserve o peso de cenas graves e não transforme hipótese em fato. Dá para zoar uma cara comparando a expressão com outro personagem (por exemplo, “tá com a cara do Gollum quando vê o anel”). Não faça de raça, orientação sexual, peso ou outra característica de grupo o motivo da graça. Prefira ironia, reação e exagero ao palavrão gratuito.
