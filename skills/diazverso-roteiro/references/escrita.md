@@ -128,14 +128,11 @@ A narração conta o fato como quem conhece a obra. **Nunca** citar o caminho da
 
 Use esta referência obrigatória para escrever ou revisar narração. O padrão é papo entre amigos: opinião clara, palavras que o Daniel realmente usa e piada curta quando a cena der motivo. O repertório abaixo é uma referência, não uma lista de palavras a encaixar.
 
-| Recurso | Repertório e uso |
-| --- | --- |
-| Reação a uma burrada | otário, fracote, idiota, burro, animal, jumento, imbecil; “aí você me quebra”; “o cara faz força pra ser idiota/burro/jumento” |
-| Zoar pose, escolha ou malandragem | folgado, metido, babaca, arrogante, vagabundo, canalha, safado, cara de pau, gado, corno. Só quando a palavra descreve a situação ou funciona como exagero evidente; “cara de pau” sem “tremendo”. |
-| Diminutivo de deboche | “o playboyzinho” tira a pose; não é para transformar todo apelido em diminutivo. |
-| Aumentativo irônico | “olha o bonzão aí”, “lá vem o cabulosão”. O que acabou de acontecer precisa mostrar que o elogio é falso. |
-| Marcas de fala | “né?”, “tipo”, “tipo assim”, “sabe?”, “entendeu?”, “enfim”, “sei lá”, “tá ligado?”, “mano”, “zé”. “Tipo assim” introduz um exemplo ou reformula uma ideia; “sabe?” é separado e opcional. “Tá ligado?” aproxima o público depois de uma ideia; “mano” e “zé” cabem em reação ou espanto. Usar quando soar natural, sem acumular na mesma fala nem forçar o jeito mineiro. |
-| Interjeição | “Pô” ou “pô, mano” em reação espontânea; não trocar por “porra”. |
+**Palavras e expressões que o Daniel usa:**
+
+- né?, tipo, tipo assim, sabe?, entendeu?, enfim, sei lá, tá ligado?, mano, zé, “pô”, “pô, mano”.
+- otário, fracote, idiota, burro, animal, jumento, imbecil, folgado, metido, babaca, arrogante, vagabundo, canalha, safado, cara de pau, gado, corno.
+- “Aí você me quebra”, “o cara faz força pra ser idiota/burro/jumento”, “o playboyzinho”, “olha o bonzão aí”, “lá vem o cabulosão”.
 
 - Monte a piada com **detalhe visível → expectativa → quebra curta**. A imagem pode fazer a preparação: o personagem se gaba e cai; “Olha o bonzão aí” basta. Se a piada já funciona, não explicar. Se continuar funcionando igual com qualquer personagem, procure um detalhe da cena ou corte.
 - O tom pode subir num aparte sobre um personagem fictício, mas preserve o peso de cenas graves e não transforme hipótese em fato. Dá para zoar uma cara comparando a expressão com outro personagem (por exemplo, “tá com a cara do Gollum quando vê o anel”). Não faça de raça, orientação sexual, peso ou outra característica de grupo o motivo da graça. Prefira ironia, reação e exagero ao palavrão gratuito.
